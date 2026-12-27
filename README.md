@@ -16,7 +16,7 @@ python3 scripts/collect_news.py
 
 수집 대상은 `sources.json`에서 관리하며 결과는 `data/news.json`에 저장됩니다.
 
-GeekNews의 공개 Atom 피드를 IT·개발 소식의 주요 출처로 사용합니다. CNN은 CNN 도메인 한정 Google News 검색 피드, 연합뉴스는 공식 RSS, Reddit은 Google News가 색인한 `r/programming` 글을 수집합니다. Reddit 직접 RSS는 현재 수집 환경에서 429/403으로 막혀 있고, Google News에서도 `r/programming` 글 일부만 확인되어 Reddit 전체 게시물을 가져오는 것은 아닙니다. RSS 2.0과 Atom을 모두 수집하며, 한 출처가 전체 목록을 독점하지 않도록 출처별 최대 30건, 전체 최대 120건으로 제한합니다. 피드 검색은 수집된 데이터의 제목·요약·출처·태그를 대상으로 동작합니다.
+GeekNews와 요즘IT, news.lou2.kr의 공개 피드를 IT·개발 소식의 출처로 사용합니다. CNN은 CNN 도메인 한정 Google News 검색 피드, 연합뉴스는 공식 RSS, Reddit은 Google News가 색인한 `r/programming` 글을 수집합니다. Reddit 직접 RSS는 현재 수집 환경에서 429/403으로 막혀 있고, Google News에서도 `r/programming` 글 일부만 확인되어 Reddit 전체 게시물을 가져오는 것은 아닙니다. RSS 2.0과 Atom을 모두 수집하며, 출처별로 분산해 전체 최대 120건을 제공합니다. 피드 검색은 수집된 데이터의 제목·요약·출처·태그를 대상으로 동작합니다.
 
 ### 개인 블로그와 다른 RSS/Atom 추가
 
@@ -31,7 +31,7 @@ GeekNews의 공개 Atom 피드를 IT·개발 소식의 주요 출처로 사용�
 }
 ```
 
-연합뉴스는 [RSS 이용 안내](https://www.yna.co.kr/rss/index)에 비상업적 블로그와 개인 용도만 허용한다고 명시합니다. 상업적 서비스로 운영할 경우 사전 허가를 확인하세요. 수집기는 제목·요약·출처와 원문 링크를 제공하며 원문 전문을 저장하지 않습니다.
+요즘IT와 news.lou2.kr는 검색·참조 목적의 공개 RSS를 사용합니다. 요즘IT 피드에는 항목별 발행일이 없어 원문 구조화 데이터에서 날짜만 확인하며, RSS의 짧은 설명·제목·출처·원문 링크만 저장합니다. 두 사이트 모두 원문 전문은 저장하지 않습니다. 연합뉴스는 [RSS 이용 안내](https://www.yna.co.kr/rss/index)에 비상업적 블로그와 개인 용도만 허용한다고 명시합니다. 상업적 서비스로 운영할 경우 사전 허가를 확인하세요.
 
 ## 주제 탭 편집
 

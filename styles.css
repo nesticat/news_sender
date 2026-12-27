@@ -261,6 +261,7 @@ button { cursor: pointer; }
 }
 
 .feed-list { display: grid; gap: 0; }
+.feed-area { touch-action: pan-y pinch-zoom; }
 .empty-state {
   padding: 24px 16px;
   border: 1px dashed #cbd5e1;
@@ -285,9 +286,19 @@ button { cursor: pointer; }
   box-shadow: none;
 }
 
+.feed-card.is-unread { background: #f8fafc; }
+.feed-card.is-read { background: #fff; }
 .feed-card.is-hidden { display: none; }
-.card-content { min-width: 0; padding-right: 36px; }
+.card-content { min-width: 0; padding-right: 68px; }
 .card-labels { display: flex; min-width: 0; align-items: center; gap: 8px; margin-bottom: 4px; }
+.feed-card.is-unread .card-labels::before {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: var(--blue);
+  content: "";
+}
 .category-badge {
   display: inline-flex;
   flex: 0 0 auto;
@@ -307,6 +318,8 @@ button { cursor: pointer; }
   line-height: 1.3;
   font-weight: 750;
 }
+.feed-card.is-unread h2 { font-weight: 800; }
+.feed-card.is-read h2 { font-weight: 650; }
 .feed-card h2 a { color: inherit; text-decoration: none; }
 .feed-card h2 a:hover { color: var(--blue); }
 .summary {
@@ -320,6 +333,22 @@ button { cursor: pointer; }
   -webkit-line-clamp: 1;
 }
 .meta { color: #98a2b3; font-size: 10px; }
+.read-toggle {
+  position: absolute;
+  top: 8px;
+  right: 32px;
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: #98a2b3;
+  background: transparent;
+}
+.read-toggle svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.read-toggle.active { color: #067647; }
+.read-toggle:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
 .bookmark {
   position: absolute;
   top: 8px;

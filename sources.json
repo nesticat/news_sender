@@ -6,6 +6,19 @@
     "classify_by_keywords": false
   },
   {
+    "name": "요즘IT",
+    "category": "IT·개발",
+    "rss": "https://yozm.wishket.com/magazine/feed/",
+    "classify_by_keywords": false,
+    "fetch_article_date": true
+  },
+  {
+    "name": "News Lou2",
+    "category": "IT·개발",
+    "rss": "https://news.lou2.kr/feed.xml",
+    "classify_by_keywords": false
+  },
+  {
     "name": "CNN - Google News",
     "category": "뉴스",
     "rss": "https://news.google.com/rss/search?q=site%3Acnn.com&hl=en-US&gl=US&ceid=US%3Aen"

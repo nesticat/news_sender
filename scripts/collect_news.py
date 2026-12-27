@@ -1,6 +1,7 @@
 import hashlib
 import json
 import sys
+from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -23,6 +24,64 @@ CATEGORY_COVER = {
     "커뮤니티": "community",
     "기타": "news"
 }
+
+
+class JsonLdParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self._capture = False
+        self._parts = []
+        self.scripts = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "script" and dict(attrs).get("type", "").lower().startswith("application/ld+json"):
+            self._capture = True
+            self._parts = []
+
+    def handle_data(self, data):
+        if self._capture:
+            self._parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "script" and self._capture:
+            self.scripts.append("".join(self._parts))
+            self._capture = False
+
+
+def find_published_date(value):
+    if isinstance(value, dict):
+        date = value.get("datePublished")
+        if isinstance(date, str):
+            return date
+        for child in value.values():
+            result = find_published_date(child)
+            if result:
+                return result
+    elif isinstance(value, list):
+        for child in value:
+            result = find_published_date(child)
+            if result:
+                return result
+    return ""
+
+
+def fetch_article_published_date(url):
+    try:
+        request = Request(url, headers={"User-Agent": "NewsHub/1.0", "Accept": "text/html"})
+        with urlopen(request, timeout=15) as response:
+            document = response.read(2_000_000).decode("utf-8", errors="replace")
+        parser = JsonLdParser()
+        parser.feed(document)
+        for script in parser.scripts:
+            try:
+                date = find_published_date(json.loads(script))
+            except json.JSONDecodeError:
+                continue
+            if date:
+                return date
+    except Exception as exc:
+        print(f"게시일 확인 실패: {url} - {exc}", file=sys.stderr)
+    return ""
 
 
 def iso_date(value):
@@ -99,6 +158,13 @@ def dedupe_key(title, url):
 def collect():
     sources = json.loads(SOURCES.read_text(encoding="utf-8"))
     items = []
+    existing = []
+    if OUTPUT.exists():
+        try:
+            existing = json.loads(OUTPUT.read_text(encoding="utf-8")).get("items", [])
+        except Exception:
+            existing = []
+    known_dates = {item.get("id"): item.get("publishedAt", "") for item in existing if item.get("id")}
 
     for source in sources:
         try:
@@ -118,6 +184,12 @@ def collect():
             if not title or not url:
                 continue
 
+            item_id = dedupe_key(title, url)
+            if not published and source.get("fetch_article_date"):
+                published = known_dates.get(item_id) or fetch_article_published_date(url)
+                if not published:
+                    continue
+
             category = source["category"]
             text = f"{title} {summary}".lower()
             if source.get("classify_by_keywords", True):
@@ -129,7 +201,7 @@ def collect():
                     category = "연구 주제"
 
             source_items.append({
-                "id": dedupe_key(title, url),
+                "id": item_id,
                 "category": category,
                 "title": title,
                 "summary": summary or title,
@@ -140,7 +212,7 @@ def collect():
                 "tags": []
             })
 
-            items.extend(sorted(source_items, key=lambda item: item["publishedAt"], reverse=True)[:MAX_ITEMS_PER_SOURCE])
+        items.extend(sorted(source_items, key=lambda item: item["publishedAt"], reverse=True)[:MAX_ITEMS_PER_SOURCE])
 
     seen = set()
     deduplicated = []
@@ -155,25 +227,25 @@ def collect():
         print("수집된 항목이 없어 기존 파일을 유지합니다.")
         return
 
-    existing = []
-    if OUTPUT.exists():
-        try:
-            existing = json.loads(OUTPUT.read_text(encoding="utf-8")).get("items", [])
-        except Exception:
-            existing = []
-
     combined = deduplicated + [item for item in existing if item.get("id") not in seen][:20]
     combined = sorted(combined, key=lambda value: value.get("publishedAt", ""), reverse=True)
-    source_counts = {}
-    balanced_items = []
+    by_source = {}
     for item in combined:
         source = item.get("source", "기타")
-        if source_counts.get(source, 0) >= MAX_ITEMS_PER_SOURCE:
-            continue
-        source_counts[source] = source_counts.get(source, 0) + 1
-        balanced_items.append(item)
+        source_items = by_source.setdefault(source, [])
+        if len(source_items) < MAX_ITEMS_PER_SOURCE:
+            source_items.append(item)
+
+    balanced_items = []
+    for item_index in range(MAX_ITEMS_PER_SOURCE):
+        for source_items in by_source.values():
+            if item_index < len(source_items):
+                balanced_items.append(source_items[item_index])
+                if len(balanced_items) == MAX_ITEMS:
+                    break
         if len(balanced_items) == MAX_ITEMS:
             break
+    balanced_items.sort(key=lambda value: value.get("publishedAt", ""), reverse=True)
     combined = balanced_items
 
     payload = {

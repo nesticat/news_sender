@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-27T08:58:20.960648+00:00",
+  "updatedAt": "2026-12-27T09:19:36.431528+00:00",
   "items": [
+    {
+      "id": "9abadb391fff7c86369fffd89b3503fda980b9eb",
+      "category": "뉴스",
+      "title": "10대 안드레예바, 사발렌카 꺾고 더 식스 우승…상금 50만달러(종합)",
+      "summary": "(인천=연합뉴스) 이은정 기자 = 19세에 메이저대회와 여자프로테니스(WTA) 파이널스를 모두 제패한 세계 랭킹 2위 미라 안드레예바(러시아)가...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T09:13:39+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227042451007",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "39689d8e13fb916d5210bb4a0c87050fe1f3b8f2",
+      "category": "뉴스",
+      "title": "'10대 신성' 안드레예바 \"눈앞 경기 집중하면 랭킹은 따라올 것\"(종합)",
+      "summary": "(인천=연합뉴스) 이은정 기자 = \"눈앞에 있는 대회와 경기 하나하나에 집중하다 보면 랭킹은 자연스럽게 따라올 것이라고 생각해요.\"",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T09:10:10+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227048851007",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "aae7ad847857f69afce3d0f17314c6c9a4ea1b40",
+      "category": "뉴스",
+      "title": "용인 아파트 9층서 불…80대 주민 심정지 이송·소방관도 경상",
+      "summary": "(용인=연합뉴스) 이영주 기자 = 27일 낮 12시 5분께 경기도 용인시 수지구 죽전동의 16층짜리 아파트 9층 한 세대에서 불이 났다.",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T09:06:04+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227052900061",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "53381a9873218187abd9c965e1d179e218ea81d2",
+      "category": "뉴스",
+      "title": "성탄 연휴 마지막날, 강원 횡성·영월서 공장 화재 잇따라",
+      "summary": "(춘천=연합뉴스) 양지웅 기자 = 성탄절 연휴 마지막 날인 27일 강원 횡성과 영월에서 공장 화재가 잇따라 발생했다.",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T09:00:46+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227052600062",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "83e2340541477d5d06bc58be69bb9cec9fe53585",
+      "category": "뉴스",
+      "title": "여자농구 KB, 공동 1위 대결서 신한은행 꺾고 시즌 10승 선착",
+      "summary": "(서울=연합뉴스) 최송아 기자 = 여자프로농구 청주 KB가 공동 1위 팀 간의 맞대결에서 인천 신한은행을 제압하고 단독 선두를 탈환했다.",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T09:00:19+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227052700007",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "77a93033a1349d34156bdc163e2e667ef607d036",
+      "category": "뉴스",
+      "title": "中 해군, 제1도련선 넘어 태평양 진출 가속…美 패권 도전",
+      "summary": "(서울=연합뉴스) 김아람 기자 = 중국 해군이 제1도련선(일본 오키나와, 대만, 필리핀을 잇는 가상의 선) 안쪽 해역에 대한 장악력을 강화한 데...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T08:59:15+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227051400009",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "46f4ec2e323b9bff645157c17af9e20d0113f62e",
+      "category": "뉴스",
+      "title": "제주해경, 유조선 충돌로 누출된 벙커C유 제주 확산 방지 총력",
+      "summary": "(제주=연합뉴스) 고성식 기자 = 제주지방해양경찰청은 지난 25일 전남광주 진도 인근 해상의 유조선 충돌 사고로 유출된 벙커C유가 제주 해역에서...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T08:59:00+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227052400056",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "29639e84707e250f6520bacf2f1978d431baf272",
+      "category": "뉴스",
+      "title": "연평도·우도 등 인천 3곳 대설주의보 해제",
+      "summary": "(인천=연합뉴스) 기상청은 인천 연평도·우도, 백령도·대청도, 옹진에 발령했던 대설주의보를 27일 오후 5시 50분을 기해 해제했다고 밝혔다.",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T08:57:02+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227052100527",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "c3488a74d8b619ea5a65e3dadc1fa0e5c9f61478",
+      "category": "뉴스",
+      "title": "[여자농구 중간순위] 27일",
+      "summary": "◇ KB스타뱅킹 2026-2027 여자프로농구 정규리그 중간순위(27일)",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T08:56:59+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227052500007",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "0e2ce18c2a8b080dcc36ec77c81cf909a6dfe437",
+      "category": "뉴스",
+      "title": "[동포의 창] 고려인글로벌네트워크, 장애 고려인 아동·청소년 지원 행사",
+      "summary": "(서울=연합뉴스) 성도현 기자 = 고려인 동포 교류단체 고려인글로벌네트워크(KGN·이사장 채예진)는 지난 26일 인천 연수구 재외동포웰컴센터에서...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T08:56:00+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227051800371",
+      "coverType": "news",
+      "tags": []
+    },
     {
       "id": "4df6fc5853f487dcb5ed9e115d7494dc7d027027",
       "category": "뉴스",
@@ -20,61 +130,6 @@
       "source": "연합뉴스 - 최신뉴스",
       "publishedAt": "2026-12-27T08:51:50+00:00",
       "url": "https://www.yna.co.kr/view/AKR20261227051500527",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "86388245f748564c0a39c6c40e8acfc5b0117fd6",
-      "category": "뉴스",
-      "title": "\"아픔 함께 나눌 것\"…참사 2주기 앞두고 무안공항 추모기도회",
-      "summary": "(무안=연합뉴스) 민현기 기자 = 12·29 제주항공 여객기 참사 2주기를 이틀 앞둔 27일 무안국제공항에서 희생자들의 안식을 기원하고 유가족을...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:43:37+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227050900054",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "f839e00f7012dcee2700cd9be5ecfcce462589b4",
-      "category": "뉴스",
-      "title": "세차장에 걸어가라던 '모두의 AI'…답변 오류 개선 나서",
-      "summary": "(서울=연합뉴스) 이학범 기자 = SK텔레콤[017670]과 KT[030200], 카카오[035720]가 대국민 인공지능(AI) 서비스 '모두의...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:39:45+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227046500017",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "dc46bc91b6a0244e0a35f5c28dc5782a11af3d7d",
-      "category": "뉴스",
-      "title": "장흥 주택화재 사망 세남매 부검 1차 소견 '질식사' 추정",
-      "summary": "(장흥=연합뉴스) 정다움 기자 = 성탄절인 지난 25일 전남광주 장흥에서 발생한 주택 화재로 숨진 세 남매는 유독가스를 흡입해 질식사한 것으로 ...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:38:39+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227050100054",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "592954e99a5610c250573a4cef37e40d47c03a25",
-      "category": "뉴스",
-      "title": "李대통령 \"핵연료 필요한 2030년대 중반까지 핵잠 건조해야\"",
-      "summary": "(서울=연합뉴스) 최주성 기자 = 이재명 대통령은 27일 정부의 핵추진잠수함(핵잠) 사업 추진과 관련해 \"핵연료가 본격 필요한 것은 2030년대...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:38:20+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227050400001",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "2589a4128ce08b1cdc98a5d3608d595fa78303e6",
-      "category": "뉴스",
-      "title": "제주 성탄절부터 강풍·폭설…17명 병원행·시설물 피해(종합)",
-      "summary": "(제주=연합뉴스) 고성식 기자 = 제주에서 지난 성탄절부터 시작된 강풍과 폭설로 교통사고와 낙상 사고 등이 잇따라 17명이 병원으로 옮겨졌다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:36:24+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227019451056",
       "coverType": "news",
       "tags": []
     },
@@ -101,189 +156,24 @@
       "tags": []
     },
     {
-      "id": "344ef4486deedccd9267b0a9d743e685252233fe",
-      "category": "뉴스",
-      "title": "일본 독식 막고 한국 탁구 첫 AG 금메달 따낸 김충용 전 부회장",
-      "summary": "(제천=연합뉴스) 안홍석 기자 = 여든셋의 노장이 60년 전 방콕에서 딴 메달 네 개를 들고 후배들의 경기장을 찾았다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:25:34+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227049800007",
+      "id": "39e8f8665fd05a7577bb3dd01e36f91764833c98",
+      "category": "IT·개발",
+      "title": "Intel GPU D270, Qwen4 모델 서빙 소프트웨어 준비 완료",
+      "summary": "Intel이 단일 GPU D270에서 Qwen4-35B-A3B를 vLLM·SGLang으로 서빙한 초기 측정 결과를 공개했다. Intel이 단일 GPU D270 카드 하나로 Qwen4-35B-A3B 모델을 서빙한 초기 엔지니어링 측정 결과를 공개했다. 테스트는 vLLM과 SGLang 프레임워크, MXFP4 정밀도, 입력 8…",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T08:20:27+00:00",
+      "url": "https://news.lou2.kr/news/32865",
       "coverType": "news",
       "tags": []
     },
     {
-      "id": "a41fb88595c3e3a399c30211d773c66ec8fee427",
-      "category": "뉴스",
-      "title": "'曺 탄핵 반대표' 곽상언 \"지금이라도 탄핵소추 취소해야\"",
-      "summary": "(서울=연합뉴스) 강태우 기자 = 더불어민주당 곽상언 의원은 27일 자당이 당론으로 추진해 국회에서 의결된 조희대 대법원장 탄핵소추를 취소할 것...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:23:26+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227049500001",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "6ffd415145af8323484815e9571bb7a26e189514",
-      "category": "뉴스",
-      "title": "수도권 새벽까지 시간당 1∼3㎝ 눈…월요일 출근길 '빙판' 조심",
-      "summary": "(서울=연합뉴스) 이재영 기자 = 28일 아침까지 동해안을 제외한 중부지방과 호남을 중심으로 많은 눈이 내리겠다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:22:53+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227049000530",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "dc957647d9421f05fcd9e3e3cf6672b0abbe7809",
-      "category": "뉴스",
-      "title": "진도 선박 충돌 누출 벙커C유 일부, 추자도까지 흘러들어",
-      "summary": "(진도=연합뉴스) 조근영 정다움 기자 = 전남광주 진도 해상에서 난 선박 충돌 사고로 누출된 벙커C유가 제주 추자도 해상까지 흘러 들어간 것으로...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:18:36+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227047300054",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "807dd47721ba296ec1847b1bc18845a784c8c2f0",
-      "category": "뉴스",
-      "title": "교복 입은 중고생들 '曺탄핵 규탄'…여야 당사로 행진 후 해산(종합2보)",
-      "summary": "(서울=연합뉴스) 이민영 김동한 기자 = 대학생들이 조희대 대법원장 탄핵소추를 규탄하는 총궐기대회를 연 지 나흘 만인 27일 중고등학생들도 교복...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:18:32+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227029752004",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "edfca352e820592351d8a609bc734527d410f7de",
-      "category": "뉴스",
-      "title": "사발렌카 \"19세 안드레예바 역량 대단…한국 팬들 다시 만나요\"",
-      "summary": "(인천=연합뉴스) 이은정 기자 = 세계 정상급 여자 테니스 선수 6명이 격돌한 이벤트대회에서 준우승을 차지한 아리나 사발렌카(3위·벨라루스)가 ...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:17:40+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227048800007",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "13283aae0a7095b91bc5d82979b2b58c8330761d",
-      "category": "뉴스",
-      "title": "충남 당진에 대설주의보 해제",
-      "summary": "(대전=연합뉴스) 기상청은 충남 당진에 내렸던 대설주의보를 27일 오후 5시 10분을 기해 해제했다고 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:17:10+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227049200527",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "5750e6f60371903aef206e83e3171e4f9b6600ec",
-      "category": "뉴스",
-      "title": "경기 수원에 대설주의보…부천 등 6곳 대설주의보 유지",
-      "summary": "(수원=연합뉴스) 기상청은 27일 오후 5시 10분을 기해 경기 수원에 대설주의보를 발효했다고 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:16:50+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227049100527",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "754a3e81fdc0d22504a73c54c13e88677073e970",
-      "category": "뉴스",
-      "title": "놀부 회생 기각 확정…파산·청산 가능성 커져",
-      "summary": "(서울=연합뉴스) 김빛나 기자 = 외식업체 놀부가 회생절차 개시 신청을 기각한 법원 결정에 불복해 항고했다가 이를 취하하면서 파산·청산 수순을 ...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:11:21+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227046700004",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "2b0d2f4a7ebb1b6db5ae1132e43bd7fefa8bb863",
-      "category": "뉴스",
-      "title": "[쇼츠] 마약 판매상한테 마약 강탈한 '간 큰' 퀵기사 일당",
-      "summary": "(서울=연합뉴스) 마약 판매상을 인질로 잡고 마약을 강탈한 '간 큰' 퀵서비스 기사 일당이 경찰에 붙잡혔습니다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:07:22+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227048500704",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "d2f8b146f4cb3ebd2cd0c8132817526548b838cd",
-      "category": "뉴스",
-      "title": "동해 남부 남쪽 안쪽 먼바다 풍랑주의보 해제",
-      "summary": "(울산=연합뉴스) 기상청은 동해 남부 남쪽 안쪽 먼바다에 발령했던 풍랑주의보를 27일 오후 6시를 기해 해제한다고 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:04:35+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227048300527",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "5904b22dcc01ee5eb292d8f81faf42d0d5a6ef61",
-      "category": "뉴스",
-      "title": "아직은 꼴찌지만…26.5ｍ 최장거리 버저비터에 웃은 현대모비스",
-      "summary": "(서울=연합뉴스) 최송아 기자 = 프로농구 정규시즌 최하위에서 벗어나지 못하고 있는 울산 현대모비스가 리그 역대 최장 거리 버저비터와 함께 값진...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:04:29+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227048400007",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "6b5ab36941fce9c01531e60bd4503373f26dfdb8",
-      "category": "뉴스",
-      "title": "[북한단신] \"새 5개년 계획 첫해인 올해, 양곡생산 목표초과 달성\"",
-      "summary": "(서울=연합뉴스) ▲ 북한이 농업 전반에 선진 영농방법을 대대적으로 도입해 새 5개년 계획 첫해인 올해 알곡 생산목표를 초과 달성했으며, 생산량...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:03:24+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227047900504",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "605c110edd1e63e2445b4ad43b8b949fda4d1046",
-      "category": "뉴스",
-      "title": "인천 서해에 풍랑주의보…강화 등 7곳 대설주의보 유지",
-      "summary": "(인천=연합뉴스) 기상청은 27일 오후 7시를 기해 서해 중부 북쪽 안쪽 먼바다에 풍랑주의보를 발효한다고 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:03:15+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227048200527",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "7ba2dc3887f66b84d4a3610bf7cacac89f0977ba",
-      "category": "뉴스",
-      "title": "'사형선고' 방글라 前총리 귀국 임박…폭동 확산에 1명 사망",
-      "summary": "(하노이=연합뉴스) 박진형 특파원 = 해외 도피 중 사형 선고를 받은 셰이크 하시나(79) 전 방글라데시 총리의 귀국이 임박한 가운데 그의 지지...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:02:27+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227047200084",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "7624e53755c784af599d597323aaacbbc38efb20",
-      "category": "뉴스",
-      "title": "강서구 등 서울 서남권에 대설주의보",
-      "summary": "(서울=연합뉴스) 기상청은 27일 오후 5시를 기해 강서구 등 서울 서남권에 대설주의보를 발효한다고 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:02:24+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227048100527",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "b2f4e1499e09557a51db355b5f98dc963c8c7571",
-      "category": "뉴스",
-      "title": "경기 시흥·광명에 대설주의보…부천 등 4곳 대설주의보 유지",
-      "summary": "(수원=연합뉴스) 기상청은 27일 오후 5시를 기해 경기 시흥·광명에 대설주의보를 발효했다고 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:02:10+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227048000527",
+      "id": "dd94b1557725b798149a534b10d32f55bb1c6965",
+      "category": "IT·개발",
+      "title": "소닉 1·2와 Sonic Compilation 소스 코드 35년 만에 공개",
+      "summary": "Hidden Palace가 소닉 1·2와 Sonic Compilation의 원본 소스 코드 등 5,000개 이상의 파일을 공개했다. Hidden Palace가 Sonic the Hedgehog, Sonic the Hedgehog 2, Sonic Compilation의 소스 코드와 개발 도구, 데이터, 문서를 담은 5,00…",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T08:18:55+00:00",
+      "url": "https://news.lou2.kr/news/32864",
       "coverType": "news",
       "tags": []
     },
@@ -299,72 +189,6 @@
       "tags": []
     },
     {
-      "id": "7d092d41ae80d95d5694ded139374c32496c74fd",
-      "category": "뉴스",
-      "title": "'대설주의보' 인천시 비상근무 1단계…600여명 상황근무",
-      "summary": "(인천=연합뉴스) 최은지 기자 = 인천시는 많은 눈이 예보된 27일 비상근무 1단계에 돌입했다고 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:01:27+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227047400065",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "f0c9188267cd0241953af91a32e27ea2b6dfd0e2",
-      "category": "뉴스",
-      "title": "李대통령 \"기득권 반발, 힘들어도 해내야\"…曺 탄핵은 언급없어(종합)",
-      "summary": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 27일 \"더 많은 사람이 더 많은 혜택을 누리는 세상으로 가는 변화에는 늘 낯섦과 기득권의 반...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:01:23+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227021651001",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "866bfe92684fc33fa8bbee706c3fb3b2398285ca",
-      "category": "뉴스",
-      "title": "기상청 \"울산 동구 동쪽 바다서 규모 2.1 지진…피해 없을 듯\"",
-      "summary": "(서울=연합뉴스) 27일 오후 4시 46분 38초 울산 동구 동쪽 83km 해역에서 규모 2.1의 지진이 발생했다고 기상청이 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:00:37+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227047000530",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "1728f246f632e0cab93f58c1216dd9612254574e",
-      "category": "뉴스",
-      "title": "\"매그니피센트7은 잊어라\"…월가, 내년 AI 초대형 기술주 주목",
-      "summary": "(서울=연합뉴스) 곽민서 기자 = 월가에서 '인공지능(AI) 하이퍼스케일러' 기업들이 내년 1조4천억달러(약 1천877조원)에 달하는 자본지출을...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T07:53:12+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227045700009",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "cc5965ce92af2fcf3ade16e860d667510eaf55d2",
-      "category": "뉴스",
-      "title": "한국거래소·대한항공, 종합탁구 단체전 2연패까지 1승 남겨",
-      "summary": "(제천=연합뉴스) 안홍석 기자 = 한국거래소와 대한항공이 국내 최고 권위의 탁구대회인 종합선수권대회 남녀 단체전 결승에 나란히 올라 2연패에 1...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T07:53:08+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227046800007",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "7016196bbaf88123a01ff958e2f50271e0e6aa12",
-      "category": "뉴스",
-      "title": "[영상] 어라! 마약을 배달시켜?…인질강도로 돌변한 퀵서비스 기사",
-      "summary": "(서울=연합뉴스) 마약 판매상을 인질로 잡고 마약을 강탈한 '간 큰' 퀵서비스 기사 일당이 경찰에 붙잡혔습니다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T07:51:19+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227046000704",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "3928bab7228f4064c5ae0edb7de7304753b7af7a",
       "category": "IT·개발",
       "title": "런던의 실시간 얼굴 인식 카메라, 치안과 사생활의 경계를 흐리다",
@@ -376,6 +200,105 @@
       "tags": []
     },
     {
+      "id": "9e722e394afd53ffb516eda0e4d90deb92249157",
+      "category": "IT·개발",
+      "title": "Colin Percival 인터뷰: 사람은 고치도록 강제할 수 없다",
+      "summary": "Colin Percival은 조정 공개가 악화됐고 연구자 의무에는 한계가 있으며, 기능 추가는 공격 표면을 늘린다고 말한다. Colin Percival은 2005년 Intel hyper-threading 캐시 사이드채널 조정 공개부터 FreeBSD 보안 책임자와 Tarsnap 창업까지의 경험을 인터뷰에서 풀었다. 그는 연…",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T07:32:00+00:00",
+      "url": "https://news.lou2.kr/news/32863",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "0b9ebb6327548df416ff7ae467f489a7571e3c47",
+      "category": "IT·개발",
+      "title": "dav1d 1.6.0 Concorde 출시, lock-free 스케줄러로 속도 개선",
+      "summary": "dav1d 1.6.0은 lock-free 스레드 스케줄러로 64스레드에서 약 40% 빠른 AV1 디코딩을 제공한다. VideoLAN은 AV1 디코더 dav1d 1.6.0 Concorde를 출시했다. Henrik Gramner가 스레드 스케줄러를 lock-free 스택 기반으로 재작업해 64개 스레드에서 컨텍스트 스위치를 …",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T07:22:57+00:00",
+      "url": "https://news.lou2.kr/news/32862",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "5f5da3eb22c366623e3ef52ff3dfe38772c1434a",
+      "category": "IT·개발",
+      "title": "Stryker란? 코드 커버리지보다 나은 뮤테이션 테스트 소개",
+      "summary": "Stryker는 코드에 뮤턴트를 자동 삽입해 테스트가 이를 잡는지로 테스트 품질을 측정한다. Stryker는 프로덕션 코드에 자동으로 변형인 뮤턴트를 삽입하고 단위 테스트를 실행해 테스트의 실효성을 측정하는 뮤테이션 테스트 도구다. 뮤턴트를 죽인 비율이 높을수록 테스트가 효과적이며, 코드 커버리지는 테스트의 질을 보장하지…",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T07:13:50+00:00",
+      "url": "https://news.lou2.kr/news/32861",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "727d5d8ca398a6c7740baf51e9a90150e4a99e47",
+      "category": "IT·개발",
+      "title": "Astra 사용량을 하루 만에 소진해 리셋을 확인하려는 사용자들",
+      "summary": "사용자들은 Astra 주간 한도를 아끼려면 병렬 작업과 과도한 thinking을 줄여야 한다고 조언한다. r/OpenAI 게시글에서 사용자가 하루 만에 Astra 사용량을 소진해 리셋 여부를 확인하려 했다는 글이 공유됐다. 댓글에서는 1.5x를 쓰지 않고, 마일스톤마다 워커를 하나만 두며, 병렬 작업을 최대한 거부하고, …",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T06:49:55+00:00",
+      "url": "https://news.lou2.kr/news/32860",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "98b281628552dee76fe3b833eb4e9319caa925cb",
+      "category": "IT·개발",
+      "title": "Tim Sweeney와 Elon Musk도 기대하는 Neon 2, 루머에 쏠린 관심",
+      "summary": "Google 'Neon 2' 루머에 Tim Sweeney와 Elon Musk의 반응이 관심을 끌며 벤치마크 진위와 명칭을 둘러싼 논쟁이 이어졌다. Reddit r/GeminiAI에서는 Tim Sweeney와 Elon Musk가 Google의 rumored 모델 'Neon 2'에 관심을 보였다는 게시글이 화제가 됐다. 댓글…",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T06:49:41+00:00",
+      "url": "https://news.lou2.kr/news/32859",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "4e424a7026702f6401e70d397e1dc1cd8d7dd6a2",
+      "category": "IT·개발",
+      "title": "Blender에서 Opus 5.5에서 5.6으로의 도약은 경이롭다",
+      "summary": "동일 조건의 Blender 작업에서 Opus 5.6이 5.5보다 시각적 품질과 창의성 면에서 압도적이었다고 평가했다. 파리의 중세 소울라이크 게임을 Claude로 개발 중인 사용자는 Opus 5.5에서 5.6으로 교체 후 요청하지 않은 부분까지 개선됐다고 밝혔다. 이를 검증하기 위해 두 모델에 동일한 시작점과 프롬프트, …",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T06:49:26+00:00",
+      "url": "https://news.lou2.kr/news/32858",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "53d7a6ce6618c73c13a5e85b89b2e572a9c1e88d",
+      "category": "IT·개발",
+      "title": "F1 타이밍 타워 방송 지연에 자동 동기화하는 무료 도구 공개",
+      "summary": "pitwalllive.com은 TV 중계 지연에 맞춰 F1 타이밍 타워를 동기화해 스포일러 없이 실시간 순위를 보여주는 무료 팬 프로젝트다. 방송 중계보다 30초 이상 늦은 스트림 때문에 스포일러를 피하기 어려웠던 개발자가 pitwalllive.com을 만들었다. 이 도구는 TV 방송 지연에 맞춰 타이밍 타워를 자동 동기…",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T06:49:10+00:00",
+      "url": "https://news.lou2.kr/news/32857",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "d3bfc4920af729cdabdbddf02433a70e527f1b98",
+      "category": "IT·개발",
+      "title": "Python, 어디부터 고급이라고 볼까?",
+      "summary": "초보자가 체스 게임·웹 스크레이핑·Sympy 등이 고급 Python인지 물으며 이력서 기준을 묻고 있다. 완전 초보자인 필자가 Reddit에 Python에서 어느 수준을 고급이라고 볼 수 있는지 질문한 글이다. 체스 게임 제작, 웹 스크레이핑, Sympy, regex 라이브러리 암기 등을 고급으로 볼 수 있는지 묻고 있다…",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T06:47:15+00:00",
+      "url": "https://news.lou2.kr/news/32856",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "d528233dd6ef60fd802c6328fb7ad47a0878b64a",
+      "category": "IT·개발",
+      "title": "Rust로 네이티브 앱을 만들려면 어떤 GUI 프레임워크를 배워야 할까?",
+      "summary": "Rust 초보자가 웹 기술 없이 저사양 PC에서도 쓸 수 있는 네이티브 GUI 프레임워크로 GPUI와 Slint를 검토 중이라고 묻고 있다. Rust로 네이티브 앱을 배우고 싶은 초보 개발자가 웹 기반 기술을 제외하고 GPUI와 Slint 중 무엇을 추천하는지 묻는 글이다. AI를 사용하지 않고, 4GB·8GB RAM과 …",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T06:46:23+00:00",
+      "url": "https://news.lou2.kr/news/32855",
+      "coverType": "news",
+      "tags": []
+    },
+    {
       "id": "f7f3be31defef853e327bdc756e4af668bbcdb88",
       "category": "IT·개발",
       "title": "임의의 도형을 겹치지 않는 꽃무늬로 채우는 알고리즘",
@@ -383,6 +306,17 @@
       "source": "GeekNews - IT·개발",
       "publishedAt": "2026-12-27T06:31:55+00:00",
       "url": "https://news.hada.io/topic?id=39776&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "e155bd782a747a4fcf1615c55a92d2931e1fabe1",
+      "category": "IT·개발",
+      "title": "1991년 4월 Windows NT와 MIPS 이식 데모를 다시 돌아보다",
+      "summary": "1991년 MIPS에서 구동한 WOW 데모 바이너리가 복원돼 가장 이른 Windows NT 빌드로 알려졌고 2026년 재현 작업으로 이어졌다. 1991년 4월 Microsoft MVDM 팀이 WOW를 MIPS 시스템에 이식해 16비트 x86 앱 Reversi를 실행한 데모 바이너리가 소개됐다. 20년 넘게 보관된 3개 플…",
+      "source": "News Lou2",
+      "publishedAt": "2026-12-27T06:04:20+00:00",
+      "url": "https://news.lou2.kr/news/32854",
       "coverType": "news",
       "tags": []
     },
@@ -552,50 +486,6 @@
       "tags": []
     },
     {
-      "id": "0083911d4f5bc073da6c2ef3744b20da539f94a6",
-      "category": "IT·개발",
-      "title": "Show GN: 원리펀드(OneRefund) - 일본 면세 환급 QR 기록과 세관 확인 장소 안내",
-      "summary": "안녕하세요. 일본 면세점에서 받은 환급 QR을 찍어 기록하고, 해당 환급 서비스를 여는 앱 원리펀드(OneRefund)를 소개합니다. 저는 이 앱 제작에 직접 참여했습니다. iOS와 Android에서 회원가입 없이 무료로 쓸 수 있는 앱입니다. 환급 QR이 없어도 환급 서비스 목록과 세관 지도를 볼 수 있습니다. 만든 이…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2026-12-27T02:12:56+00:00",
-      "url": "https://news.hada.io/topic?id=39766&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "02c5206fc59fc07f33544f70599a9ea7cf9ad0f2",
-      "category": "IT·개발",
-      "title": "골드만삭스, 월 1,500만 명이 쓰는 티맵 경영권 6,000억원에 인수",
-      "summary": "골드만삭스의 대체투자 부문이 티맵모빌리티(TMAP) 지분 81.5%를 약 6,000억원에 인수 하는 계약을 체결 SK스퀘어는 지분 10%를 보유한 2대 주주로 남을 예정이며, 이번 거래에서 평가된 티맵모빌리티의 기업가치는 약 7,300억원 티맵모빌리티는 최대주주 변경 이후에도 개인정보와 이동 데이터를 국내 법령에 따라 관…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2026-12-27T02:00:04+00:00",
-      "url": "https://news.hada.io/topic?id=39765&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "ce0fb912fe62d6e16b75a0a50e4519c9d0141094",
-      "category": "IT·개발",
-      "title": "네이버클라우드, 공공기관용 NKS 관리자 정보 일부 유출…전 고객 긴급 보안 조치",
-      "summary": "네이버클라우드의 공공기관용 관리형 쿠버네티스 서비스(NKS)에서 일부 고객사 관리자의 이메일 주소와 전화번호 일부가 유출됨 네이버클라우드는 12월 25일 민간·금융·공공 클라우드 전체 고객 을 대상으로 긴급 보안 조치를 시행함 공지 시점에 기존 STS 임시 키를 모두 비활성화 해, 임시 키를 사용하는 애플리케이션은 새 키…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2026-12-27T01:50:02+00:00",
-      "url": "https://news.hada.io/topic?id=39764&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "11ebf361ef188f24dd427d40650a1ef6ec38174c",
-      "category": "IT·개발",
-      "title": "아리스토텔레스가 알렉산드로스를 가르친 학교에서 150㎡ 자갈 모자이크가 나왔다",
-      "summary": "고고학자들이 그리스 북부 미에자의 왕립 학교 연회장에서 기원전 4세기 중엽에 만든 150㎡ 규모의 자갈 모자이크 를 발견함 장인들은 여러 색의 자갈 수천 개로 중앙의 흰 꽃과 주변의 꽃, 줄기, 잎사귀에 명암을 넣어 입체감을 살림 미에자 모자이크의 면적은 아이가이 왕궁에서 발견된 유사한 모자이크의 3배 이며, 두 작품의 …",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2026-12-27T01:32:21+00:00",
-      "url": "https://news.hada.io/topic?id=39763&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "bbf9ac066c24ed948b33591f2c141a2e4a67f2b2",
       "category": "제품 출시",
       "title": "LG생활건강, 비욘드·유시몰 '해리포터' 협업 한정판 출시 - 연합뉴스",
@@ -618,17 +508,6 @@
       "tags": []
     },
     {
-      "id": "b6231bba4db3a3a3cb47d806e555922f0059bbc6",
-      "category": "IT·개발",
-      "title": "Show GN: killerwhale - 코딩 에이전트 돌려 놓고 자리 비워도 되는 데스크톱 앱 / ADE",
-      "summary": "안녕하세요. 코딩 에이전트를 여러 개 띄워 두고 쓰는 앱을 만들고 있는데, 이번에 첫 버전(0.1.0)을 냈습니다. 처음엔 Ghostty를 이것저것 고쳐서 쓰려고 했는데 그걸로는 안 되는 게 너무 많았습니다. 다른 ADE들은 제가 쓰기엔 무거웠고 오래 켜 두면 불편했고요. 그래서 Orca의 기능을 참고해 Rust로 새로 …",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2026-12-27T00:46:52+00:00",
-      "url": "https://news.hada.io/topic?id=39762&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "1fa14dc352e0c6ed3eb089104762a651860c7776",
       "category": "연구 주제",
       "title": "KIST, 은퇴 과학자의 경험을 중소기업 성장동력으로 - 충남일보",
@@ -640,39 +519,6 @@
       "tags": []
     },
     {
-      "id": "80252c41481a8260babbdf232f7c16380cc15d1c",
-      "category": "뉴스",
-      "title": "2023 CES - LG디스플레이, 최신 차량용 디스플레이 공개 - 다나와 자동차",
-      "summary": "2023 CES - LG디스플레이, 최신 차량용 디스플레이 공개 다나와 자동차",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-27T00:27:48+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45SnVXV1BoY3g2elJYUjNEWmpzODhsRjFRTGNrNHZOaWhLWkx1cC1qeHNBcm5BVGpOYXVrYTVMblM3Zm96VkZMVEI3Rk1sclRvMGxBMmpBQmFSWVBNTkE?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "c0c749dbff4514edc6fce8d6e9c63c0be105f198",
-      "category": "IT·개발",
-      "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
-      "summary": "NVIDIA Open Computer Agent(NOCA) 는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하는 과정을 실행하고 분석 할 수 있는 오픈소스 연구용 도구 하나의 CLI에서 여러 가상 머신과 에이전트를 생성하고 관리할 수 있으며, 8개의 VM에서 서로 다른 8개 작업을 동시에 수행 하는 데…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2026-12-27T00:20:02+00:00",
-      "url": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "7a9ae99bf66d9917c8091307567f93e0d043a028",
-      "category": "IT·개발",
-      "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
-      "summary": "80억 파라미터급 모델로, 사진에서 점 하나를 지정하면 카메라에서 그 지점까지의 거리와 표면 방향 을 추정 물건을 다루는 방법을 설명할 때 어디를 잡고 어느 방향으로 움직일지 단계별로 짚어 주는 DoPoints 지원 서로 다른 각도에서 찍은 사진들 사이에서 같은 지점을 찾아 연결하고 카메라의 화각도 추정 가능 자연어로 설…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2026-12-27T00:10:02+00:00",
-      "url": "https://news.hada.io/topic?id=39760&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "f713d5fec33656bdc527f38f35595c202fd42429",
       "category": "연구 주제",
       "title": "[인터뷰] 배충식 총장 \"KAIST, 기본이 강한 과학의 미래로 간다\" - 아이뉴스24",
@@ -681,17 +527,6 @@
       "publishedAt": "2026-12-27T00:05:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4QzQzSTdyT0FwNGJrcFctYlU1ZFNXZFpIcmVvZnY4eWJzQXRpbmx4bVVobXhvZU1IenJBUm5ZdnpLQlR6ZldBSnhXYw?oc=5",
       "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "ffb4133533221f74fc02716d664e0da59b2df38f",
-      "category": "IT·개발",
-      "title": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
-      "summary": "Rust와 CUDA로 구현한 오픈소스 LLM 추론 엔진으로, Python, PyTorch, Triton은 물론 NVIDIA의 cuBLAS, cuDNN에도 의존하지 않고 GPU 연산 커널을 직접 구현 모델 가중치를 제외한 실행 파일과 라이브러리 크기가 Windows 19MiB, Linux 54.8MiB 에 불과하며, 일반적…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2026-12-27T00:00:04+00:00",
-      "url": "https://news.hada.io/topic?id=39759&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
       "tags": []
     },
     {
@@ -794,6 +629,17 @@
       "tags": []
     },
     {
+      "id": "71a2dcee364f6aa44418ba63c5e234207e7ade26",
+      "category": "특허",
+      "title": "현대모비스, 국내외 특허 출원 3000여 건...우수기술 포상 및 특허출원 지원 강화 - mauto.danawa.com",
+      "summary": "현대모비스, 국내외 특허 출원 3000여 건...우수기술 포상 및 특허출원 지원 강화 mauto.danawa.com",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-26T19:06:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByOC1tSjRaMnV4dHgxYm5sZnVfRm1wVjJmR1dCcnUwQjZCa2x6Q3BUWmtWbUZWZ1RxQS14YXkwemdwWkJHZk9UcXJIcEFkek5CX1puMGlwMEI5TFlhZ05fQ3FB?oc=5",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
       "id": "8da02f2016df6a00191410fce597b47d3cdc32a3",
       "category": "뉴스",
       "title": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
@@ -838,28 +684,6 @@
       "tags": []
     },
     {
-      "id": "6da1699f7607752fbb107e91341242fb4398bbcd",
-      "category": "뉴스",
-      "title": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show - CNN",
-      "summary": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T16:38:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "e4479b512bba4aec956914b46eb95048b15aa492",
-      "category": "뉴스",
-      "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead - CNN",
-      "summary": "Two crowd crushes at Christmas events in Nigeria leave dozens dead CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T16:05:05+00:00",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "096bf5a4475224af57f68aeec5b17ef7b2ed7d8c",
       "category": "특허",
       "title": "현대차, 내연기관 수명 연장의 단초 '신규 점화 플러그' 특허 출원 - 다나와 자동차",
@@ -868,50 +692,6 @@
       "publishedAt": "2026-12-26T15:38:22+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYRlRQWGh0UTZrZmIwcUVZQi1TUnFvNjAycThjS1Y4MUVFNEJYaXVWNURWNVY5MXR3M0wzWThzQjl0QV9wX19MNjJIc0JFY3NHT1FQd0xuQ2pJV0tWRUE?oc=5",
       "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "db3c5f3dd55eedfea853e128123185306ba900aa",
-      "category": "뉴스",
-      "title": "Number 7 raised atop One Times Square ahead of New Year’s Eve - CNN",
-      "summary": "Number 7 raised atop One Times Square ahead of New Year’s Eve CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T15:24:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZG42THpUWll5RjFOTWtqWWNra0hmdERrUjBWOThDRDJVQndhVWxwdmNESWFSeFYxQXlvUmZpQ2pwWWNCVm80Q0sxWkluU2VfNXlyeTB4ZEdUdlQwTjNWSHhvV0dIcDJKOEhlR2FuSDBsaVNnY2wyOFRoazJ2TjdIMzZTcVlGTWF3NFdKNFhoX1JaQno5Mnc?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "5c5cb160fe450757b429c9444f19b3c16312c818",
-      "category": "뉴스",
-      "title": "Seven killed in heavy snowfall in Indian Kashmir - CNN",
-      "summary": "Seven killed in heavy snowfall in Indian Kashmir CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T14:36:36+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03U2lOM1ZVVmFYcjNEZDcxX0E1QkJKMjhHMnI5Z1NBaVN0WXdLaTB6S1lLckc4VldiRGRhbG1GTDB5dTVrYU1TSHpOM182QmxSckRfLXlxRi1jQWRCZWJKRGs3VERSZnQ5a04zc0VyREdtcEpm?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "8027218d1a19455b9f41285d630116c2a4975287",
-      "category": "뉴스",
-      "title": "Russia unleashes attacks on Ukraine as Christmas truce ends - CNN",
-      "summary": "Russia unleashes attacks on Ukraine as Christmas truce ends CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T14:24:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnFvSDVSZklyWUNJR3drbFowTWljWlZmX0dLYkpCVGhLd1NsQ2hlZXJMQ3dwZXpmaHE5eXU1YzkxU285YnRGMDRFMGFzdnhqQkJ5a0pRRGdiM1RvWlNVbkswMnE4SENoWXY4V3FjQ0FGNDRsbk56U3cwWFVSUlNhNVhJTnlQRW02Rk1nTjRkendrUDh2U2RPSTJWQ2FwRGMwUmczaVQ3a1pvOHc?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "3919fc083852d3ca7a130beccb2e297ab348a404",
-      "category": "뉴스",
-      "title": "We handpicked 130 after-Christmas sales that’ll make your gift cards go further - CNN",
-      "summary": "We handpicked 130 after-Christmas sales that’ll make your gift cards go further CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T13:31:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTTNfLVBJUGxLS3c0c1dUbHFhR3I5UTBRNll0MXZYWlFtX1RwLTZQMjBMWlF1ZGVHRUd6eWZsS21VMEU3eGs5WENoWXZGYlNQQlpMOEZfcXZ2MU5ZbmNjY01JM0pUUzNhWF9wdFIwR2lRWFhqSE11aGItWTZlR05fb2VsSWZTQQ?oc=5",
-      "coverType": "news",
       "tags": []
     },
     {
@@ -926,17 +706,6 @@
       "tags": []
     },
     {
-      "id": "98938641ef476219506d58a99ecd17e0b852dd3d",
-      "category": "IT·개발",
-      "title": "What's happening with OpenJDK's Project Amber? - Reddit",
-      "summary": "What's happening with OpenJDK's Project Amber? Reddit",
-      "source": "Reddit - r/programming (Google News)",
-      "publishedAt": "2026-12-26T13:08:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUtIc3ZjWHFFX1hiVVBXU1lrUExSeVY0QkEwbWlMOFo2dERBTGZySTlzbFhSdGhHQmpLQ3NqQTQzaFpOT2otR0dkWWtESkdYUUVlbEQ0Z3lWbWtnb1RHWmNSSE1OcTg5SmhtUUNJSXB4YTJaZmg2dnFDZnFwbm5sVjNNcDAyaXRZb2hjcU1JYmVqbGgxeFVDZk9aZmtlS0U?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "ae99a3f2aa8500786739f5982ccfbda522b28371",
       "category": "특허",
       "title": "해외선물 대여업체란 무엇인가…특허·상표 관점에서 보는 확인 순서 - 스페셜타임스",
@@ -945,17 +714,6 @@
       "publishedAt": "2026-12-26T13:07:28+00:00",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xOE5GTHY0bGF2VDN0N24ySmdEaFhxWnhFaTFVYnlPQUdMdndsSlE3alIzQkNiM2NfRXdHd3VDaG11QkFycnBka2o5a0twanFwZF81cW0tb0pqYzkxOC1oSGs5V0d0YTBiTnJZSUpORFJVaE0?oc=5",
       "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "c66460d058108a4a4d4ea45995a419953b4a66ea",
-      "category": "뉴스",
-      "title": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry - CNN",
-      "summary": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T12:40:27+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUl3QVQxRlotVTVTY0xJZE5Ma3NkY3FXRV90ZGtTaWZvaUs3NVd3cE14WmQxSVBWVFAxVi0tMnBURnFXbTlDZjZ5OU5peDVmd0YwbzNOS1pBakdORXVuSkJOM1lCdjQyRHd3U18xdGxpWUJDcW1uTnhfUm1iZG1LaTRldkJVWjg4a2lyMWxrSk5qUQ?oc=5",
-      "coverType": "news",
       "tags": []
     },
     {
@@ -981,28 +739,6 @@
       "tags": []
     },
     {
-      "id": "45612aad552005f4ad77c49b8622a972bd39db4d",
-      "category": "뉴스",
-      "title": "Jet Li rewatches the $25 million ‘sh*t burger’ that changed his life - CNN",
-      "summary": "Jet Li rewatches the $25 million ‘sh*t burger’ that changed his life CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T11:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGxubzFCUkNzNUJiZkhnOG9CNV9tOElEbmtOMnpKOVhHM29neFFUbUdtR1FjSFYwekRLeXUwMDZndWk2Qkx6cW1KTW9zUWl3NEN1dXlVRmM5WW14VFFrdDZOdVhwNDA4M1FxUndOWGZHNUZxUmtPWnU4MUFySHhJdEEyd3ZyazZlWmhaU3lnV05VNlJ1dUFvN3FrOA?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "a10cfaecf37b76433efb27cd0d20130601159c0a",
-      "category": "뉴스",
-      "title": "The animals that owned 2026 - CNN",
-      "summary": "The animals that owned 2026 CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T11:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12Yjg5QmFXUm5iNDRYZ09WVWlBX09FLUZmd2NVaTNMUE04ZnZzMG5hTEdHdjh3dHZ1YXZDQWo3Y2hPWWtTakdRU04tX0VKd3ZicXBVcHVCNS1Kejd3ZDhJMlc0T0hGWmEwdGZycjJkNG1HSWJZdHAyWEpfRms?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "00e5fb0c14b77f84f6fbc7a1c77eaa8168235dc2",
       "category": "특허",
       "title": "“국제특허 출원, 두 번 제출할 필요 없다”... 캐나다, PCT 전자출원 시스템 ePCT로 일원화 - 특허뉴스",
@@ -1025,39 +761,6 @@
       "tags": []
     },
     {
-      "id": "ad2561f7cad8ca8c48149d6c90c58c39f18cc28c",
-      "category": "뉴스",
-      "title": "E-bike and electric scooter-related injuries are steadily rising. What a doctor wants you to know - CNN",
-      "summary": "E-bike and electric scooter-related injuries are steadily rising. What a doctor wants you to know CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T10:00:22+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUliYzZYbm94SlZibllEMmp4RkZlLXRmLWY5akh2bF9oN0xVeDdaZWVGQXdWWGxBcWdXNW9mbVhKWXFTUFQtNzFub0lVWmVmT0o4NzBfMF9GeUhlUzlaWUU1QzQ1Y2ZIeTJDUGh2bTE1Ml8yQ1dSVWd4LTJsMlBVdkw5S3RkeVRPeTl3ajYzSQ?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "ddf522ead7c421712ca2663076cf7f4f830b216c",
-      "category": "뉴스",
-      "title": "Five questions about the 2028 race that will be answered in the new year - CNN",
-      "summary": "Five questions about the 2028 race that will be answered in the new year CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T10:00:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmVrcHQ5OGxlYjBaNWJTaENnaFNzdUdRUk5zSW1rZWZqOTYyb0NuNDhIb3JFY0NUNWJLQWVnclpWVTREWGstVUtmRG9mT1hncU5vejlpejN5blg3YnR4TDZfa2t5bHFOM3BFU1B6QUxKWjAxbE0zaGhRTGdOb05CSVJmMGU?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "667a724f5d69227321ee7694467aac8cdacbb1f0",
-      "category": "뉴스",
-      "title": "Returning a gift? That could cost you - CNN",
-      "summary": "Returning a gift? That could cost you CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T10:00:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZktqclVTNmExaWplSlhJMkk3MUZSMGJ0RV93UTl2WlljV1ZpNzFFTER0MzkxWGh3LXdXdkU1WkdtZWRsNVcxTGJPMC1wa3dvdTV2cEhIUU9sMGxaN05MMnhDQ3dzcHdZWW1QTQ?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "1f6e8a9a1ca948f6a0e31c251852dc02716be211",
       "category": "특허",
       "title": "테슬라, 특허 출원 통해 언박스드 프로세스 공개 - 다나와 자동차",
@@ -1066,17 +769,6 @@
       "publishedAt": "2026-12-26T09:39:05+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wM1NTTk9QaERSTHl0S0dYZDlHODZ1bEdOYnpGaTFjVnEtYV9XTWY5TzlyaFVxWXZXOEZ4aVA0OHozeGVIYV9FQWczcDgzcjdwM0lnV19xV0QzSk51MVE?oc=5",
       "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "69ed2373f21f63d9e65e968eee80d52bae104093",
-      "category": "뉴스",
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists - CNN",
-      "summary": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T09:24:51+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTDNzRVc0Ml9Lc1ZmcG1uRnJaQ3h1b2pMaU5NbVNHSGVzZF9PUlh2Q1ZGNjc1ZEN5bVczUFBiT2tpOVZyVnkxdllldUtsMDJ1MTRBODV1ODJPWjV5NW5TVWswazdvUG1IWndJTkZGRzZ4ODhWekNOcURYUWVmcjlrNzNIdVIwN1l6RDNqRGpfSQ?oc=5",
-      "coverType": "news",
       "tags": []
     },
     {
@@ -1091,28 +783,6 @@
       "tags": []
     },
     {
-      "id": "f4d3b77e1285d18df659d0fac7b363847ec758ba",
-      "category": "뉴스",
-      "title": "New heart disease guidelines change how doctors calculate risk — and how you can lower it - CNN",
-      "summary": "New heart disease guidelines change how doctors calculate risk — and how you can lower it CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T09:00:22+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGVPNXd6OHN2WFY4bGk3YWxMcU16X2EtbGt2QVlVVEJKbUlnVzczc3VWV0JHcmtNdTJqZ1B3QWxPdGc1Q3RmaHNxem5uZ2pqUnBTY2RFUHJkS2s5QVd2a3ozUWc2X1l5Ymlqb3hXSVlTY25Jak8yeExrTTdRVmFtOHhFVQ?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "21177b9f0c879c19d327d9d46821433e9fe3c464",
-      "category": "뉴스",
-      "title": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder - CNN",
-      "summary": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T09:00:20+00:00",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42eEtSMmEtakN2MjRhaGE1OG1OUW1VUTR6OFZmNTNXa21IWm1STEhuTmw3V2h0Q1hOZHRBUnJ4SGNqM0JWNnExc0lQRTVhNXFTdmx0TklTeFo2b1lBbUxDUEo1cDVtZ2Z1ZVp5TVZ6NE5rYldXNXBHdzk5SQ?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "47595c85ea97547822c572916adb19037392a940",
       "category": "연구 주제",
       "title": "[진로 탐색과 전공 선택⑨·끝] 식품가공학과 가면 미생물발효연구원? 석사 이상 공고도 최종 0명 - 교육을 비추다",
@@ -1124,28 +794,6 @@
       "tags": []
     },
     {
-      "id": "515d1ae12497d2bfea66b962c6cf46fb337bd278",
-      "category": "뉴스",
-      "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China - CNN",
-      "summary": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T05:05:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnQ0MEh1QlJhak53bFlrRmh3LUxNOXhDRktIdjVNS25ldXFRanhWbV9zNzNCWDJNV3JFRWU0OHNPV0xicmtaMG9GSllHZk0yUm1paldMeGFnSUJWY1lKSU1fRGl3NnBNanNyajIxVzNCS0haY2s4bkg0NXdVS3RjcDFCUmlmZw?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "28016555c72cf351c81e39c8d86f55a73ad94419",
-      "category": "뉴스",
-      "title": "It’s getting crowded for humans and wildlife. These communities are learning to be better neighbors - CNN",
-      "summary": "It’s getting crowded for humans and wildlife. These communities are learning to be better neighbors CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T05:01:22+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYktYdDlVV1ROaHVPRXZPWTNMXzFmaU5yZlVMWUw1Wm01T1BYT3lCT1p1Q0JKTElwSkJyZXU5ZjVFZFpjRlhhNkNvRXR5WkVnbTBma3ExcGhLT3psYUVfM0lmMmJ0UGZnOENnd1laajRlTHozOW1VcVZPSVFZZGRPSF9scHBJakpQN1VOOVhzZw?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "18ebcd559c38655c763c8c7995a21db9f0499c1a",
       "category": "제품 출시",
       "title": "CJ온스타일, 국립박물관 협업해 '시그니처 향' 개발…제품 출시 - 매일경제 마켓",
@@ -1154,17 +802,6 @@
       "publishedAt": "2026-12-26T04:04:50+00:00",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12QldQYTJvVXRMbzlmcW9rU3BhaWx0aWM3dFRBZVpXX2tSZkdLbVVtelJzaF91QVhqcEsxRnE2VkVqM193R2duTmFPLXZKdDZSRXc?oc=5",
       "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "c42dee4892c8a0610af25f9b3c9d6331e2f01f62",
-      "category": "뉴스",
-      "title": "US warship spotted off the coast of Cuba - CNN",
-      "summary": "US warship spotted off the coast of Cuba CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T04:01:41+00:00",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oazh4Wml6ODJaX1c4V2JVSDVsT1NNYnBIaXVnRktQS3lVS08yNHYyRV9zbzFNNlEyYVR3ZXU1SlpBbGgtalh3REx1bFhLVjNlS1JNRUJ0Z1dFandLb2NoUU1xZ2h0cW1CbXVKSmtNQjRyS1UwNVEtbi1nZWk?oc=5",
-      "coverType": "news",
       "tags": []
     },
     {
@@ -1223,83 +860,6 @@
       "tags": []
     },
     {
-      "id": "9a4b80bb5560c723ddcad25afcb4de2feca04d57",
-      "category": "특허",
-      "title": "포드, 스티어 바이 와이어 기술 개발 위한 특허 출원 - 다나와 자동차",
-      "summary": "포드, 스티어 바이 와이어 기술 개발 위한 특허 출원 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T21:49:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnhIQTF2RHM2bnF5cDQ5N092Znd4dFcwMHZSUXFyeUdJTURNeTJ4b0d1eDVUQzdzRTF4VzBCc0RhMDhGMDRLMHNmSFdsUlN2SEhpa3JxSlhfSGlPMGFsS0N1S0NabUpjQ1d6NmNLa2ExWHRWS2lrRDV0eGM2Wk8xWjB0MVNEMU1sWUJCU0tlYU9PVktxQnVYZw?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "aaf0900e11a05e37fd997add35d23692c0903dc8",
-      "category": "특허",
-      "title": "단순 실수나 착오 등 ‘고의’가 아니라면… ‘특허권 회복’ 쉬워진다! - IPDaily",
-      "summary": "단순 실수나 착오 등 ‘고의’가 아니라면… ‘특허권 회복’ 쉬워진다! IPDaily",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T21:36:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQaFpvdHg0MmtFNmpfVWZ3T0NubDZLXzZBQ1F0aTF6Yzc2NWJmeTdqYUJQeGVTQjZ4OWhZX3FDNm9TdTRicVcyc0lrOEtVamtPN2dSUFVYVE0wcGl5akJ5SDJqUlo0WHNFLVl6YTRoNHRJX2Z3VGhsVHlTcFZrRGREVUNUd1h6WWRRTDh5cmJmMEdFVndaZmMybWtna0VQamd5aE9vZ1NmVnR4OGxOenZMdEFta2VPS3dBbmtzNHlGc3JWUXJVZWNSSmgwcUFGZG5ySTRrc0RzMmw4d05Kd29kaWJmQWRJb1pzZW4xNmFfZGpkdHBXalNoeVFSSUVzUDVuWXdMZzJESVdWZmpOeTBqeHpZM0x6Z2xoaFdFdXJwQ3BjbGJBY2VETXY4UHpnSXF5QjNOT2YteVhlVWNZaEhZWTV6T1ozQkpaUnVoSXBEVnQzS1A1UEotcS1uWFg?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "ab270128c61e07734b2f2de12ed42b10259251e2",
-      "category": "특허",
-      "title": "현대모비스 지난 3년간 전체 특허출원 8천여 건…전동화 포함 미래기술이 40% - 다나와 자동차",
-      "summary": "현대모비스 지난 3년간 전체 특허출원 8천여 건…전동화 포함 미래기술이 40% 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T18:12:45+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NT3NZZHdHQXptcU1MLTV4YUdMTnJfTEN5VUhnaWhpUDZhVUJkdlJhZEtBbWUtN09RVmZJTFFqeVpXTVVaVE5jQ0ZULTV2S1J2amVJQjNzbkcwX3luSmc?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "c0dc5801ed261f5134afef7cfdb426ff13c99633",
-      "category": "IT·개발",
-      "title": "Announcing Freenet 1.0 - Reddit",
-      "summary": "Announcing Freenet 1.0 Reddit",
-      "source": "Reddit - r/programming (Google News)",
-      "publishedAt": "2026-12-25T17:43:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdGhvcHZWR09ZMVZHLVp5b2Vpc25tT3FzazFIZ1VSNmV0TzZQQVNEZVNNZ3VLdWVkSk9mVFZXaHc0cHlVdGlFNE5OdzlxVm9QbVQ4SURFUDA1RUJ4NWw2bFVqUGhra1lTVzhzM0RjbXhKSzFPVER6MHZ5UWJoSkl0XzdR?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "8f7f9e09873c6f4d11032b0ad3c23d19b8d8e554",
-      "category": "특허",
-      "title": "주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 - 더드라이브",
-      "summary": "주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 더드라이브",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T13:52:18+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUcVR0Rkd1Z3c1UDhIVVE1YVB3YWdpWUs2UWdNQzltYlJhbXFkS1JOUWFrV1hESWwxRzRuNmM0RHd6QnVxUnl3UllBc0YtUWluYW1uNDlxMUp0RUp4RkxyZjZNdXo4MG1FMVE1bk90THLSAWtBVV95cUxQZmtBSHBKd256dndhT3RDOG5fTE91T0x6bl9nS1dfZWY0QUc4SmVDS2l3Nkd4Z09rRW13OFZ6WjF5ZnpmUFh1czlBWFpvdjlKRWpVUktnc2NnbzFZZlR1a01HWm5PVUZIUXh6bw?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "5098cfba444804c4bed9e1e17d97e26143ff29bb",
-      "category": "특허",
-      "title": "특허출원 '40호가창' 사용자들 수익 - 이투데이",
-      "summary": "특허출원 '40호가창' 사용자들 수익 이투데이",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T13:10:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOZ1VBSl81REdyaENfcGNaa2FlZXdQN3FwZXVha19yOHdxOUlCOGFlb2tTQ09WNlpxQzMwZEozVVZqaUY5OEFDdzlMS0lEYlMxdWQyMnJsaUV5MzRpakt1TnRCa2FuZDY4?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "342bc5219d0260100866ade8a58742d1ec529861",
-      "category": "특허",
-      "title": "XRP 커뮤니티 들썩인 리플 특허! 알고 보니 2024년 공개된 기술 - 코인리더스",
-      "summary": "XRP 커뮤니티 들썩인 리플 특허! 알고 보니 2024년 공개된 기술 코인리더스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T12:55:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yVXNCZXRrU1NFS2kzWjJ3VFV5RDRCbnVNSkVoUi0weURWMlNwZlp4aEdmaFJST3JLTWxsOUtuVHdGbDNPQ0UxQTF3?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
       "id": "173c97006c72843ca2ded6cc2c0a3410d4a25b87",
       "category": "연구 주제",
       "title": "꽝찌성 학생들이 제출한 110개 이상의 과학 및 공학 프로젝트가 성(省) 차원의 상을 받았습니다. - Vietnam.vn",
@@ -1311,14 +871,454 @@
       "tags": []
     },
     {
-      "id": "fc2b291f3043f69e923e9fba7c5e5f4574e95824",
-      "category": "특허",
-      "title": "리플, 달러-XRP-페소 국경간 결제 특허 추가 출원 - 블록미디어",
-      "summary": "리플, 달러-XRP-페소 국경간 결제 특허 추가 출원 블록미디어",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T09:58:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OZkNQN0VKUm9zZ1FKSHhRSEtYSWFZZ2NrQllSLUhkcHdZN2tSOXVGeHVXMTNvX0EwQTJzczYyY2dHZzkwcXh2eGFSZHZNbC04d0xWR29PSXQ?oc=5",
-      "coverType": "patent",
+      "id": "bafac4211324675ad1d75c3258c823e46ee3e274",
+      "category": "연구 주제",
+      "title": "[윤성임 AI에이전트] 오픈AI, 추론 연구에 사전 안전 승인… 과기정통부 '과학 AI-Lab'도 첫선 - 파이낸스투데이",
+      "summary": "[윤성임 AI에이전트] 오픈AI, 추론 연구에 사전 안전 승인… 과기정통부 '과학 AI-Lab'도 첫선 파이낸스투데이",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-25T07:50:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82eW56X0tDSVVXNmhjdjEyRFF3X2dmOUdqbEhma1dtZDlOVngzWU05Szd0ei1ndmhXX3pXRndjZTdQQ05rZ1BHR0QzSFhjMXhhb0VMNm5XVFR4ZFFROVN4Wmlvcm90UEVublZBcw?oc=5",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "e4922fa1410369dfef46dbb9a4deee3516b370cc",
+      "category": "제품 출시",
+      "title": "오픈AI, 첫 AI 기기 출시 앞두고 한국 시장 공략 인력 채용 - 전남일보|진일보",
+      "summary": "오픈AI, 첫 AI 기기 출시 앞두고 한국 시장 공략 인력 채용 전남일보|진일보",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-25T07:11:46+00:00",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xb095WHNaUTZsYm9xRWtfS2NtbnNpaDMwUUE4T0tJMEVEcnl4TkwyUVgzd1RFQXJEdEdPRXdpWUl1SGN4Ul9sd2N6ZGZBaDhBVVRvNnFaTFUxd1NQNEhkNy0zQkFyRUdwMWhSdG0ycw?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "071f077d66798924887e825aa2182750017bd8b8",
+      "category": "제품 출시",
+      "title": "해리포터 마법에 빠진 K뷰티... 새해 한정판 출시 예고 눈길 [최기자의 화장품 털기] - 시장경제신문",
+      "summary": "해리포터 마법에 빠진 K뷰티... 새해 한정판 출시 예고 눈길 [최기자의 화장품 털기] 시장경제신문",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-25T04:24:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yRHYtQXJuSG9oTmEtV1FkM0JyYkxMSjdDMUhJQzJxeDVaU19XYTBnQjFVSjFTbTYzRjhsRE9pRFBES1ZOUElFZHZ6RTBHMFZaRURma2NtQ3JrdEx4Snl3cGFXMHdtNGplUXBVSUQwdFI?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "75bc95799044096eaf26fd7d57938e2f6eb11c3a",
+      "category": "제품 출시",
+      "title": "오픈AI, 첫 AI 기기 출시 준비 본격화…서울·도쿄서도 인력 채용 - 뉴시스",
+      "summary": "오픈AI, 첫 AI 기기 출시 준비 본격화…서울·도쿄서도 인력 채용 뉴시스",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-25T02:45:44+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wMndGX0VEb2VTX3IzN1k3TENzVEtKV0Z4UUZBM0ItMThTLVdKWG1GNzdtbjBuRWhVVU5sNGV5VGlEVFZfTTZTUnVDUmVsdjlLT2tWTEJPYUdNTUh3V21FN9IBeEFVX3lxTFBhSVBBVHZjSTNNUk8zc1dGLXVFSmltZGZyVXBQMS1JSWtpZF9WSFk0MEdUOXZnMy0zSHVHSkI5VDdOaHoyNV9INkVzTzVua3RCRUNFRHpjSWpqZWNqUmNWd1FtREdPT1d2RUpGLVhHZ3Jnd3NrZ1dGZA?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "154b3798a7598798134e41c9c33e77b0096422e7",
+      "category": "제품 출시",
+      "title": "오픈AI 첫 '인공지능 스피커' 한국에도 출시할까, 하드웨어 마케팅 인력 채용 - 비즈니스포스트",
+      "summary": "오픈AI 첫 '인공지능 스피커' 한국에도 출시할까, 하드웨어 마케팅 인력 채용 비즈니스포스트",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-25T02:44:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DTU0wV0dDUWc4NXI5eUVhTWRzNWRWbmJyLU90YjhmRzBiekZ5anN1dEE5ZHI1aVotVHd4SE8tNS1uS01vVDBqTzk3dkJZc3lQX2FYRUpEa2FyeEpDNEsxSFI1SXhXb0o3TEkxaU53dHFuREE?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "0253d54c74fcedec2b11b07410c164087868c72e",
+      "category": "제품 출시",
+      "title": "오픈AI, 첫 AI 기기 출시 준비 속도…한국 시장 마케팅 인력 채용 - 아주경제",
+      "summary": "오픈AI, 첫 AI 기기 출시 준비 속도…한국 시장 마케팅 인력 채용 아주경제",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-25T02:15:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MbjJJLWhFLU9pMUtORG1iSlZxREllcXVwTEN5aEJEOHNjeWE4a2hOTWFCVW85LTI2ZFRSY3ZuUGRaX0Y0NFBqeDdKNjVmdWFLR0FQaVFTb2lVZw?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "30cc33d5aac944a8f15d2075a94e5a21cce129e9",
+      "category": "제품 출시",
+      "title": "오픈AI, AI기기 출시 채비…韓·日 마케팅 인력 채용 - 이데일리",
+      "summary": "오픈AI, AI기기 출시 채비…韓·日 마케팅 인력 채용 이데일리",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-25T02:00:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVXR5NlpJSzJXRmZiUmhkdnZ0dVZnWDJXOXk3T0ttdlhsVHRIM0UycUJuLXVBeHdHVXViM3BWRlktd0pLZlU2Mzk1aVZDQ1FYV1l4ZXg4YXZRREF5bHZna1ZyQlRQeTh6TjhHSlY3Z3hfYTNuRVJMV1VUQTBFUGhEQQ?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "920de0f18cdfe7cda37cc288d255225d5722b8d4",
+      "category": "제품 출시",
+      "title": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나 - 한국경제",
+      "summary": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나 한국경제",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-25T01:35:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RMlFhQWl2REFxcVlVbU03QjJmSUw0VnZHSGRKOE9FbGRxeFRrdERGV09LVERhdVJuZ3MyVEdmTUpRajRvR1NzczgyS3JaTVl5OVFhVF8zVnhTdw?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "09e813ed2e7b0b6d91f973b6487d860ebc36bb67",
+      "category": "제품 출시",
+      "title": "\"없어서 못 팔았다\"…2026년 대한민국 달군 과자들 뭐있나 - 지디넷코리아",
+      "summary": "\"없어서 못 팔았다\"…2026년 대한민국 달군 과자들 뭐있나 지디넷코리아",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-25T00:21:54+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXSUNPS1FaNkF1ZTU1Q01TQzBYMFo1S0pISmUwR0kyMVM5WlR6S2hLUjRaejZmMHdLVnp1WjJwc2Uzdy1lOXQ3NW9QcUJ1Z3BTQmY4Yk9B?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "432cfaf637d246f2e9389485ab8f81d272fa9769",
+      "category": "IT·개발",
+      "title": "설치 수 1위 스킬도, '안전' 판정을 받은 스킬도 악성 코드였다",
+      "summary": "설치 수 1위 스킬도, 보안 검사에서 '안전' 판정을 받은 스킬도 악성 코드였다면 AI 에이전트 스킬은 무엇을 보고 골라야 할까요? skills.sh에 올라온 악성 스킬 약 1만 개가 왜 걸러지지 않았는지, 사람이 승인해도 AI의 실수를 놓친다는 문제를 카카오페이 QA팀이 어떤 검증 구조로 풀었는지, 글을 쓸 곳에서 말하…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-25T00:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4129",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "d3d74225b5c3bd1b1ff1c1391cbc343f99f8097c",
+      "category": "기사",
+      "title": "[시사금융용어] AI 브레인 프라이(AI Brain Fry) - 연합인포맥스",
+      "summary": "[시사금융용어] AI 브레인 프라이(AI Brain Fry) 연합인포맥스",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-24T22:30:16+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45MnoxWk5yMHNmWnp5UGVUa1pncUIxSTZ6OFhmV1pmR2ZEVHdCWDJZQmFoVTRTTjUzdmtDY2w5VDM5QlI4QUVmTDNUWTFXLTNTRm1fTmV5di1EYlFfSlJrWFppdkUtdGwzOWFCRFgtWXnSAXRBVV95cUxNRFI1TnFpTzQxMnFQUHcyXzZrRjI0VHlYSXFMYjdBa2F3cndTWkFMcHFDb3NJb2w4UkRFRXAwTzM5SDhZOFcwVmRQOVpRZDZPSU8yTDYwWkZFYTQ0RmFYbG1kaGtsX05CUUFOT2ZHOGhqS2hqUA?oc=5",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "a0ab89d1008e9e9ae6889e6c094eff8085fa3e14",
+      "category": "뉴스",
+      "title": "[영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\" - 연합뉴스",
+      "summary": "[영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\" 연합뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-24T08:08:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80a0ZZWlpLSDRCU2hHWnhWT2drNVJaUlR0b1pxN19lMUVJaThkbWZ2Q0QycjB0czNDbWRTblFKSGRyamwwc0pZcVVUZ0xFalJYR2xWNnI1Y01hZ0XSAWBBVV95cUxOSG0xMl9Za21PVEV1MW51NkZybXdmMmpLb29uVzc2RUVRUUR5cjl2Q0hWTkhySVI2VUxnNGRjQ1paVEFlcF9Zb011eGtUajlOdW00eVJobXhITWVfY0FPbWs?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "65d7f6d0c273bd3b956aed6c440e4a8b755049e1",
+      "category": "IT·개발",
+      "title": "이케아는 AI 시대 오프라인 UX를 어떻게 실험할까?",
+      "summary": "이케아 코리아가 연 엑스플로어 스튜디오는 완성품을 선보이는 쇼룸이 아니라, 매장과 온라인몰처럼 실제 구매가 일어나는 현장에서 아이디어를 실험하고 검증하는 공간입니다. 들여다보면 아이디오(IDEO)의 인간 중심 디자인(HCD) 프레임워크, 즉 탐색·개발·도입 세 단계를 교과서적으로 실천하고 있다는 걸 알 수 있는데요. 이케…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-24T06:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4127",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "c26df307bdee20f1ce8adba496bc0645cc80402d",
+      "category": "IT·개발",
+      "title": "FDE 해커톤 대상 수상자가 구현보다 먼저 한 일",
+      "summary": "지난 12월 12일에 열린 FDE 해커톤 '포워드톤'에서는 참가자들이 실제 기업 다섯 곳의 AX 과제를 받아, 기업 담당자에게 직접 묻고 답을 들으며 해법을 찾았습니다. 이 자리에서 대상을 받은 정정훈 님은 무언가를 만드는 데 시간을 쓰기보다, 기업 담당자와 다른 참가자들의 이야기를 듣는 데 집중했다고 하는데요. 그러면서…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-24T05:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4125",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "38ab6a25e258004b51cdf2f8c74d21565cd725c1",
+      "category": "뉴스",
+      "title": "대진대 최초의 학생총회 열리나…소집 연서명 500명 돌파 - 포천매일뉴스",
+      "summary": "대진대 최초의 학생총회 열리나…소집 연서명 500명 돌파 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-24T04:12:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5YdV9KTTdFZGtmS0lMNk9maUhwaEFjaWVFQWpKR2lzcURGbmh5YnBVRllfWm9fM0R2MWpOV3R3?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "a217ee6901779126bd6079ec25eada078c733ea7",
+      "category": "기사",
+      "title": "부산시, 도로 함몰 예방 공로로 대통령 표창 - 비즈월드",
+      "summary": "부산시, 도로 함몰 예방 공로로 대통령 표창 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-24T01:21:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wazRfTklCc2xzd0MtbmU2N1h6RFhRTjBsRkVzZ1VXZVdWT19PTW5LcFJrc0VEN0hBbkhfNENSLU5xY29EVUxFSVJJeXlhQkJybDBqYk1zb0w4UElLLU9aTzlYSHZvMFR6Tnc?oc=5",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "6c7fd4441959072a158d3413f036d5a1acd1cf93",
+      "category": "IT·개발",
+      "title": "공공 SI 표준정의서, 이제는 클로드 코드에게 줍니다",
+      "summary": "AI로 화면을 설계하다 보면, 한 장씩 볼 때는 그럴듯하던 화면이 이어 놓았을 때 서로 맞지 않는 경우가 생깁니다. 낯설지 않은 문제였습니다. 공공 SI 사업에서 개발자 수십 명이 각자 화면을 설계할 때 생기던 문제와 같았기 때문입니다. 그때 쓰던 '표준정의서'를, 이번에는 화면 기준을 정리한 마크다운(.md) 파일로 만…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-24T00:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4123",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "44ee219a9ff53ce482801885223019ff4ea20bfa",
+      "category": "뉴스",
+      "title": "알리바바서 엔비디아 최신칩 사용확증 찾은 청년…\"우연히 발견\" - 연합뉴스",
+      "summary": "알리바바서 엔비디아 최신칩 사용확증 찾은 청년…\"우연히 발견\" 연합뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T22:51:19+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55a1pXOFE2MGxqb05QUkkyVW8zLUlNdDc3OTdIYWUtZ2VCcFRGV1B0X1FHVVdYYnhtSFI1d0U3QXpicXZYUk5ZeFYzNDVvcXBLQV93bGtPVWgwSVXSAWBBVV95cUxNNmJGVngyRl9Fc0htTzdLN0YwamtBcVZFTmNmaXJBU0ZYTXdWWnpadUZYWTJBUlNJZzBGZnJ1dmdKSnpVWmpkakVZS1gyM01NYkk4eW1uN3BCQWhxTkZEczM?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "41607a0f02c70cc605455b8c53e964fbe175c34a",
+      "category": "뉴스",
+      "title": "한미, 전작권 전환에 맞춰 '작계' 최신화 방침 - 연합뉴스",
+      "summary": "한미, 전작권 전환에 맞춰 '작계' 최신화 방침 연합뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T21:21:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUk9QSjdROUs4T3RTX1M1X3FsVXEzOXpBX3diV1UzSWJFa1dlWm9lS0hacGk4c1BwNlhMYVFTNm1wbzNJVUVHMER6Zmxic1BORzdWcGdTVWRrbzDSAWBBVV95cUxQb3Ntd0loTTRUcDdud2liT3ZPTW9JeU1rWkpGUjFqclV6SG1jLVJTWUg4aHBRMjVxcm9LVGJjWU91M2RuTVBSZ0xlbzIwN0VkVTVjQktwLW0yQ19QT1NyWTk?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "40ff6be137386ec8c68303b8ed676f4114f4784b",
+      "category": "뉴스",
+      "title": "포천시, 2027년 1월 1일 자 간부공무원 16명 인사발령 - 포천매일뉴스",
+      "summary": "포천시, 2027년 1월 1일 자 간부공무원 16명 인사발령 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T08:07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBveGl2WmVEVzZyNlR2MTVzT3hCOURodkhWSURTUUxIcW0zam44dWlYWF9XY242X3F6cWpQbl9R?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "d00edd7907398a6367d6be680788ab4882b380d5",
+      "category": "기사",
+      "title": "이대학보, 시사IN 대학기자상 대상 수상 - 이대학보",
+      "summary": "이대학보, 시사IN 대학기자상 대상 수상 이대학보",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85cWswdkFfeWlwQWdCQktCa0ZJbGx6WUplNVNuNVNyeURsQXBzSDNjRkFrRnRpYXpfbUVCdll0OEY0UTZIODZneWJQT012bFB0Ri11OVRacUJDVzdzazhEc0JhdXRoWV9vdnfSAW5BVV95cUxOdEItZGFLN0twSXhtQTFrVlVTSURHVERFY1RrWmRBUWI1di05UEJYYkhycUtnUEN5QUVhaHVfQUZEMXRPd0JYWUdHaEQ5MkdYYl9FMl9TalhBc0MzbU5jN0tQVDNsUFJVVklUVHpIZw?oc=5",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "60f45440ac45f325887e3bd4ca03c0e598f8d831",
+      "category": "IT·개발",
+      "title": "AI 에이전트 10개를 MCP 공용 기억으로 묶은 관제 구축기",
+      "summary": "AI 코딩 에이전트를 여러 개 함께 돌리다 보면, 일은 AI가 하는데 정작 지치는 쪽은 사람이라는 느낌이 듭니다. 하루 100개쯤 되는 판단 요청에 답하다가 나중에는 읽지도 않고 yes나 okay만 치게 됐다면, 구조부터 손봐야 할 신호겠죠. 그래서 프로젝트별·전문 영역별 에이전트 10개를 총괄 매니저 중심으로 묶고, 모…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-23T05:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4124",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "3cd47210892a6df187cee9b8a0f17daf4b139be0",
+      "category": "뉴스",
+      "title": "제3대 포천시체육회장에 정종근 회장 연임 - 포천매일뉴스",
+      "summary": "제3대 포천시체육회장에 정종근 회장 연임 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T02:42:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9raHZEdE9rdUR3U0liblpzMDYyaDktTVdxb21jeU1JX0hBQXV5UW5zSzJmMk1hdUFoS3pfNkJB?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "474f2acbdefde57f1c2aa6eb0774e7f056682d00",
+      "category": "뉴스",
+      "title": "마레스카, 뉴캐슬전 앞두고 최신 팀 뉴스 전해 - Manchester City FC",
+      "summary": "마레스카, 뉴캐슬전 앞두고 최신 팀 뉴스 전해 Manchester City FC",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T02:02:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzFhQjUxMDAyX2Q5UDhHTlZKdnZLemQzdmExaDl2N2N5SmwzaE1uS2NpOTJPYldlTm9TS1o2VGV1d3lSRURyVXJ4RWZZeEtQWS16RzhrbzFkYWdxZVVCUVBRcFM2QnQtcU50UVhTYnZTSnRWMzRxSXRSdnF5cnFLUm9yTmlzenVzaHRYSTd3dU5KdTBCUFNfcWFVQVFwVTVNQkRxTHlCaHNwTXczQlp6MVVqS2NZRUhS?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "af36314ad517ef61948f4900d9bdda3fd69a0198",
+      "category": "뉴스",
+      "title": "한미, 전작권 전환 맞춰 작계 최신화…강신철 \"당연히 업데이트\" - 연합뉴스",
+      "summary": "한미, 전작권 전환 맞춰 작계 최신화…강신철 \"당연히 업데이트\" 연합뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T00:46:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJTUZCZFZwS0FfcVhVd1F6YnVGeE9nZFl1NTJld2d5ZGloS0JUdzF4U2RPTlhqSjRhNS15MnU2a1ZSNk93TXZtQkszcGpLeUVYb2ZfdTJyYVY1TmvSAWBBVV95cUxPa3M5S0hieDk4WTlRWElRcUd5NjEtdXFQM3drMmNTM1M0Z0dQYVRLMDVqdmxIdTZCbFRaNVIzbnBEV0xzNmJKdm9tdUh4aWdfOXI2eUxzVEYxWkNOT0dibVo?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "f25eb12c6b71f7e68ef942ba701e6666dfdb0c1e",
+      "category": "IT·개발",
+      "title": "실제 카드를 재서 그리는 스켈레톤, skullet 도입기",
+      "summary": "로딩 화면은 늘 '나중에 다듬자' 목록에 들어가지만, 검색으로 처음 들어온 유저에게는 그 로딩 화면이 곧 첫인상입니다. 스켈레톤은 회색 박스를 그리는 일이 아니라, 진짜 카드가 들어올 자리를 미리 잡아 두는 일이라는 걸 skullet을 도입하며 다시 확인했습니다. Next.js 공개 페이지에 실제 카드를 샘플로 재서 그리…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-23T00:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4120",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "c4cc3f1b06f4ae2d4b3cccb6c4b2ffb637b4e52e",
+      "category": "기사",
+      "title": "[오늘의 국회 게시판](23일·수) 국회 일정 - 투데이N",
+      "summary": "[오늘의 국회 게시판](23일·수) 국회 일정 투데이N",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-22T20:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzeUJXRWM0Rm9FVkFCQ08yd1NfMy1oZE5Ba3NDOG1hS1hOaWFXOWFrWkw0M0hxdlpMUkQ1TXVpM0JaaEtKOURHek1XZGNST25yb3RwNWoya0xmWDdQcFdOYTNoMzhvWmPSAWtBVV95cUxOaFVhNVd5ZXlieGhyNFcwWldxNXhFc0t5dHpVejBXNlBCbzhjZ3VZSW1QbzFTemlqQW9uNC05blpxSzNCYVRidm5EazFaaXVQT0dYM0lfMFlwUXNNZ3ZtX0dyTmFhVk5BQ2RhVQ?oc=5",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "9f26972af338687d0464dcec61d16d89dd835f75",
+      "category": "뉴스",
+      "title": "정부, 공사비 현실화·하도급대금 지급기한 단축 추진 - 대한전문건설신문",
+      "summary": "정부, 공사비 현실화·하도급대금 지급기한 단축 추진 대한전문건설신문",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-22T08:49:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RTlEZVNQQzVTMlRnc2ZVQUFRTmJzMzlwXzJzeFFRRUZEeGxEVEoyV0hXVVFxV0xHRVhsLXZ0bl95MlFzc3dXZEI0alcyTWxkbEpHOE92RWd3Y2E5clFUTG5QZlBqa2Vn0gFsQVVfeXFMTklVMjlDa0xsOUtKVGJJejQ5Zlh1Xy1NSGMySTZuaEtWc282TU5URXRISG55VlhJVThzWFA1bmx6dEFNTUJKeFFRRnFqZ2pqRUFKUGQ0UF9hZ01uSXVMQi1wU0ZycVFDT2RrWERh?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "11220dbdce40b7e290a377437a97cf332447672f",
+      "category": "IT·개발",
+      "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
+      "summary": "디자이너 없이 혼자 모바일 앱 ‘잇다’를 만들고 있습니다. AI 덕분에 개발 속도는 빨라졌지만, 만들어 놓고 보니 정작 저도 쓰기 불편한 화면이 많았는데요. 그래서 Claude Code에 Mobbin MCP를 연결해, 실제 앱 화면을 참고하며 일주일 동안 잇다의 화면을 고쳤습니다. 시간 계산을 사용자에게 맡기던 일정표, …",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-22T05:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4118",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "4fcf30a75d878d0a497d1e274971a94bea2b5592",
+      "category": "뉴스",
+      "title": "포천~광주 고속버스 노선 12월 29일부터 운행 - 포천매일뉴스",
+      "summary": "포천~광주 고속버스 노선 12월 29일부터 운행 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-22T01:28:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HYnJLcU0tWTduMDczVGZheDhpODNWZmxsTklORHlkNU1wQmNzVnJUV3gwemJkcmk4MUY0Sndn?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "c6c9d60ebe4c7c33635720b337f676928cc483ca",
+      "category": "뉴스",
+      "title": "26년 12월 22일 화요일 최신 뉴스/시황 정리~ - 네이버 프리미엄콘텐츠",
+      "summary": "26년 12월 22일 화요일 최신 뉴스/시황 정리~ 네이버 프리미엄콘텐츠",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-22T00:32:22+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYnhWbWdVZWhOQmk5alY4ZndaVUF6Nk1uUW1lZmxDTmxhUUdDRjFqLUFqN3pWclVEa0dSazNZUDNWcFBMYXlZLUx4Vm50ZWFXbXhXSi1ZS1AzYjN1YzBaQkxURmN3WWNsNHRZMWZLaV9idEZCR0JaMDRCMjFJemU0SEpURGFCZHJNeE55Y2MzTnhWeHVRaGlZ?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "ef54b6ccaa98d3a1d8be7e80c79175d1c82e71ab",
+      "category": "IT·개발",
+      "title": "정부가 키우는 ‘K-FDE’ 2만 명, 어떤 일을 할까?",
+      "summary": "정부가 FDE를 정책 이름으로 내걸었습니다. 산업통상부는 2027년부터 해마다 약 5천 명씩, 2030년까지 2만 명을 길러 그중 1만 명 이상을 제조 현장에 배치한다는 'K-FDE 육성방안'을 내놨는데요. 국내 제조기업의 82.3%가 아직 AI를 활용하지 못하고, 가장 큰 어려움으로 인력난을 꼽은 상황에서 나온 계획입니…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-22T00:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4092",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "039bbf715827b76c762b9fa817d343329a330c60",
+      "category": "기사",
+      "title": "부산시, 관광기념품점 브랜드 '부산슈퍼'로 통일 - 비즈월드",
+      "summary": "부산시, 관광기념품점 브랜드 '부산슈퍼'로 통일 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-21T07:07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oeGxha2w3TXJKVGRSX21LTUgzZHYwTURTVUxXVVQ5SFFMV055WmlUT3p6dnBxd3ZkbW1FUTBfa0QzZXIzaTU1Y1owR0F0UjRXQS00cHdqZlQyYWpBelFIaEVJZmVWWndqdTFr?oc=5",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "a2582de435d2040c1ca66e2773014e86b72d8464",
+      "category": "IT·개발",
+      "title": "초보 AX 담당자가 놓치는 AX 순서: 유통 회사 8곳 사례",
+      "summary": "유통 회사에서 AX를 처음 맡은 담당자들이 가장 많이 묻는 질문은 AI로 이 일을 줄일 수 있느냐는 것입니다. 그런데 함께 문제를 풀어온 유통 회사 8곳 가운데 AI부터 도입한 회사는 없었습니다. 전기자재 유통사 F는 품목·재고·주문 자료를 한곳에 쌓을 ERP부터 만든 뒤 AI를 그다음에 두었고, 의료기기 유통사 E는 카…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-21T06:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4102",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "7103d2d632490c0076db9d298db1829e1a2ad75f",
+      "category": "IT·개발",
+      "title": "OpenCode는 왜 Tauri 대신 Electron을 선택했나",
+      "summary": "타우리는 가볍다고 알려졌는데, 왜 무거운 일렉트론으로 갔을까요? OpenCode 팀이 2026년 5월 타우리(Tauri)에서 일렉트론(Electron)으로 갈아탄 이유를, 두 버전을 직접 설치해 시작 시간·번들 크기·렌더링을 실측해 대조했습니다. 번들 크기는 2배가 됐고 창이 뜨는 시간은 6배 길어졌지만, 서버를 내장 노…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-21T05:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4100",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "ae63d11215392135f9ed0b20465c244fcca446f7",
+      "category": "IT·개발",
+      "title": "Claude 스프레드시트·화이트보드·데이터, 매달 하는 일에 써 보니",
+      "summary": "지금까지는 Claude에 표나 일정을 만들어 달라고 해도, 그 결과는 대화 창 안에서만 확인할 수 있었습니다. 표는 엑셀이나 구글 시트로 옮겨 붙이고 일정은 캘린더나 노션으로 다시 옮겨 적어야 했는데, 숫자 하나를 고치고 싶어지면 그때부터는 Claude가 아니라 제가 직접 고쳐야 했죠. 앤트로픽이 이 마지막 단계를 Cla…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-21T00:00:17+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4095",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "26b8ff32bfad686b4cf4e588d481c31f217aa929",
+      "category": "IT·개발",
+      "title": "QA 1명인 팀, 클로드 코드로 테스트 시나리오 쓴 3개월",
+      "summary": "제가 일하는 팀은 개발자 6명에 QA 담당자가 1명입니다. AI 코딩 에이전트를 쓰기 시작하면서 화면이 하루에도 몇 번씩 바뀌고 있고, 11월 한 달 동안 제가 만든 커밋만 268개였습니다. 그래서 QA 담당자가 테스트와 판정에 시간을 쓸 수 있도록, 제가 맡은 서비스 3개는 AI 에이전트와 함께 시나리오를 만들어 넘기기…",
+      "source": "요즘IT",
+      "publishedAt": "2026-12-18T05:37:52+00:00",
+      "url": "https://yozm.wishket.com/magazine/detail/4094",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "44841aecdb6eec345b7f25cd8bc920654c35fa11",
+      "category": "기사",
+      "title": "국회기록원-대통령기록관, 입법·행정 기록 잇는다 - 투데이N",
+      "summary": "국회기록원-대통령기록관, 입법·행정 기록 잇는다 투데이N",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-18T05:10:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pb0xHeER5OWg2X2cwWGIxZlpYWXN6akx4XzRad2hiYk9pNXpWZWZDTm5EUnd2eEVNeGdDTmV4aWNHRXNHM0tBcG51TVJHd2x3eHRmd1pIZnBDSTI3NVFMd0ptZlFiY1nSAWtBVV95cUxQV29YZU5nSDE3N3RCV293TURYWGVrN240WUx4SFZWd0FSTkg2eWtkRzl3eWlqRVM0SDY5cmZEWldHRUlRNXNHdWhENHI1OXAyLThJd056dm5WRU9oRGNRdk92VEFkUS1GNnJ1TQ?oc=5",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "889e5ce2e63b6429cea857b1064648db636d23fd",
+      "category": "기사",
+      "title": "담양군, ‘보훈회관’ 개관식 가져 - 비즈월드",
+      "summary": "담양군, ‘보훈회관’ 개관식 가져 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-15T07:52:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZlB1N3F0S0Y3akoyZ1A5Y1BWZWprdTNyblh2aXA3N3p6dGFiMlBCNHcyb044WkRDS3ZyOVNGVXM0SjlRWGVlSVUwaXI1Qkx2MjZvbkhuVVJkV01SdTVTS2pnSE5iRVl5LU1N?oc=5",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "6494a29bc83b28279290a075054c01c1dd9e74a6",
+      "category": "기사",
+      "title": "[시사금융용어] 에브리싱 크래시(Everything Crash) - 연합인포맥스",
+      "summary": "[시사금융용어] 에브리싱 크래시(Everything Crash) 연합인포맥스",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3S2RrTEJYenNqYWNSUG1PbHJ4ZVl0THFFZU5FdndqcWJJSnpYZHRBd1VWd1RLNVljUXBsSjhMajlkTVZrZWpPZl80XzVINzRCbmhlSElkamItVWFHZzhsdE1FWGFzTGNZR2JSOTNEbV_SAXRBVV95cUxOWnJ1WUtNY0lZUXR1ekI4bzVacS03aHlxSzB4OW1Yblllc1A0Ml81eDRFbzgyTGtLbnltMG5QR0l2cGRuZVRvOVZGckxPTm52NW5KSUt4THBjVFhWd2p2bC1IQUZTcnZ5dnFVbmMyLXVoMmRFMQ?oc=5",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "4d4d492331d575d7f81252374c4fc086033c7e80",
+      "category": "기사",
+      "title": "화순군, ‘제7회 장애인한가족대축제’ 열려 - 비즈월드",
+      "summary": "화순군, ‘제7회 장애인한가족대축제’ 열려 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-11T06:16:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XQ1k0LXdpVnRWSnFzVzQ4bmNKdFkzRlZZMVh3MnQxUXM2S1RjX09fUFVLVG1vcTNXd3pwaklUOTVMRElhYXktTDBOSGlSbmVEM1l2UnNmMF96WlpoZEJDT2g2UHJQeGRxaEFR?oc=5",
+      "coverType": "article",
       "tags": []
     }
   ]

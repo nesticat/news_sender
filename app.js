@@ -2,6 +2,7 @@ let items = [];
 let activeCategory = "전체";
 let visibleLimit = 20;
 let sortDirection = "desc";
+let renderedItems = [];
 
 const badgeStyles = {
   "IT·개발": ["#eaf0ff", "#155eef"],
@@ -96,6 +97,21 @@ function renderTopicTabs() {
   topicTabs.querySelector(".topic-edit-button").before(...tabs);
 }
 
+function moveTopicBySwipe(direction) {
+  const categories = ["전체", ...topicOrder.filter(topic => visibleTopics.has(topic))];
+  const currentIndex = categories.indexOf(activeCategory);
+  const nextIndex = currentIndex + direction;
+  if (nextIndex < 0 || nextIndex >= categories.length) return;
+
+  activeCategory = categories[nextIndex];
+  saveActiveTopic(activeCategory);
+  visibleLimit = 20;
+  renderTopicTabs();
+  render(filteredItems());
+  topicTabs.querySelector(`.topic-tab[data-category="${CSS.escape(activeCategory)}"]`)
+    ?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+}
+
 function renderTopicEditor() {
   topicEditorList.innerHTML = topicOrder.length ? topicOrder.map((topic, index) => `
     <div class="topic-editor-row${customTopics.has(topic) ? " custom" : ""}" data-topic="${escapeHtml(topic)}">
@@ -169,8 +185,39 @@ function setSavedIds(ids) {
   localStorage.setItem("newsHubSaved", JSON.stringify(ids));
 }
 
+function getReadIds() {
+  try {
+    const ids = JSON.parse(localStorage.getItem("newsHubRead") || "[]");
+    return new Set(Array.isArray(ids) ? ids.filter(id => typeof id === "string") : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function updateReadState(card, isRead) {
+  const id = card.dataset.id;
+  const readIds = getReadIds();
+  if (isRead) readIds.add(id);
+  else readIds.delete(id);
+  try {
+    localStorage.setItem("newsHubRead", JSON.stringify([...readIds]));
+  } catch {
+    // Keep the state updated for this page when storage is unavailable.
+  }
+
+  card.classList.toggle("is-read", isRead);
+  card.classList.toggle("is-unread", !isRead);
+  const button = card.querySelector(".read-toggle");
+  button.classList.toggle("active", isRead);
+  button.setAttribute("aria-pressed", String(isRead));
+  button.setAttribute("aria-label", `${card.querySelector("h2").textContent} ${isRead ? "읽지 않음으로 표시" : "읽음으로 표시"}`);
+  document.querySelector("#unread-count").textContent = renderedItems.filter(item => !readIds.has(item.id)).length;
+}
+
 function render(itemsToRender) {
   const visibleItems = itemsToRender.slice(0, visibleLimit);
+  const readIds = getReadIds();
+  renderedItems = itemsToRender;
   const emptyState = document.querySelector("#empty-state");
   emptyState.hidden = itemsToRender.length > 0;
   if (!itemsToRender.length) {
@@ -184,9 +231,10 @@ function render(itemsToRender) {
     const category = item.category || "기타";
     const styles = badgeStyles[category] || badgeStyles["기타"];
     const saved = getSavedIds().includes(item.id);
+    const isRead = readIds.has(item.id);
 
     return `
-      <article class="feed-card" data-category="${escapeHtml(category)}" data-index="${index}">
+      <article class="feed-card ${isRead ? "is-read" : "is-unread"}" data-id="${escapeHtml(item.id)}" data-category="${escapeHtml(category)}" data-index="${index}">
         <div class="card-content">
           <div class="card-labels">
             <span class="category-badge" style="--badge-bg:${styles[0]};--badge-text:${styles[1]}">${escapeHtml(category)}</span>
@@ -196,6 +244,9 @@ function render(itemsToRender) {
           <p class="summary">${escapeHtml(item.summary)}</p>
           <div class="meta">${escapeHtml(formatTime(item.publishedAt || item.time))}</div>
         </div>
+        <button class="read-toggle${isRead ? " active" : ""}" type="button" aria-label="${escapeHtml(item.title)} ${isRead ? "읽지 않음으로 표시" : "읽음으로 표시"}" aria-pressed="${isRead}" title="${isRead ? "읽지 않음으로 표시" : "읽음으로 표시"}">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="m8 12 2.5 2.5L16 9"></path></svg>
+        </button>
         <button class="bookmark${saved ? " active" : ""}" type="button" data-id="${escapeHtml(item.id)}" aria-label="${escapeHtml(item.title)} 북마크" aria-pressed="${saved}">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"></path></svg>
         </button>
@@ -204,6 +255,7 @@ function render(itemsToRender) {
   }).join("");
 
   itemCount.textContent = itemsToRender.length;
+  document.querySelector("#unread-count").textContent = itemsToRender.filter(item => !readIds.has(item.id)).length;
   document.querySelector(".load-more").hidden = visibleItems.length >= itemsToRender.length;
 }
 
@@ -234,6 +286,37 @@ async function loadNews() {
 const searchToggle = document.querySelector(".search-toggle");
 const searchPanel = document.querySelector(".search-panel");
 const searchInput = document.querySelector(".search-box input");
+const feedArea = document.querySelector(".feed-area");
+let swipeStart = null;
+let suppressSwipeClick = false;
+
+feedArea.addEventListener("pointerdown", event => {
+  if (!event.isPrimary || event.button !== 0 || event.target.closest("button, input, select, textarea")) {
+    swipeStart = null;
+    return;
+  }
+  swipeStart = { x: event.clientX, y: event.clientY };
+});
+
+feedArea.addEventListener("pointerup", event => {
+  if (!swipeStart) return;
+  const deltaX = event.clientX - swipeStart.x;
+  const deltaY = event.clientY - swipeStart.y;
+  swipeStart = null;
+  if (Math.abs(deltaX) < 64 || Math.abs(deltaX) < Math.abs(deltaY) * 1.25) return;
+
+  suppressSwipeClick = true;
+  window.setTimeout(() => { suppressSwipeClick = false; }, 0);
+  moveTopicBySwipe(deltaX < 0 ? 1 : -1);
+});
+
+feedArea.addEventListener("pointercancel", () => { swipeStart = null; });
+feedArea.addEventListener("click", event => {
+  if (!suppressSwipeClick) return;
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  suppressSwipeClick = false;
+}, true);
 
 function setSearch(open) {
   searchPanel.classList.toggle("open", open);
@@ -347,6 +430,20 @@ searchInput.addEventListener("input", () => {
 });
 
 feedList.addEventListener("click", event => {
+  const readToggle = event.target.closest(".read-toggle");
+  if (readToggle) {
+    const card = readToggle.closest(".feed-card");
+    updateReadState(card, !card.classList.contains("is-read"));
+    return;
+  }
+
+  const articleLink = event.target.closest(".feed-card h2 a");
+  if (articleLink) {
+    const card = articleLink.closest(".feed-card");
+    if (card.classList.contains("is-unread")) updateReadState(card, true);
+    return;
+  }
+
   const bookmark = event.target.closest(".bookmark");
   if (!bookmark) return;
   const active = bookmark.classList.toggle("active");

@@ -852,6 +852,9 @@ GitHub Actions의 재배포 실행은 성공했으며 초기 공개된 피드에
 - 연합뉴스: 공식 최신뉴스 RSS(`https://www.yna.co.kr/rss/news.xml`)
 - Reddit: Google News가 색인한 `r/programming` 항목 일부
 - Reddit 직접 RSS는 현재 수집 환경에서 HTTP 429/403이 확인되어 사용하지 않는다. Google News에서도 다른 Reddit 전체 도메인 검색은 결과가 없어 전체 게시물 수집을 보장하지 않는다.
+- 요즘IT 공식 RSS(`https://yozm.wishket.com/magazine/feed/`)와 news.lou2.kr RSS(`https://news.lou2.kr/feed.xml`)를 추가했다.
+- 요즘IT RSS 항목에 발행일이 없어 허용된 원문 페이지의 JSON-LD `datePublished`만 확인하며, 원문 본문은 저장하지 않는다.
+- 두 신규 출처는 제목, RSS의 짧은 설명, 출처, 발행일, 원문 링크만 검색 데이터로 제공한다.
 - 개인 블로그는 공개 RSS 2.0 또는 Atom URL을 `sources.json`에 추가하면 된다.
 - 연합뉴스 RSS는 비상업적 블로그·개인 용도만 허용한다는 이용 조건을 따른다.
-- 수집 데이터는 출처별 최대 30건, 전체 최대 120건으로 제한해 특정 피드 쏠림을 줄인다.
+- 수집 데이터는 출처별 최대 30건, 전체 최대 120건으로 제한하며 출처별 순환 선발로 여러 소스가 목록에 포함되도록 한다.
