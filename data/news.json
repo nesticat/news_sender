@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:19:36.431528+00:00",
+  "updatedAt": "2026-12-27T09:20:03.557605+00:00",
   "items": [
     {
       "id": "9abadb391fff7c86369fffd89b3503fda980b9eb",
@@ -119,17 +119,6 @@
       "source": "연합뉴스 - 최신뉴스",
       "publishedAt": "2026-12-27T08:55:22+00:00",
       "url": "https://www.yna.co.kr/view/AKR20261227052000007",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "a3be9eb4465ec9d3ad8ff8cda7adbcfc980286a6",
-      "category": "뉴스",
-      "title": "서울 전역에 대설주의보",
-      "summary": "(서울=연합뉴스) 기상청은 27일 오후 5시 40분을 기해 서울 동남·동북·서북권에 대설주의보를 발효한다고 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T08:51:50+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227051500527",
       "coverType": "news",
       "tags": []
     },
@@ -310,17 +299,6 @@
       "tags": []
     },
     {
-      "id": "e155bd782a747a4fcf1615c55a92d2931e1fabe1",
-      "category": "IT·개발",
-      "title": "1991년 4월 Windows NT와 MIPS 이식 데모를 다시 돌아보다",
-      "summary": "1991년 MIPS에서 구동한 WOW 데모 바이너리가 복원돼 가장 이른 Windows NT 빌드로 알려졌고 2026년 재현 작업으로 이어졌다. 1991년 4월 Microsoft MVDM 팀이 WOW를 MIPS 시스템에 이식해 16비트 x86 앱 Reversi를 실행한 데모 바이너리가 소개됐다. 20년 넘게 보관된 3개 플…",
-      "source": "News Lou2",
-      "publishedAt": "2026-12-27T06:04:20+00:00",
-      "url": "https://news.lou2.kr/news/32854",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "0ec8503f28531cb6ca9414883dadcd759156bf74",
       "category": "특허",
       "title": "앤트로픽, 생물학 가설 8개에 특허 출원 안내 - 토큰포스트",
@@ -475,17 +453,6 @@
       "tags": []
     },
     {
-      "id": "f3537f993a3356337bd24cbfb28680c27778b1d5",
-      "category": "IT·개발",
-      "title": "정적 사이트 생성기로 개인 웹사이트에 Git 저장소 공개하기",
-      "summary": "개인 Git 저장소를 GitHub에서 로컬로 옮기고, 공개할 프로젝트는 개인 웹사이트 에 블로그 글과 같은 템플릿을 쓰는 정적 페이지 로 게시함 외부 기여를 받기보다 다른 사람이 코드를 읽고 배울 수 있도록 공유하는 게 목적이라 GitHub의 협업 기능은 필요하지 않았음 저장소에 푸시하면 Git 훅이 테스트를 실행하고, …",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2026-12-27T03:02:07+00:00",
-      "url": "https://news.hada.io/topic?id=39767&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "bbf9ac066c24ed948b33591f2c141a2e4a67f2b2",
       "category": "제품 출시",
       "title": "LG생활건강, 비욘드·유시몰 '해리포터' 협업 한정판 출시 - 연합뉴스",
@@ -516,6 +483,17 @@
       "publishedAt": "2026-12-27T00:45:45+00:00",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3MmJ6WnNBU3pLNlRFemJqVnFEbzlMUGZESWRTOUdHaVdHRXRiYzV6UFllaEV5eGd1em5GZjAzUTQtS3RxSjBfVzBGS2ZBNVZUa21kZDBybzhRTjBjeHc0UXpGUnYyVnpadkMwQ3phTUlUN0U?oc=5",
       "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "80252c41481a8260babbdf232f7c16380cc15d1c",
+      "category": "뉴스",
+      "title": "2023 CES - LG디스플레이, 최신 차량용 디스플레이 공개 - 다나와 자동차",
+      "summary": "2023 CES - LG디스플레이, 최신 차량용 디스플레이 공개 다나와 자동차",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-27T00:27:48+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45SnVXV1BoY3g2elJYUjNEWmpzODhsRjFRTGNrNHZOaWhLWkx1cC1qeHNBcm5BVGpOYXVrYTVMblM3Zm96VkZMVEI3Rk1sclRvMGxBMmpBQmFSWVBNTkE?oc=5",
+      "coverType": "news",
       "tags": []
     },
     {
@@ -673,17 +651,6 @@
       "tags": []
     },
     {
-      "id": "af90224806e41d68ebc91566557a54f7bf4c1b7e",
-      "category": "뉴스",
-      "title": "Gov. Whitmer says she wants to meet the men who plotted to kidnap her - CNN",
-      "summary": "Gov. Whitmer says she wants to meet the men who plotted to kidnap her CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2026-12-26T16:45:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHB0a2wxV2EzelY4Uk1pNFYzemtIN1dRVlJXLXVxdi1hbHVyWnRUaFJWdEgwMWx4UldzRUxnVWJZY2hwSjBQMjh6X0JnRWRoRE1iNUdaMUlEZVZhVlpXNzRTVi0zcHBiaEpLbHhYalhmTUZPX0pNc2tsS3l4RTEwd0JoamJNQXFQRm5Iak40ODlFVHhpNlFBM2JfVnhKSzFGbHlXZWltLWxqdWZCdnlTRUM1SVhlNTVBSjNF?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "096bf5a4475224af57f68aeec5b17ef7b2ed7d8c",
       "category": "특허",
       "title": "현대차, 내연기관 수명 연장의 단초 '신규 점화 플러그' 특허 출원 - 다나와 자동차",
@@ -703,6 +670,17 @@
       "publishedAt": "2026-12-26T13:22:40+00:00",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDRMa2FxT0tzQ1hsT0l2OXNWN0hQd1dvVzRlMmRZZWpSSFBSb3FBQVBwZ3VvU2VPcjYtdkFjQmgwTUs0MERzRWYxYWhFc1cwNXNjXzJHUUdBaUNKY1lPVEdHd25TREdHWjExZ3R0d0RNQWJUQ1BCOHAtU1oyUENwcFVVd2dubzFyeWxhYmJVV21nQjBsTEVmTjZ0cDRYUlQ3VGd3?oc=5",
       "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "98938641ef476219506d58a99ecd17e0b852dd3d",
+      "category": "IT·개발",
+      "title": "What's happening with OpenJDK's Project Amber? - Reddit",
+      "summary": "What's happening with OpenJDK's Project Amber? Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-12-26T13:08:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUtIc3ZjWHFFX1hiVVBXU1lrUExSeVY0QkEwbWlMOFo2dERBTGZySTlzbFhSdGhHQmpLQ3NqQTQzaFpOT2otR0dkWWtESkdYUUVlbEQ0Z3lWbWtnb1RHWmNSSE1OcTg5SmhtUUNJSXB4YTJaZmg2dnFDZnFwbm5sVjNNcDAyaXRZb2hjcU1JYmVqbGgxeFVDZk9aZmtlS0U?oc=5",
+      "coverType": "news",
       "tags": []
     },
     {
@@ -838,17 +816,6 @@
       "tags": []
     },
     {
-      "id": "7d3c06f82b7a62bc2d09ba27e33307742efc8c95",
-      "category": "특허",
-      "title": "에피카, AI 기반 차량 정비 관리 특허 출원… - 다나와 자동차",
-      "summary": "에피카, AI 기반 차량 정비 관리 특허 출원… 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-26T00:42:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwTGxhdHNod21aOENSQk1WLWFSSFNBTXVVV3owNVVDWVZkMDY5UnhmcVVqWE5NMDZ2VjF0UU42bWFhYW5SUEJ0M082aDlLYkxWQWkxQzZzUXhnNEo4ejZ0WV9uUkVueW80cEw1cXNIUkZtWmM?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
       "id": "833331392b9bb55f9ae8aa3ba4f329a902326e25",
       "category": "기사",
       "title": "[김회룡의 시사 TOON] - 시사저널",
@@ -860,6 +827,17 @@
       "tags": []
     },
     {
+      "id": "c0dc5801ed261f5134afef7cfdb426ff13c99633",
+      "category": "IT·개발",
+      "title": "Announcing Freenet 1.0 - Reddit",
+      "summary": "Announcing Freenet 1.0 Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-12-25T17:43:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdGhvcHZWR09ZMVZHLVp5b2Vpc25tT3FzazFIZ1VSNmV0TzZQQVNEZVNNZ3VLdWVkSk9mVFZXaHc0cHlVdGlFNE5OdzlxVm9QbVQ4SURFUDA1RUJ4NWw2bFVqUGhra1lTVzhzM0RjbXhKSzFPVER6MHZ5UWJoSkl0XzdR?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
       "id": "173c97006c72843ca2ded6cc2c0a3410d4a25b87",
       "category": "연구 주제",
       "title": "꽝찌성 학생들이 제출한 110개 이상의 과학 및 공학 프로젝트가 성(省) 차원의 상을 받았습니다. - Vietnam.vn",
@@ -867,17 +845,6 @@
       "source": "Google News - 연구",
       "publishedAt": "2026-12-25T11:51:17+00:00",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDhuQjYxSnRFajQzVzlVd09LaHlRZmU0dkpxR2JWQmE2T2RjaEsyTkNtZzFWVlRxUEFQd2R4cDBxbTFHV3FvRHV2TVZwN1VjUU5GekFCM2UxNEdGM3J1WnJnNDJ2TVpVQlczVm8ybXV6dlRzTG4xXzhpdFZYR280dVdvVGllbDdaYmMya1RYcFpNVVpRRDhzTXVoZlN3Sjg?oc=5",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "bafac4211324675ad1d75c3258c823e46ee3e274",
-      "category": "연구 주제",
-      "title": "[윤성임 AI에이전트] 오픈AI, 추론 연구에 사전 안전 승인… 과기정통부 '과학 AI-Lab'도 첫선 - 파이낸스투데이",
-      "summary": "[윤성임 AI에이전트] 오픈AI, 추론 연구에 사전 안전 승인… 과기정통부 '과학 AI-Lab'도 첫선 파이낸스투데이",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-25T07:50:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82eW56X0tDSVVXNmhjdjEyRFF3X2dmOUdqbEhma1dtZDlOVngzWU05Szd0ei1ndmhXX3pXRndjZTdQQ05rZ1BHR0QzSFhjMXhhb0VMNm5XVFR4ZFFROVN4Wmlvcm90UEVublZBcw?oc=5",
       "coverType": "research",
       "tags": []
     },
@@ -955,17 +922,6 @@
       "source": "Google News - 제품 출시",
       "publishedAt": "2026-12-25T01:35:59+00:00",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RMlFhQWl2REFxcVlVbU03QjJmSUw0VnZHSGRKOE9FbGRxeFRrdERGV09LVERhdVJuZ3MyVEdmTUpRajRvR1NzczgyS3JaTVl5OVFhVF8zVnhTdw?oc=5",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "09e813ed2e7b0b6d91f973b6487d860ebc36bb67",
-      "category": "제품 출시",
-      "title": "\"없어서 못 팔았다\"…2026년 대한민국 달군 과자들 뭐있나 - 지디넷코리아",
-      "summary": "\"없어서 못 팔았다\"…2026년 대한민국 달군 과자들 뭐있나 지디넷코리아",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-25T00:21:54+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXSUNPS1FaNkF1ZTU1Q01TQzBYMFo1S0pISmUwR0kyMVM5WlR6S2hLUjRaejZmMHdLVnp1WjJwc2Uzdy1lOXQ3NW9QcUJ1Z3BTQmY4Yk9B?oc=5",
       "coverType": "product",
       "tags": []
     },
@@ -1190,28 +1146,6 @@
       "tags": []
     },
     {
-      "id": "4fcf30a75d878d0a497d1e274971a94bea2b5592",
-      "category": "뉴스",
-      "title": "포천~광주 고속버스 노선 12월 29일부터 운행 - 포천매일뉴스",
-      "summary": "포천~광주 고속버스 노선 12월 29일부터 운행 포천매일뉴스",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-22T01:28:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HYnJLcU0tWTduMDczVGZheDhpODNWZmxsTklORHlkNU1wQmNzVnJUV3gwemJkcmk4MUY0Sndn?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "c6c9d60ebe4c7c33635720b337f676928cc483ca",
-      "category": "뉴스",
-      "title": "26년 12월 22일 화요일 최신 뉴스/시황 정리~ - 네이버 프리미엄콘텐츠",
-      "summary": "26년 12월 22일 화요일 최신 뉴스/시황 정리~ 네이버 프리미엄콘텐츠",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-22T00:32:22+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYnhWbWdVZWhOQmk5alY4ZndaVUF6Nk1uUW1lZmxDTmxhUUdDRjFqLUFqN3pWclVEa0dSazNZUDNWcFBMYXlZLUx4Vm50ZWFXbXhXSi1ZS1AzYjN1YzBaQkxURmN3WWNsNHRZMWZLaV9idEZCR0JaMDRCMjFJemU0SEpURGFCZHJNeE55Y2MzTnhWeHVRaGlZ?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "ef54b6ccaa98d3a1d8be7e80c79175d1c82e71ab",
       "category": "IT·개발",
       "title": "정부가 키우는 ‘K-FDE’ 2만 명, 어떤 일을 할까?",
@@ -1256,28 +1190,6 @@
       "tags": []
     },
     {
-      "id": "ae63d11215392135f9ed0b20465c244fcca446f7",
-      "category": "IT·개발",
-      "title": "Claude 스프레드시트·화이트보드·데이터, 매달 하는 일에 써 보니",
-      "summary": "지금까지는 Claude에 표나 일정을 만들어 달라고 해도, 그 결과는 대화 창 안에서만 확인할 수 있었습니다. 표는 엑셀이나 구글 시트로 옮겨 붙이고 일정은 캘린더나 노션으로 다시 옮겨 적어야 했는데, 숫자 하나를 고치고 싶어지면 그때부터는 Claude가 아니라 제가 직접 고쳐야 했죠. 앤트로픽이 이 마지막 단계를 Cla…",
-      "source": "요즘IT",
-      "publishedAt": "2026-12-21T00:00:17+00:00",
-      "url": "https://yozm.wishket.com/magazine/detail/4095",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "26b8ff32bfad686b4cf4e588d481c31f217aa929",
-      "category": "IT·개발",
-      "title": "QA 1명인 팀, 클로드 코드로 테스트 시나리오 쓴 3개월",
-      "summary": "제가 일하는 팀은 개발자 6명에 QA 담당자가 1명입니다. AI 코딩 에이전트를 쓰기 시작하면서 화면이 하루에도 몇 번씩 바뀌고 있고, 11월 한 달 동안 제가 만든 커밋만 268개였습니다. 그래서 QA 담당자가 테스트와 판정에 시간을 쓸 수 있도록, 제가 맡은 서비스 3개는 AI 에이전트와 함께 시나리오를 만들어 넘기기…",
-      "source": "요즘IT",
-      "publishedAt": "2026-12-18T05:37:52+00:00",
-      "url": "https://yozm.wishket.com/magazine/detail/4094",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "44841aecdb6eec345b7f25cd8bc920654c35fa11",
       "category": "기사",
       "title": "국회기록원-대통령기록관, 입법·행정 기록 잇는다 - 투데이N",
@@ -1311,14 +1223,102 @@
       "tags": []
     },
     {
-      "id": "4d4d492331d575d7f81252374c4fc086033c7e80",
-      "category": "기사",
-      "title": "화순군, ‘제7회 장애인한가족대축제’ 열려 - 비즈월드",
-      "summary": "화순군, ‘제7회 장애인한가족대축제’ 열려 비즈월드",
-      "source": "Google News - 기사",
-      "publishedAt": "2026-12-11T06:16:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XQ1k0LXdpVnRWSnFzVzQ4bmNKdFkzRlZZMVh3MnQxUXM2S1RjX09fUFVLVG1vcTNXd3pwaklUOTVMRElhYXktTDBOSGlSbmVEM1l2UnNmMF96WlpoZEJDT2g2UHJQeGRxaEFR?oc=5",
-      "coverType": "article",
+      "id": "9558ec9a6f885f0e974cbf862973071698245eac",
+      "category": "IT·개발",
+      "title": "Rewriting Shopify’s Storefront Renderer in Rust (2026) - Reddit",
+      "summary": "Rewriting Shopify’s Storefront Renderer in Rust (2026) Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZDVyWmlfVDFheFNXZ201ZWVuRW5Xd0hFNWlIRVF1LXZwaHkwNDJnYWlWQmlEZHVGRDJ6WTZ6QldhUm9tTXlDU0dyZS1VX1ZPZ1d6TWJaY3JtN0RRdGtINlpoYnJlbUktSWtESEctYlo5V1FiRTdzWGFuSXVyVWEzcXVkcURKVzJrN3BoRjhpRk1oNFZOM2JtSEJCTE9idG0zTlBr?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "7882c7aeddcfe6537c94f73294b2d8e09a8fbdb0",
+      "category": "IT·개발",
+      "title": "JetBrains at 26: Our Priorities - Reddit",
+      "summary": "JetBrains at 26: Our Priorities Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEQxMmtPQzlZM2lSejR2ck5GSXNVLWhLRUVQVnI1cWljNHFWV3kwN3VWWmU0RHdHOUUzWnEtdFFRSGNKX0xNTXRjcjd4OXNnQWFNVmpxN0NmdjQyMjE2dUdYam1QOW81ZlBjYXF0ajdIeE41N0RkNWZJVDB6d3FXNS00TnNWSFp4cXN2ODBR?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "35261e230c37f1fa34c7cc0b77b68ac6a5049e76",
+      "category": "IT·개발",
+      "title": "Turns are Better than Radians - Reddit",
+      "summary": "Turns are Better than Radians Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-08-19T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ0R4d1RSalY4VGhmNXEyc0hCNEhLTDFNTV9FVTE1aW0yZjRNMWtJaTNqRGFRSU1Qd05QRG5aS01tZjJia3VURFJqQWJnNk54bk40NlRmaHdPN3EyWFhTUFJ2WElZREktVDE1SzFESGdzZWlrNzdyZ21qTE4yZEs1alFsaUFvQXRvYlJ3MQ?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "1f38dd85fc0366b3449131d7a8b7e1ecbb8a7263",
+      "category": "IT·개발",
+      "title": "Everyone Should Know SIMD - Reddit",
+      "summary": "Everyone Should Know SIMD Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-07-23T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUdYV01reTA2dmlyRHBsUzJkNFhYWndrMDJyVFlPRjdZZnhGb183ZDlsTHQ2SlJNMTMzVEVIckdHR1J4QllTWV83ckxsRFJZem5UME1PY0s5eDNrNDRaZEdPbFdGM3pCSlN4eFA3YVhXZFBxNDAxaG5tclNab1JZNVNVWEVpbTA?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "4bf709274f0b222384a2be2f03f63be21baff715",
+      "category": "IT·개발",
+      "title": "My Thoughts on the Bun Rust Rewrite - Reddit",
+      "summary": "My Thoughts on the Bun Rust Rewrite Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-07-10T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUDdWZ1lrUHBsUklqUEtOR3R6eTU2czh6Si1EdDJhRnVYMUw2OFBiNWx1Q3VyNlNLeG1BSllJeHNtUXg2MXpwM3F0YU9PRG80ejJzQTZxa0k2Q2ZuRmlDQ3NXNVFtdUxaaExreFh3X3QwOXY3V3M4bTJmcGdsZ2VLOUtENlpjTEVmUVlNN2xQaE9oY2xT?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "e3be04c83287deafd6dbb5a83ed867bad7a84514",
+      "category": "IT·개발",
+      "title": "USB for Software Developers: An introduction to writing userspace USB drivers - Reddit",
+      "summary": "USB for Software Developers: An introduction to writing userspace USB drivers Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-06-25T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTWV1OUxkczJrRlRmYWRLZ3JreWU4NkVpNEE4Y3hLWUNRQTg3SEZCVWc1MTVqSUxJZVNWZl82LTJub0VaMHF1TGhOcmlYWlZJS0trNVJXSWVjYmFDaWNjNW5LTXpZb1NZdzY4SUdxQ0hLOGQ4WlhKdDdFNnkwWHBucXo3R1ZJRWx2ZlEyYjZTZGdYTXZIekV3cEpPSGVMWTBsbDRF?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "85291046899ecd8ae3ac3c3e8b3f1fe9011860ca",
+      "category": "IT·개발",
+      "title": "OpenAI's WebRTC Problem - Reddit",
+      "summary": "OpenAI's WebRTC Problem Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-05-08T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOG9OQjBXMHBvU0ZheVU3bXgwT3R0Z01URzI0Zm5qZkFycUZoX3J6c2VsWFZPWFdSQkNxSUR1dHV0SGlhV3QydDRodlF4NE9UYW05dWl6VmJ4dVRxLTFudVRIMGRieEk4WERwMmV6d2xBZlhxV1VJUnItU1JwTTNiVU85cw?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "9a769c436dedb32e6d610a02d8c10d269c928c54",
+      "category": "IT·개발",
+      "title": "96% Engineers Don’t Fully Trust AI Output, Yet Only 48% Verify It - Reddit",
+      "summary": "96% Engineers Don’t Fully Trust AI Output, Yet Only 48% Verify It Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-02-09T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVBacjl4TTRQZXdOWElTaTlER1RZYmtLanRUVWU4OERlcFFmVFBmRHJITjZSdGdnM1MxSDlXLWplWU1YRzF5MFVISVVWLW1lMFRxbHRreDdWM0tvY0tPazNXVk5BQXJvSnp2cGNpTHJPaG5pekpUZ3VnYk5uNXRVckxLZGdVUHFTdjdzUzkya3JobFBaOUU4c3BQY190YWNnTi1saGVn?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "2837c367ebda794453c8ed3c6303028159842b03",
+      "category": "IT·개발",
+      "title": "Notepad++ Hijacked by State-Sponsored Hackers - Reddit",
+      "summary": "Notepad++ Hijacked by State-Sponsored Hackers Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-02-02T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMzJ0QW5NcE5TRVR0UDAzOVRtZ0gtTS1GRTZYVENoRnpuRkVHc1lGZmNXX05yTlpUY29sUlpIRnZzc3EwWkVFYnN1VHVHMHcwWmhRTmVLdEtRUWd6UjZxWTV1bGNNQ29Oa0JaSXhhcTd3ejNqVUx0Tmt4R0ZQS05STloyU1k5ZXF6TWs1TDl5RU93TVB1RzZyNXpzY0E0QQ?oc=5",
+      "coverType": "news",
       "tags": []
     }
   ]
