@@ -13,6 +13,7 @@ OUTPUT = ROOT / "data" / "news.json"
 MAX_ITEMS = 120
 
 CATEGORY_COVER = {
+    "IT·개발": "news",
     "뉴스": "news",
     "제품 출시": "product",
     "연구 주제": "research",
@@ -27,10 +28,54 @@ def iso_date(value):
     if not value:
         return datetime.now(timezone.utc).isoformat()
     try:
-        parsed = parsedate_to_datetime(value)
-        return parsed.isoformat() if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc).isoformat()
-    except Exception:
-        return datetime.now(timezone.utc).isoformat()
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        try:
+            parsed = parsedate_to_datetime(value)
+        except (TypeError, ValueError):
+            return datetime.now(timezone.utc).isoformat()
+    parsed = parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
+    return parsed.astimezone(timezone.utc).isoformat()
+
+
+def local_name(tag):
+    return tag.rsplit("}", 1)[-1]
+
+
+def child_text(element, name):
+    for child in element:
+        if local_name(child.tag) == name:
+            return child.text or ""
+    return ""
+
+
+def feed_entries(root):
+    if local_name(root.tag) == "rss":
+        channel = next((child for child in root if local_name(child.tag) == "channel"), None)
+        entries = [child for child in channel if local_name(child.tag) == "item"] if channel is not None else []
+    else:
+        entries = [child for child in root if local_name(child.tag) == "entry"]
+    parsed = []
+    for entry in entries:
+        fields = {local_name(child.tag): child for child in entry}
+        title = clean_summary(child_text(entry, "title"))
+        summary = child_text(entry, "description") or child_text(entry, "summary") or child_text(entry, "content")
+        url = ""
+        link = fields.get("link")
+        if link is not None:
+            url = link.attrib.get("href", "") or link.text or ""
+            for candidate in entry:
+                if local_name(candidate.tag) == "link" and candidate.attrib.get("rel", "alternate") == "alternate" and candidate.attrib.get("href"):
+                    url = candidate.attrib["href"]
+                    break
+        published = child_text(entry, "pubDate") or child_text(entry, "published") or child_text(entry, "updated")
+        parsed.append({
+            "title": title,
+            "summary": clean_summary(summary),
+            "url": url.strip(),
+            "published": published.strip()
+        })
+    return parsed
 
 
 def clean_summary(value):
@@ -50,13 +95,6 @@ def dedupe_key(title, url):
     return hashlib.sha1((normalized + "|" + url.split("?")[0]).encode("utf-8")).hexdigest()
 
 
-def xml_text(element, name):
-    child = element.find(name)
-    if child is None:
-        return ""
-    return clean_summary(child.text or "")
-
-
 def collect():
     sources = json.loads(SOURCES.read_text(encoding="utf-8"))
     items = []
@@ -70,22 +108,23 @@ def collect():
             print(f"수집 실패: {source['name']} - {exc}", file=sys.stderr)
             continue
 
-        for entry in root.findall("./channel/item"):
-            title = xml_text(entry, "title")
-            url = xml_text(entry, "link")
-            summary = xml_text(entry, "description")
-            published = xml_text(entry, "pubDate")
+        for entry in feed_entries(root):
+            title = entry["title"]
+            url = entry["url"]
+            summary = entry["summary"]
+            published = entry["published"]
             if not title or not url:
                 continue
 
             category = source["category"]
             text = f"{title} {summary}".lower()
-            if "특허" in text:
-                category = "특허"
-            elif "출시" in text or "발표" in text:
-                category = "제품 출시"
-            elif "연구" in text or "논문" in text:
-                category = "연구 주제"
+            if source.get("classify_by_keywords", True):
+                if "특허" in text:
+                    category = "특허"
+                elif "출시" in text or "발표" in text:
+                    category = "제품 출시"
+                elif "연구" in text or "논문" in text:
+                    category = "연구 주제"
 
             items.append({
                 "id": dedupe_key(title, url),
@@ -119,7 +158,6 @@ def collect():
         except Exception:
             existing = []
 
-    existing_by_id = {item.get("id") for item in existing}
     combined = deduplicated + [item for item in existing if item.get("id") not in seen][:20]
     combined = sorted(combined, key=lambda value: value.get("publishedAt", ""), reverse=True)[:MAX_ITEMS]
 

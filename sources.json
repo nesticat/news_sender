@@ -1,5 +1,11 @@
 [
   {
+    "name": "GeekNews - IT·개발",
+    "category": "IT·개발",
+    "rss": "https://feeds.feedburner.com/geeknews-feed",
+    "classify_by_keywords": false
+  },
+  {
     "name": "Google News - 뉴스",
     "category": "뉴스",
     "rss": "https://news.google.com/rss/search?q=%EC%B5%9C%EC%8B%A0%20%EB%89%B4%EC%8A%A4&hl=ko&gl=KR&ceid=KR:ko"

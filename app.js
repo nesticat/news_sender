@@ -4,6 +4,7 @@ let visibleLimit = 20;
 let sortDirection = "desc";
 
 const badgeStyles = {
+  "IT·개발": ["#eaf0ff", "#155eef"],
   "뉴스": ["#eaf0ff", "#155eef"],
   "제품 출시": ["#eaf0ff", "#155eef"],
   "연구 주제": ["#ecfdf3", "#067647"],
@@ -27,7 +28,7 @@ const itemCount = document.querySelector("#item-count");
 const topicTabs = document.querySelector(".topic-tabs");
 const topicEditorBackdrop = document.querySelector(".topic-editor-backdrop");
 const topicEditorList = document.querySelector(".topic-editor-list");
-const defaultTopics = ["뉴스", "제품 출시", "연구 주제", "특허", "기사", "커뮤니티", "기타"];
+const defaultTopics = ["IT·개발", "뉴스", "제품 출시", "연구 주제", "특허", "기사", "커뮤니티", "기타"];
 const topicSettingsKey = "newsHubTopics";
 
 function loadTopicSettings() {
@@ -40,10 +41,13 @@ function loadTopicSettings() {
         : saved.order.filter(topic => !defaultTopics.includes(topic) && topic !== "전체");
       const available = [...defaultTopics.filter(topic => !deleted.includes(topic)), ...new Set(custom)];
       const valid = saved.order.filter(topic => available.includes(topic));
-      const order = [...new Set([...valid, ...available.filter(topic => !valid.includes(topic))])];
+      const newlyAddedDefaults = defaultTopics.filter(topic => !saved.order.includes(topic) && !deleted.includes(topic));
+      const order = [...new Set([...newlyAddedDefaults, ...valid, ...available.filter(topic => !valid.includes(topic))])];
       return {
         order,
-        visible: Array.isArray(saved.visible) ? saved.visible.filter(topic => available.includes(topic)) : [...available],
+        visible: Array.isArray(saved.visible)
+          ? [...new Set([...saved.visible.filter(topic => available.includes(topic)), ...newlyAddedDefaults])]
+          : [...available],
         custom: [...new Set(custom)],
         deleted
       };
@@ -157,6 +161,15 @@ function setSavedIds(ids) {
 
 function render(itemsToRender) {
   const visibleItems = itemsToRender.slice(0, visibleLimit);
+  const emptyState = document.querySelector("#empty-state");
+  emptyState.hidden = itemsToRender.length > 0;
+  if (!itemsToRender.length) {
+    const hasQuery = searchInput.value.trim().length > 0;
+    emptyState.querySelector("h2").textContent = hasQuery ? "검색 결과가 없습니다" : "이 주제의 소식이 없습니다";
+    emptyState.querySelector("p").textContent = hasQuery
+      ? "다른 키워드로 검색하거나 주제 탭을 바꿔 보세요."
+      : "다른 주제를 선택하거나 검색어를 입력해 보세요.";
+  }
   feedList.innerHTML = visibleItems.map((item, index) => {
     const category = item.category || "기타";
     const styles = badgeStyles[category] || badgeStyles["기타"];
@@ -208,8 +221,6 @@ async function loadNews() {
   const updated = document.querySelector(".feed-heading p");
   render(filteredItems());
 }
-
-render(items);
 
 const searchToggle = document.querySelector(".search-toggle");
 const searchPanel = document.querySelector(".search-panel");
