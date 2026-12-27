@@ -34,24 +34,40 @@ function loadTopicSettings() {
   try {
     const saved = JSON.parse(localStorage.getItem(topicSettingsKey));
     if (saved && Array.isArray(saved.order)) {
-      const valid = saved.order.filter(topic => defaultTopics.includes(topic));
-      const order = [...new Set([...valid, ...defaultTopics.filter(topic => !valid.includes(topic))])];
+      const deleted = Array.isArray(saved.deleted) ? saved.deleted.filter(topic => defaultTopics.includes(topic)) : [];
+      const custom = Array.isArray(saved.custom)
+        ? saved.custom.map(topic => String(topic).trim()).filter(topic => topic && topic.length <= 30 && !defaultTopics.includes(topic) && topic !== "전체")
+        : saved.order.filter(topic => !defaultTopics.includes(topic) && topic !== "전체");
+      const available = [...defaultTopics.filter(topic => !deleted.includes(topic)), ...new Set(custom)];
+      const valid = saved.order.filter(topic => available.includes(topic));
+      const order = [...new Set([...valid, ...available.filter(topic => !valid.includes(topic))])];
       return {
         order,
-        visible: Array.isArray(saved.visible) ? saved.visible.filter(topic => defaultTopics.includes(topic)) : [...defaultTopics]
+        visible: Array.isArray(saved.visible) ? saved.visible.filter(topic => available.includes(topic)) : [...available],
+        custom: [...new Set(custom)],
+        deleted
       };
     }
   } catch {
     // Use the default topic order when storage is unavailable or invalid.
   }
-  return { order: [...defaultTopics], visible: [...defaultTopics] };
+  return { order: [...defaultTopics], visible: [...defaultTopics], custom: [], deleted: [] };
 }
 
 const savedTopicSettings = loadTopicSettings();
 let topicOrder = savedTopicSettings.order;
 let visibleTopics = new Set(savedTopicSettings.visible);
+let customTopics = new Set(savedTopicSettings.custom);
+let topicChangesSaved = false;
+
+function matchesTopic(item, topic) {
+  if (defaultTopics.includes(topic)) return item.category === topic;
+  const searchable = [item.title, item.summary, item.source, item.category, ...(item.tags || [])].join(" ").toLowerCase();
+  return searchable.includes(topic.toLowerCase());
+}
 
 function renderTopicTabs() {
+  if (activeCategory !== "전체" && !visibleTopics.has(activeCategory)) activeCategory = "전체";
   const active = activeCategory;
   topicTabs.querySelectorAll(".topic-tab").forEach(tab => tab.remove());
   const orderedVisibleTopics = topicOrder.filter(topic => visibleTopics.has(topic));
@@ -64,26 +80,25 @@ function renderTopicTabs() {
     return button;
   });
   topicTabs.querySelector(".topic-edit-button").before(...tabs);
-
-  if (active !== "전체" && !visibleTopics.has(active)) {
-    activeCategory = "전체";
-    render(filteredItems());
-  }
 }
 
 function renderTopicEditor() {
-  topicEditorList.innerHTML = topicOrder.map((topic, index) => `
-    <div class="topic-editor-row${topic === "전체" ? " fixed" : ""}" data-topic="${escapeHtml(topic)}">
-      <input class="topic-editor-check" type="checkbox" aria-label="${escapeHtml(topic)} 탭 표시" ${visibleTopics.has(topic) || topic === "전체" ? "checked" : ""} ${topic === "전체" ? "disabled" : ""}>
+  topicEditorList.innerHTML = topicOrder.length ? topicOrder.map((topic, index) => `
+    <div class="topic-editor-row${customTopics.has(topic) ? " custom" : ""}" data-topic="${escapeHtml(topic)}">
+      <input class="topic-editor-check" type="checkbox" aria-label="${escapeHtml(topic)} 탭 표시" ${visibleTopics.has(topic) ? "checked" : ""}>
       <span class="topic-editor-name">${escapeHtml(topic)}</span>
-      <button class="topic-order-button" type="button" data-direction="up" aria-label="${escapeHtml(topic)} 위로" ${index === 0 || topic === "전체" ? "disabled" : ""}>↑</button>
-      <button class="topic-order-button" type="button" data-direction="down" aria-label="${escapeHtml(topic)} 아래로" ${index === topicOrder.length - 1 || topic === "전체" ? "disabled" : ""}>↓</button>
+      <button class="topic-order-button" type="button" data-direction="up" aria-label="${escapeHtml(topic)} 위로" ${index === 0 ? "disabled" : ""}>↑</button>
+      <button class="topic-order-button" type="button" data-direction="down" aria-label="${escapeHtml(topic)} 아래로" ${index === topicOrder.length - 1 ? "disabled" : ""}>↓</button>
+      <button class="topic-delete-button" type="button" aria-label="${escapeHtml(topic)} 주제 삭제" title="주제 삭제">×</button>
     </div>
-  `).join("");
+  `).join("") : `<p class="topic-empty">표시할 주제가 없습니다. 새 주제를 추가해 주세요.</p>`;
 }
 
 function openTopicEditor() {
+  topicChangesSaved = false;
   renderTopicEditor();
+  document.querySelector(".topic-add-status").textContent = "제목, 요약, 출처 또는 태그에 키워드가 포함된 소식을 모읍니다.";
+  document.querySelector(".topic-add-status").classList.remove("error");
   topicEditorBackdrop.classList.add("open");
   topicEditorBackdrop.setAttribute("aria-hidden", "false");
   document.querySelector(".topic-edit-button").setAttribute("aria-expanded", "true");
@@ -91,6 +106,12 @@ function openTopicEditor() {
 }
 
 function closeTopicEditor() {
+  if (!topicChangesSaved) {
+    const saved = loadTopicSettings();
+    topicOrder = saved.order;
+    visibleTopics = new Set(saved.visible);
+    customTopics = new Set(saved.custom);
+  }
   topicEditorBackdrop.classList.remove("open");
   topicEditorBackdrop.setAttribute("aria-hidden", "true");
   document.querySelector(".topic-edit-button").setAttribute("aria-expanded", "false");
@@ -167,7 +188,7 @@ function render(itemsToRender) {
 function filteredItems() {
   const query = searchInput.value.trim().toLowerCase();
   return items
-    .filter(item => activeCategory === "전체" || item.category === activeCategory)
+    .filter(item => activeCategory === "전체" || matchesTopic(item, activeCategory))
     .filter(item => !query || [item.title, item.summary, item.source, item.category, ...(item.tags || [])].join(" ").toLowerCase().includes(query))
     .sort((a, b) => sortDirection === "desc" ?
       new Date(b.publishedAt || b.time || 0) - new Date(a.publishedAt || a.time || 0) :
@@ -230,6 +251,16 @@ topicEditorList.addEventListener("change", event => {
 });
 
 topicEditorList.addEventListener("click", event => {
+  const deleteButton = event.target.closest(".topic-delete-button");
+  if (deleteButton) {
+    const topic = deleteButton.closest(".topic-editor-row").dataset.topic;
+    topicOrder = topicOrder.filter(current => current !== topic);
+    visibleTopics.delete(topic);
+    if (customTopics.has(topic)) customTopics.delete(topic);
+    renderTopicEditor();
+    return;
+  }
+
   const button = event.target.closest(".topic-order-button");
   if (!button || button.disabled) return;
   const row = button.closest(".topic-editor-row");
@@ -240,18 +271,52 @@ topicEditorList.addEventListener("click", event => {
   renderTopicEditor();
 });
 
+document.querySelector(".topic-add-form").addEventListener("submit", event => {
+  event.preventDefault();
+  const input = document.querySelector("#topic-new-name");
+  const status = document.querySelector(".topic-add-status");
+  const topic = input.value.trim();
+  const duplicate = topicOrder.some(current => current.toLocaleLowerCase() === topic.toLocaleLowerCase());
+
+  if (!topic || topic === "전체" || defaultTopics.includes(topic) || duplicate) {
+    status.textContent = "이미 있거나 사용할 수 없는 주제입니다. 다른 키워드를 입력하세요.";
+    status.classList.add("error");
+    input.focus();
+    return;
+  }
+
+  topicOrder.push(topic);
+  customTopics.add(topic);
+  visibleTopics.add(topic);
+  input.value = "";
+  status.textContent = `‘${topic}’ 주제를 추가했습니다. 저장하면 탭에 표시됩니다.`;
+  status.classList.remove("error");
+  renderTopicEditor();
+  input.focus();
+});
+
 document.querySelector(".topic-editor-reset").addEventListener("click", () => {
   topicOrder = [...defaultTopics];
   visibleTopics = new Set(defaultTopics);
+  customTopics = new Set();
+  document.querySelector(".topic-add-status").textContent = "기본 주제를 복원했습니다. 저장하면 적용됩니다.";
+  document.querySelector(".topic-add-status").classList.remove("error");
   renderTopicEditor();
 });
 
 document.querySelector(".topic-editor-save").addEventListener("click", () => {
   const checked = new Set([...topicEditorList.querySelectorAll(".topic-editor-check:checked")].map(input => input.closest(".topic-editor-row").dataset.topic));
-  checked.add("전체");
   visibleTopics = checked;
-  localStorage.setItem(topicSettingsKey, JSON.stringify({ order: topicOrder, visible: [...visibleTopics] }));
+  const deleted = defaultTopics.filter(topic => !topicOrder.includes(topic));
+  localStorage.setItem(topicSettingsKey, JSON.stringify({
+    order: topicOrder,
+    visible: [...visibleTopics],
+    custom: [...customTopics],
+    deleted
+  }));
+  topicChangesSaved = true;
   renderTopicTabs();
+  render(filteredItems());
   closeTopicEditor();
 });
 

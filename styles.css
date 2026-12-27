@@ -197,10 +197,17 @@ button { cursor: pointer; }
   font-size: 22px;
 }
 .topic-editor-description { margin: 10px 0 14px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.topic-add-form { margin-bottom: 14px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: #f9fafb; }
+.topic-add-label { display: block; margin-bottom: 7px; color: #344054; font-size: 12px; font-weight: 800; }
+.topic-add-controls { display: grid; grid-template-columns: minmax(0,1fr) 64px; gap: 8px; }
+.topic-add-controls input { min-width: 0; height: 42px; padding: 0 11px; border: 1px solid #d0d5dd; border-radius: 9px; color: var(--ink); background: #fff; font-size: 14px; }
+.topic-add-button { height: 42px; border: 1px solid var(--blue); border-radius: 9px; color: #fff; background: var(--blue); font-size: 13px; font-weight: 800; }
+.topic-add-status { min-height: 16px; margin: 7px 0 0; color: var(--muted); font-size: 11px; line-height: 1.4; }
+.topic-add-status.error { color: #b42318; }
 .topic-editor-list { display: grid; gap: 8px; }
 .topic-editor-row {
   display: grid;
-  grid-template-columns: 40px minmax(0,1fr) 38px 38px;
+  grid-template-columns: 34px minmax(0,1fr) 34px 34px 34px;
   align-items: center;
   min-height: 52px;
   gap: 6px;
@@ -209,11 +216,12 @@ button { cursor: pointer; }
   border-radius: 12px;
 }
 .topic-editor-row.fixed { background: #f9fafb; }
+.topic-editor-row.custom { border-color: #b2ddff; background: #f5faff; }
 .topic-editor-check { width: 20px; height: 20px; margin: 0 auto; accent-color: var(--blue); }
 .topic-editor-name { font-size: 14px; font-weight: 800; }
 .topic-editor-row.fixed .topic-editor-name { color: var(--muted); }
 .topic-order-button {
-  width: 36px;
+  width: 32px;
   height: 36px;
   border: 1px solid #d0d5dd;
   border-radius: 8px;
@@ -222,6 +230,16 @@ button { cursor: pointer; }
   font-size: 16px;
 }
 .topic-order-button:disabled { cursor: not-allowed; opacity: .35; }
+.topic-delete-button {
+  width: 32px;
+  height: 36px;
+  border: 1px solid #fecdca;
+  border-radius: 8px;
+  color: #b42318;
+  background: #fff;
+  font-size: 20px;
+  line-height: 1;
+}
 .topic-editor-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
 .topic-editor-actions button { height: 44px; border-radius: 10px; font-size: 13px; font-weight: 800; }
 .topic-editor-reset { border: 1px solid #d0d5dd; color: #344054; background: #fff; }
