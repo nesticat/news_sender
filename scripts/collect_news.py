@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "sources.json"
 OUTPUT = ROOT / "data" / "news.json"
 MAX_ITEMS = 120
+MAX_ITEMS_PER_SOURCE = 30
 
 CATEGORY_COVER = {
     "IT·개발": "news",
@@ -108,6 +109,7 @@ def collect():
             print(f"수집 실패: {source['name']} - {exc}", file=sys.stderr)
             continue
 
+        source_items = []
         for entry in feed_entries(root):
             title = entry["title"]
             url = entry["url"]
@@ -126,7 +128,7 @@ def collect():
                 elif "연구" in text or "논문" in text:
                     category = "연구 주제"
 
-            items.append({
+            source_items.append({
                 "id": dedupe_key(title, url),
                 "category": category,
                 "title": title,
@@ -137,6 +139,8 @@ def collect():
                 "coverType": CATEGORY_COVER[category],
                 "tags": []
             })
+
+            items.extend(sorted(source_items, key=lambda item: item["publishedAt"], reverse=True)[:MAX_ITEMS_PER_SOURCE])
 
     seen = set()
     deduplicated = []
@@ -159,7 +163,18 @@ def collect():
             existing = []
 
     combined = deduplicated + [item for item in existing if item.get("id") not in seen][:20]
-    combined = sorted(combined, key=lambda value: value.get("publishedAt", ""), reverse=True)[:MAX_ITEMS]
+    combined = sorted(combined, key=lambda value: value.get("publishedAt", ""), reverse=True)
+    source_counts = {}
+    balanced_items = []
+    for item in combined:
+        source = item.get("source", "기타")
+        if source_counts.get(source, 0) >= MAX_ITEMS_PER_SOURCE:
+            continue
+        source_counts[source] = source_counts.get(source, 0) + 1
+        balanced_items.append(item)
+        if len(balanced_items) == MAX_ITEMS:
+            break
+    combined = balanced_items
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),

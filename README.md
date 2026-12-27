@@ -16,7 +16,22 @@ python3 scripts/collect_news.py
 
 수집 대상은 `sources.json`에서 관리하며 결과는 `data/news.json`에 저장됩니다.
 
-GeekNews의 공개 Atom 피드를 IT·개발 소식의 주요 출처로 사용합니다. RSS 2.0과 Atom을 모두 수집하며, 피드 검색은 수집된 최신 데이터의 제목·요약·출처·태그를 대상으로 동작합니다. 기본 주제 `IT·개발`은 GeekNews 항목을 보여주며 검색어를 함께 입력하면 해당 주제 안에서 결과를 좁힙니다.
+GeekNews의 공개 Atom 피드를 IT·개발 소식의 주요 출처로 사용합니다. CNN은 CNN 도메인 한정 Google News 검색 피드, 연합뉴스는 공식 RSS, Reddit은 Google News가 색인한 `r/programming` 글을 수집합니다. Reddit 직접 RSS는 현재 수집 환경에서 429/403으로 막혀 있고, Google News에서도 `r/programming` 글 일부만 확인되어 Reddit 전체 게시물을 가져오는 것은 아닙니다. RSS 2.0과 Atom을 모두 수집하며, 한 출처가 전체 목록을 독점하지 않도록 출처별 최대 30건, 전체 최대 120건으로 제한합니다. 피드 검색은 수집된 데이터의 제목·요약·출처·태그를 대상으로 동작합니다.
+
+### 개인 블로그와 다른 RSS/Atom 추가
+
+`sources.json`에 피드 항목을 추가하고 GitHub에 푸시하면 자동 수집 대상에 포함됩니다. 피드 URL은 블로그의 RSS/Atom 주소여야 합니다.
+
+```json
+{
+	"name": "내가 읽는 블로그",
+	"category": "IT·개발",
+	"rss": "https://blog.example.com/feed.xml",
+	"classify_by_keywords": false
+}
+```
+
+연합뉴스는 [RSS 이용 안내](https://www.yna.co.kr/rss/index)에 비상업적 블로그와 개인 용도만 허용한다고 명시합니다. 상업적 서비스로 운영할 경우 사전 허가를 확인하세요. 수집기는 제목·요약·출처와 원문 링크를 제공하며 원문 전문을 저장하지 않습니다.
 
 ## 주제 탭 편집
 

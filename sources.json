@@ -6,6 +6,22 @@
     "classify_by_keywords": false
   },
   {
+    "name": "CNN - Google News",
+    "category": "뉴스",
+    "rss": "https://news.google.com/rss/search?q=site%3Acnn.com&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "연합뉴스 - 최신뉴스",
+    "category": "뉴스",
+    "rss": "https://www.yna.co.kr/rss/news.xml"
+  },
+  {
+    "name": "Reddit - r/programming (Google News)",
+    "category": "IT·개발",
+    "rss": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2Fprogramming&hl=en-US&gl=US&ceid=US%3Aen",
+    "classify_by_keywords": false
+  },
+  {
     "name": "Google News - 뉴스",
     "category": "뉴스",
     "rss": "https://news.google.com/rss/search?q=%EC%B5%9C%EC%8B%A0%20%EB%89%B4%EC%8A%A4&hl=ko&gl=KR&ceid=KR:ko"
