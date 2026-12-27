@@ -36,7 +36,28 @@
       <button class="topic-tab" type="button" data-category="기사">기사</button>
       <button class="topic-tab" type="button" data-category="커뮤니티">커뮤니티</button>
       <button class="topic-tab" type="button" data-category="기타">기타</button>
+      <button class="topic-edit-button" type="button" aria-haspopup="dialog">
+        편집
+      </button>
     </nav>
+
+    <div class="topic-editor-backdrop" aria-hidden="true">
+      <section class="topic-editor" role="dialog" aria-modal="true" aria-labelledby="topic-editor-title">
+        <div class="topic-editor-header">
+          <div>
+            <p class="topic-editor-eyebrow">피드 설정</p>
+            <h2 id="topic-editor-title">주제 탭 편집</h2>
+          </div>
+          <button class="topic-editor-close" type="button" aria-label="닫기">×</button>
+        </div>
+        <p class="topic-editor-description">표시할 주제를 선택하고 위아래 화살표로 순서를 변경하세요.</p>
+        <div class="topic-editor-list"></div>
+        <div class="topic-editor-actions">
+          <button class="topic-editor-reset" type="button">초기화</button>
+          <button class="topic-editor-save" type="button">저장</button>
+        </div>
+      </section>
+    </div>
 
     <main class="feed-area">
       <div class="feed-heading">

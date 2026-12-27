@@ -24,6 +24,80 @@ const coverSvg = {
 
 const feedList = document.querySelector("#feed-list");
 const itemCount = document.querySelector("#item-count");
+const topicTabs = document.querySelector(".topic-tabs");
+const topicEditorBackdrop = document.querySelector(".topic-editor-backdrop");
+const topicEditorList = document.querySelector(".topic-editor-list");
+const defaultTopics = ["뉴스", "제품 출시", "연구 주제", "특허", "기사", "커뮤니티", "기타"];
+const topicSettingsKey = "newsHubTopics";
+
+function loadTopicSettings() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(topicSettingsKey));
+    if (saved && Array.isArray(saved.order)) {
+      const valid = saved.order.filter(topic => defaultTopics.includes(topic));
+      const order = [...new Set([...valid, ...defaultTopics.filter(topic => !valid.includes(topic))])];
+      return {
+        order,
+        visible: Array.isArray(saved.visible) ? saved.visible.filter(topic => defaultTopics.includes(topic)) : [...defaultTopics]
+      };
+    }
+  } catch {
+    // Use the default topic order when storage is unavailable or invalid.
+  }
+  return { order: [...defaultTopics], visible: [...defaultTopics] };
+}
+
+const savedTopicSettings = loadTopicSettings();
+let topicOrder = savedTopicSettings.order;
+let visibleTopics = new Set(savedTopicSettings.visible);
+
+function renderTopicTabs() {
+  const active = activeCategory;
+  topicTabs.querySelectorAll(".topic-tab").forEach(tab => tab.remove());
+  const orderedVisibleTopics = topicOrder.filter(topic => visibleTopics.has(topic));
+  const tabs = ["전체", ...orderedVisibleTopics].map(category => {
+    const button = document.createElement("button");
+    button.className = `topic-tab${category === active ? " active" : ""}`;
+    button.type = "button";
+    button.dataset.category = category;
+    button.textContent = category;
+    return button;
+  });
+  topicTabs.querySelector(".topic-edit-button").before(...tabs);
+
+  if (active !== "전체" && !visibleTopics.has(active)) {
+    activeCategory = "전체";
+    render(filteredItems());
+  }
+}
+
+function renderTopicEditor() {
+  topicEditorList.innerHTML = topicOrder.map((topic, index) => `
+    <div class="topic-editor-row${topic === "전체" ? " fixed" : ""}" data-topic="${escapeHtml(topic)}">
+      <input class="topic-editor-check" type="checkbox" aria-label="${escapeHtml(topic)} 탭 표시" ${visibleTopics.has(topic) || topic === "전체" ? "checked" : ""} ${topic === "전체" ? "disabled" : ""}>
+      <span class="topic-editor-name">${escapeHtml(topic)}</span>
+      <button class="topic-order-button" type="button" data-direction="up" aria-label="${escapeHtml(topic)} 위로" ${index === 0 || topic === "전체" ? "disabled" : ""}>↑</button>
+      <button class="topic-order-button" type="button" data-direction="down" aria-label="${escapeHtml(topic)} 아래로" ${index === topicOrder.length - 1 || topic === "전체" ? "disabled" : ""}>↓</button>
+    </div>
+  `).join("");
+}
+
+function openTopicEditor() {
+  renderTopicEditor();
+  topicEditorBackdrop.classList.add("open");
+  topicEditorBackdrop.setAttribute("aria-hidden", "false");
+  document.querySelector(".topic-edit-button").setAttribute("aria-expanded", "true");
+  document.querySelector(".topic-editor-close").focus();
+}
+
+function closeTopicEditor() {
+  topicEditorBackdrop.classList.remove("open");
+  topicEditorBackdrop.setAttribute("aria-hidden", "true");
+  document.querySelector(".topic-edit-button").setAttribute("aria-expanded", "false");
+  document.querySelector(".topic-edit-button").focus();
+}
+
+renderTopicTabs();
 
 function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>'"]/g, character => ({
@@ -128,25 +202,62 @@ function setSearch(open) {
 }
 
 searchToggle.addEventListener("click", () => setSearch(!searchPanel.classList.contains("open")));
-
 document.querySelector(".bottom-item[data-view='search']").addEventListener("click", () => setSearch(true));
-
-document.querySelectorAll(".topic-tab").forEach(tab => {
-  tab.addEventListener("click", () => {
-    document.querySelectorAll(".topic-tab").forEach(current => current.classList.remove("active"));
-    tab.classList.add("active");
-
-    const category = tab.dataset.category;
-    const filtered = category === "전체" ? items : items.filter(item => item.category === category);
-    render(filtered);
-    tab.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-  });
+document.querySelector(".topic-edit-button").addEventListener("click", openTopicEditor);
+document.querySelector(".topic-editor-close").addEventListener("click", closeTopicEditor);
+topicEditorBackdrop.addEventListener("click", event => {
+  if (event.target === topicEditorBackdrop) closeTopicEditor();
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && topicEditorBackdrop.classList.contains("open")) closeTopicEditor();
 });
 
-searchInput.addEventListener("input", event => {
-  const query = event.target.value.trim().toLowerCase();
-  const filtered = items.filter(item => [item.title, item.summary, item.source, item.category].join(" ").toLowerCase().includes(query));
-  render(filtered);
+topicTabs.addEventListener("click", event => {
+  const tab = event.target.closest(".topic-tab");
+  if (!tab) return;
+  activeCategory = tab.dataset.category;
+  visibleLimit = 20;
+  topicTabs.querySelectorAll(".topic-tab").forEach(current => current.classList.toggle("active", current === tab));
+  render(filteredItems());
+  tab.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+});
+
+topicEditorList.addEventListener("change", event => {
+  const row = event.target.closest(".topic-editor-row");
+  if (!row || !event.target.matches(".topic-editor-check")) return;
+  if (event.target.checked) visibleTopics.add(row.dataset.topic);
+  else visibleTopics.delete(row.dataset.topic);
+});
+
+topicEditorList.addEventListener("click", event => {
+  const button = event.target.closest(".topic-order-button");
+  if (!button || button.disabled) return;
+  const row = button.closest(".topic-editor-row");
+  const index = topicOrder.indexOf(row.dataset.topic);
+  const nextIndex = button.dataset.direction === "up" ? index - 1 : index + 1;
+  if (index < 0 || nextIndex < 0 || nextIndex >= topicOrder.length) return;
+  [topicOrder[index], topicOrder[nextIndex]] = [topicOrder[nextIndex], topicOrder[index]];
+  renderTopicEditor();
+});
+
+document.querySelector(".topic-editor-reset").addEventListener("click", () => {
+  topicOrder = [...defaultTopics];
+  visibleTopics = new Set(defaultTopics);
+  renderTopicEditor();
+});
+
+document.querySelector(".topic-editor-save").addEventListener("click", () => {
+  const checked = new Set([...topicEditorList.querySelectorAll(".topic-editor-check:checked")].map(input => input.closest(".topic-editor-row").dataset.topic));
+  checked.add("전체");
+  visibleTopics = checked;
+  localStorage.setItem(topicSettingsKey, JSON.stringify({ order: topicOrder, visible: [...visibleTopics] }));
+  renderTopicTabs();
+  closeTopicEditor();
+});
+
+searchInput.addEventListener("input", () => {
+  visibleLimit = 20;
+  render(filteredItems());
 });
 
 feedList.addEventListener("click", event => {
@@ -154,6 +265,9 @@ feedList.addEventListener("click", event => {
   if (!bookmark) return;
   const active = bookmark.classList.toggle("active");
   bookmark.setAttribute("aria-pressed", String(active));
+  const id = bookmark.dataset.id;
+  const saved = getSavedIds();
+  setSavedIds(active ? [...new Set([...saved, id])] : saved.filter(savedId => savedId !== id));
 });
 
 document.querySelectorAll(".bottom-item").forEach(button => {
@@ -166,28 +280,6 @@ document.querySelectorAll(".bottom-item").forEach(button => {
 document.querySelector(".load-more").addEventListener("click", () => {
   visibleLimit += 20;
   render(filteredItems());
-});
-
-document.querySelectorAll(".topic-tab").forEach(tab => {
-  tab.addEventListener("click", () => {
-    activeCategory = tab.dataset.category;
-    visibleLimit = 20;
-    render(filteredItems());
-  });
-});
-
-searchInput.addEventListener("input", () => {
-  visibleLimit = 20;
-  render(filteredItems());
-});
-
-feedList.addEventListener("click", event => {
-  const bookmark = event.target.closest(".bookmark");
-  if (!bookmark) return;
-  const active = bookmark.classList.contains("active");
-  const id = bookmark.dataset.id;
-  const saved = getSavedIds();
-  setSavedIds(active ? saved.filter(savedId => savedId !== id) : [...new Set([...saved, id])]);
 });
 
 const savedViewButton = document.querySelector(".bottom-item[data-view='saved']");
