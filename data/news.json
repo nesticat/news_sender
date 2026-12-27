@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:18:55.833883+00:00",
+  "updatedAt": "2026-12-27T08:27:07.355066+00:00",
   "items": [
     {
       "id": "f7f3be31defef853e327bdc756e4af668bbcdb88",
@@ -1212,6 +1212,17 @@
       "tags": []
     },
     {
+      "id": "ff602289a72d667e1f76037b259254c06a9e0e05",
+      "category": "특허",
+      "title": "알테오젠, 고용량 아일리아 '신규 제형' 국제특허 출원 - 바이오스펙테이터",
+      "summary": "알테오젠, 고용량 아일리아 '신규 제형' 국제특허 출원 바이오스펙테이터",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-23T23:42:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vbDltc2Q1WUlta0JEZDlIdzFuLWVnU0xnTEVBOUtUdXRQRXFsQWJMM05Sb3RyYWlIYTdab0t1cDNYb1VTX2ZMUUwzZGp1OGVKY216Ul83NA?oc=5",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
       "id": "b6053cf016d56ba19929bd03e06050fa85957cc1",
       "category": "특허",
       "title": "알테오젠, 고용량 아일리아 '신규 제형' 국제특허 출원 - 바이오스펙테이터",
@@ -1307,17 +1318,6 @@
       "source": "Google News - 제품 출시",
       "publishedAt": "2026-12-23T15:25:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4U2t6b1VlSF80ZlNSdVNIUEFUT0U2Y0xQTGZvamRQWGdqZ09jcU5uUE16akNSV0ZGdG0yRDQ4Wm9nZkNiTWhOWFpXVFRJTm0zM3oyRE43cHdyX29jRGxKTS1Md2Q0MWdOdThZUXNUN3NvYzA0?oc=5",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "f39ca48e16a3bc4bd76ec901afbe06c920adca20",
-      "category": "제품 출시",
-      "title": "유한양행, ‘비컴플 런’ 야광팔찌 인팩 기획 제품 출시 - 한국의약통신",
-      "summary": "유한양행, ‘비컴플 런’ 야광팔찌 인팩 기획 제품 출시 한국의약통신",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-23T14:49:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwbDRPRS15RXNmdk1yaGp4a1dEaXBMY3NVUTJXNjBsVUV2WVBfbE82UU5FT3F3Z1dUZ2lubTBSTExKUXMwcXlzZjM3V081d2Zud0R4a1cxM3ozSXg2N3p3SS11REZYVVY2Rnpv?oc=5",
       "coverType": "product",
       "tags": []
     }
