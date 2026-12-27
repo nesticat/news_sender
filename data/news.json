@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:39:25.808561+00:00",
+  "updatedAt": "2026-12-27T07:40:56.235489+00:00",
   "items": [
     {
       "id": "sample-product-ai",
@@ -282,28 +282,6 @@
       "tags": []
     },
     {
-      "id": "06a39dd4f017d6eace59275cbee2c65f0f072e93",
-      "category": "특허",
-      "title": "“미심사 특허 9만3천 건 줄였지만 심사기간은 목표 미달”... 美 특허상표청, 특허심사관 963명 신규 채용 - 특허뉴스",
-      "summary": "“미심사 특허 9만3천 건 줄였지만 심사기간은 목표 미달”... 美 특허상표청, 특허심사관 963명 신규 채용 특허뉴스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-26T10:42:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40Y3JEUm8td1V1U2JEcGVqaWpJcjgyeWdwZkR3STFvVkZOR1J0YzFBTmNTanhYakRxTk1pZXhXWE02aWVrbU1MRw?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "1f6e8a9a1ca948f6a0e31c251852dc02716be211",
-      "category": "특허",
-      "title": "테슬라, 특허 출원 통해 언박스드 프로세스 공개 - 다나와 자동차",
-      "summary": "테슬라, 특허 출원 통해 언박스드 프로세스 공개 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-26T09:39:05+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wM1NTTk9QaERSTHl0S0dYZDlHODZ1bEdOYnpGaTFjVnEtYV9XTWY5TzlyaFVxWXZXOEZ4aVA0OHozeGVIYV9FQWczcDgzcjdwM0lnV19xV0QzSk51MVE?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
       "id": "36ff140051d755c308b26b128b467bd448587283",
       "category": "기사",
       "title": "거리로 번진 ‘조희대 탄핵’ 공방 - 더리포트",
@@ -312,17 +290,6 @@
       "publishedAt": "2026-12-26T09:17:48+00:00",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IMUUwb0l4d2VqX1h3MnNmSnptZGFrdHEwdm9rY0ZDcG9XWUdVcnl6OHRIZ0FyYmpudnZZZ2hEcEs0SGhJd0ZueHhZNXZKRXBRNlR1eWE1LTJZV2MyM3ZWcFFORFhvVFd…",
       "coverType": "article",
-      "tags": []
-    },
-    {
-      "id": "47595c85ea97547822c572916adb19037392a940",
-      "category": "연구 주제",
-      "title": "[진로 탐색과 전공 선택⑨·끝] 식품가공학과 가면 미생물발효연구원? 석사 이상 공고도 최종 0명 - 교육을 비추다",
-      "summary": "[진로 탐색과 전공 선택⑨·끝] 식품가공학과 가면 미생물발효연구원? 석사 이상 공고도 최종 0명 교육을 비추다",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-26T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TeWQ3ZDRrYk9BZlhCUlE5VzVNTnFtOEtJRlZScGxZa0dkMU45N05qNVpoTGpNa181bWgyLTladWkwX1JaNlJIRS1IbzVodmJ2aXJzQU55VmVxLUpuNnFzeEpCVnRVUQ?…",
-      "coverType": "research",
       "tags": []
     },
     {
@@ -337,28 +304,6 @@
       "tags": []
     },
     {
-      "id": "830e3a8fc93fa79f0a415acd854fa9b055e105b4",
-      "category": "연구 주제",
-      "title": "생활 속 궁금증이 연구로…전북 학생 융합탐구 전국 무대서 두각 - 전북도민일보",
-      "summary": "생활 속 궁금증이 연구로…전북 학생 융합탐구 전국 무대서 두각 전북도민일보",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-26T01:56:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80TS1vdzFXQ3BNYWd4Z0lEekJvcjR1RDJqX3lEUWZYZTh6LVBYUmVVRDFvcEkyc3o3Z3NSU3ZvTEhmWUFmeGx6RHNrRlNad01nc04tX1pPcU5OMTV2ai00M0gwbFFIdkh…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "6575249987a215c6120de652c1c681e941ea7621",
-      "category": "연구 주제",
-      "title": "전북대 전북인문사회연구원, 동북아로 학술협력 지평 넓힌다 - 전북도민일보",
-      "summary": "전북대 전북인문사회연구원, 동북아로 학술협력 지평 넓힌다 전북도민일보",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-26T01:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1POWxoOXFDSk9ndVkxcFo0b2VheGhvb09FTTlEWnRtcXdmTUVRS0ZXdjNDdWZNa203S0xpc1AxbHc4VFBwWktsQzMzODR0S0NmZ3hSRDlMb0Z3TEJ3RXVtMWVibm15REE…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
       "id": "00b094de9debe881b3ed36b01b4a2edfd470fe02",
       "category": "뉴스",
       "title": "대진대, 29일 비상학생총회 개최…대법원장 탄핵소추 규탄 결의 추진 - 포천매일뉴스",
@@ -367,17 +312,6 @@
       "publishedAt": "2026-12-26T01:15:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE42Um1FUmJpQVBHYzBwSndLU2ZBSzV1clNYd09UdmlSQXN2aGlhWjQzQ1c2d1JiYzR3UXhOVU53?oc=5",
       "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "39c165c205ad4acbba259cd182b84aabe29a387a",
-      "category": "특허",
-      "title": "에피카, AI 기반 차량 정비 관리 특허 출원… - 다나와 자동차",
-      "summary": "에피카, AI 기반 차량 정비 관리 특허 출원… 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-26T00:42:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwTGxhdHNod21aOENSQk1WLWFSSFNBTXVVV3owNVVDWVZkMDY5UnhmcVVqWE5NMDZ2VjF0UU42bWFhYW5SUEJ0M082aDlLYkxWQWkxQzZzUXhnNEo4ejZ0WV9uUkVueW8…",
-      "coverType": "patent",
       "tags": []
     },
     {
@@ -392,116 +326,6 @@
       "tags": []
     },
     {
-      "id": "1a1a320b6811fcf17da57eef14e781d0482db218",
-      "category": "특허",
-      "title": "포드, 스티어 바이 와이어 기술 개발 위한 특허 출원 - 다나와 자동차",
-      "summary": "포드, 스티어 바이 와이어 기술 개발 위한 특허 출원 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T21:49:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnhIQTF2RHM2bnF5cDQ5N092Znd4dFcwMHZSUXFyeUdJTURNeTJ4b0d1eDVUQzdzRTF4VzBCc0RhMDhGMDRLMHNmSFdsUlN2SEhpa3JxSlhfSGlPMGFsS0N1S0NabUp…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "80459be7c012cb9876fa380d903dea743b2a7ac7",
-      "category": "특허",
-      "title": "단순 실수나 착오 등 ‘고의’가 아니라면… ‘특허권 회복’ 쉬워진다! - IPDaily",
-      "summary": "단순 실수나 착오 등 ‘고의’가 아니라면… ‘특허권 회복’ 쉬워진다! IPDaily",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T21:36:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQaFpvdHg0MmtFNmpfVWZ3T0NubDZLXzZBQ1F0aTF6Yzc2NWJmeTdqYUJQeGVTQjZ4OWhZX3FDNm9TdTRicVcyc0lrOEtVamtPN2dSUFVYVE0wcGl5akJ5SDJqUlo0WHN…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "ab270128c61e07734b2f2de12ed42b10259251e2",
-      "category": "특허",
-      "title": "현대모비스 지난 3년간 전체 특허출원 8천여 건…전동화 포함 미래기술이 40% - 다나와 자동차",
-      "summary": "현대모비스 지난 3년간 전체 특허출원 8천여 건…전동화 포함 미래기술이 40% 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T18:12:45+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NT3NZZHdHQXptcU1MLTV4YUdMTnJfTEN5VUhnaWhpUDZhVUJkdlJhZEtBbWUtN09RVmZJTFFqeVpXTVVaVE5jQ0ZULTV2S1J2amVJQjNzbkcwX3luSmc?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "fc45c68d6c6a8697fa97db9b734f94ff4d6a81cd",
-      "category": "특허",
-      "title": "주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 - 더드라이브",
-      "summary": "주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 더드라이브",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T13:52:18+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUcVR0Rkd1Z3c1UDhIVVE1YVB3YWdpWUs2UWdNQzltYlJhbXFkS1JOUWFrV1hESWwxRzRuNmM0RHd6QnVxUnl3UllBc0YtUWluYW1uNDlxMUp0RUp4RkxyZjZNdXo4MG1…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "01b6f36990ffe8970302951f6a1e321c859da910",
-      "category": "특허",
-      "title": "특허출원 '40호가창' 사용자들 수익 - 이투데이",
-      "summary": "특허출원 '40호가창' 사용자들 수익 이투데이",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T13:10:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOZ1VBSl81REdyaENfcGNaa2FlZXdQN3FwZXVha19yOHdxOUlCOGFlb2tTQ09WNlpxQzMwZEozVVZqaUY5OEFDdzlMS0lEYlMxdWQyMnJsaUV5MzRpakt1TnRCa2FuZDY…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "342bc5219d0260100866ade8a58742d1ec529861",
-      "category": "특허",
-      "title": "XRP 커뮤니티 들썩인 리플 특허! 알고 보니 2024년 공개된 기술 - 코인리더스",
-      "summary": "XRP 커뮤니티 들썩인 리플 특허! 알고 보니 2024년 공개된 기술 코인리더스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T12:55:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yVXNCZXRrU1NFS2kzWjJ3VFV5RDRCbnVNSkVoUi0weURWMlNwZlp4aEdmaFJST3JLTWxsOUtuVHdGbDNPQ0UxQTF3?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "b813d9454c2705ba2cfd1cf23c8e7663ead0c201",
-      "category": "연구 주제",
-      "title": "꽝찌성 학생들이 제출한 110개 이상의 과학 및 공학 프로젝트가 성(省) 차원의 상을 받았습니다. - Vietnam.vn",
-      "summary": "꽝찌성 학생들이 제출한 110개 이상의 과학 및 공학 프로젝트가 성(省) 차원의 상을 받았습니다. Vietnam.vn",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-25T11:51:17+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDhuQjYxSnRFajQzVzlVd09LaHlRZmU0dkpxR2JWQmE2T2RjaEsyTkNtZzFWVlRxUEFQd2R4cDBxbTFHV3FvRHV2TVZwN1VjUU5GekFCM2UxNEdGM3J1WnJnNDJ2TVp…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "fc2b291f3043f69e923e9fba7c5e5f4574e95824",
-      "category": "특허",
-      "title": "리플, 달러-XRP-페소 국경간 결제 특허 추가 출원 - 블록미디어",
-      "summary": "리플, 달러-XRP-페소 국경간 결제 특허 추가 출원 블록미디어",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-25T09:58:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OZkNQN0VKUm9zZ1FKSHhRSEtYSWFZZ2NrQllSLUhkcHdZN2tSOXVGeHVXMTNvX0EwQTJzczYyY2dHZzkwcXh2eGFSZHZNbC04d0xWR29PSXQ?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "811161f7ab5ac0851ea28973b944e9f7256feb8f",
-      "category": "연구 주제",
-      "title": "[윤성임 AI에이전트] 오픈AI, 추론 연구에 사전 안전 승인… 과기정통부 '과학 AI-Lab'도 첫선 - 파이낸스투데이",
-      "summary": "[윤성임 AI에이전트] 오픈AI, 추론 연구에 사전 안전 승인… 과기정통부 '과학 AI-Lab'도 첫선 파이낸스투데이",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-25T07:50:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82eW56X0tDSVVXNmhjdjEyRFF3X2dmOUdqbEhma1dtZDlOVngzWU05Szd0ei1ndmhXX3pXRndjZTdQQ05rZ1BHR0QzSFhjMXhhb0VMNm5XVFR4ZFFROVN4Wmlvcm90UEV…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "254ba26952ae40a425feb68a6e25297647a2dad9",
-      "category": "연구 주제",
-      "title": "KIST 서울 본원 유지하고 대전에 신규 연구거점 확충 '무게' - 연합뉴스",
-      "summary": "KIST 서울 본원 유지하고 대전에 신규 연구거점 확충 '무게' 연합뉴스",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-25T06:01:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZmhPMWE1QWY1cTB6WENjUjBYYVRJYVdBVUZtblRJVW1sNUlVeVk4Vm40QmlwY1Fsa3JmRzd4WGV6WERuY3N6WHd5OTRvY01WNGQ0UEZNa2Q2bknSAWBBVV95cUxQYVl…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
       "id": "c9e4762180ac77ae4c05d2d484d3394faaa493de",
       "category": "제품 출시",
       "title": "해리포터 마법에 빠진 K뷰티... 새해 한정판 출시 예고 눈길 [최기자의 화장품 털기] - 시장경제신문",
@@ -510,17 +334,6 @@
       "publishedAt": "2026-12-25T04:24:47+00:00",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yRHYtQXJuSG9oTmEtV1FkM0JyYkxMSjdDMUhJQzJxeDVaU19XYTBnQjFVSjFTbTYzRjhsRE9pRFBES1ZOUElFZHZ6RTBHMFZaRURma2NtQ3JrdEx4Snl3cGFXMHdtNGp…",
       "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "1b8a523efdc7e33e8a70c227f76c851830f59879",
-      "category": "연구 주제",
-      "title": "대한민국 과학기술의 자부심, '리더급 국가과학기술자' 첫 선정 - 뉴스데일리",
-      "summary": "대한민국 과학기술의 자부심, '리더급 국가과학기술자' 첫 선정 뉴스데일리",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-25T03:33:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOVJsbHRFcDhWT0NGeGUtUkRIMHNuTXJ5T3Y4ejBTVlo3NkF3RTFHM043UGxqSzlvRHY5cHBSRzVUUzl0VjRaenQyVDZlYlBmQTNIOEpuVUdmUVlxWGFNc2k2NGhxRlh…",
-      "coverType": "research",
       "tags": []
     },
     {
@@ -568,28 +381,6 @@
       "tags": []
     },
     {
-      "id": "faa5cfcc4af14783f523b368b36308ec7edb89ae",
-      "category": "특허",
-      "title": "알테오젠, 고농도 '아일리아' 시밀러 국제특허 출원 - 데일리안",
-      "summary": "알테오젠, 고농도 '아일리아' 시밀러 국제특허 출원 데일리안",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T12:48:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQVFfRmVKWGZKbnM5aTZqRS1lZ2VQQmR3NHRYVUYtbjVBU2lPV2lLS3JnYURwSHJTYjRMa1RRNXFSZDZTeGgxbzhyQzRpN3ZQcDdlVGdJb1l2eXotSXpETElaRzZFR3J…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "92af888d3373f8d15181a7cef0925ab314d8096a",
-      "category": "특허",
-      "title": "알테오젠, 아일리아HD 바이오시밀러 신규 제형 국제특허 출원 - MEDI:GATE NEWS",
-      "summary": "알테오젠, 아일리아HD 바이오시밀러 신규 제형 국제특허 출원 MEDI:GATE NEWS",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T11:10:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vRm5IUndsNmttUlJJdHpuUDRiTGtXbXVPM3NpYmJxR2VnSGlZcldOUUJEcXVmMzd5aHZiR1BjM3lVUDRlMlpUaDNvOGl5cktzU3J5Qkl3?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
       "id": "bf4df8c79b69e1dd4e355abf1f120f52eb82a309",
       "category": "제품 출시",
       "title": "네오팜 더마비, CJ온스타일서 피부장벽 관리 제품 '제로이치' 판매 - 지디넷코리아",
@@ -612,39 +403,6 @@
       "tags": []
     },
     {
-      "id": "31a0f17fa4406df2e4e33bbc7903bb6dcf03f89b",
-      "category": "특허",
-      "title": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원 - 뉴데일리 경제",
-      "summary": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원 뉴데일리 경제",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T09:23:23+00:00",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fazMyZGs4eURQSDlPam1HcWhUQUpxdzluOTFyNGhLSWduS3pSNmtkVXY4NWJ4TEY1cktjVW1tSTU3Q1FNc3pKUjY0cW8wVllLWFk1dFdpNEdVcTZIUVM2NjYzejdMNnl…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "c214582e9ccd7ab8ec720eb053bc52cf54744100",
-      "category": "연구 주제",
-      "title": "시 차원의 과학기술 연구 경진대회 최종 라운드에 255개 프로젝트가 진출했습니다. - Vietnam.vn",
-      "summary": "시 차원의 과학기술 연구 경진대회 최종 라운드에 255개 프로젝트가 진출했습니다. Vietnam.vn",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T09:00:27+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbXBPMzQ5SjZJbjN1N3BQYXZwMGcxd3hjS25IczdIR0VDN3NhUWV3ZW0tUmthcEZXOHZfMjRfYUhWRVRMQXRYMDdkUFlOSFdNN3pmNl9acHJPLUJLMUszY2t1ck00Q29…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "929f01b0e44ed88f4401331cde7b9d8a9d1ebfe4",
-      "category": "특허",
-      "title": "“허위 특허로 경쟁사 막았다”… 대웅제약, 2심서 벌금 1억5000만원 - IT조선",
-      "summary": "“허위 특허로 경쟁사 막았다”… 대웅제약, 2심서 벌금 1억5000만원 IT조선",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T08:44:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MNHZBSWNZUC1PUTQ1SUpfWEZ0T1RJZ25GNnh4UnZEbXBZeE5Mb21Cb09rWGlVc2dsMkFXb3BmOTZBaGUxVm01T0JkZUVCWWNpX0oxQzlKMk1reHVoVzJqTkxjMVpSank…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
       "id": "23566077ec1580fac53673e49437a2409f8185d5",
       "category": "뉴스",
       "title": "[영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\" - 연합뉴스",
@@ -653,94 +411,6 @@
       "publishedAt": "2026-12-24T08:08:47+00:00",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80a0ZZWlpLSDRCU2hHWnhWT2drNVJaUlR0b1pxN19lMUVJaThkbWZ2Q0QycjB0czNDbWRTblFKSGRyamwwc0pZcVVUZ0xFalJYR2xWNnI1Y01hZ0XSAWBBVV95cUxOSG0…",
       "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "c3759dd62781e15c1185742ecad1cbbe6060e701",
-      "category": "연구 주제",
-      "title": "반도체 연구·사업화 기관 지방행…한국나노기술원 잔류 - 아이티데일리",
-      "summary": "반도체 연구·사업화 기관 지방행…한국나노기술원 잔류 아이티데일리",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T07:58:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44djc0LWdUWFVNU3JlenRHWFNiVDB4MWx2TVR3c3ZXUk5lZTFLUWhPZkFweUMzby1KMm5OSEJlZEtBbEZ1TWJheXdVQjJRb0dlVkJIVzFVajBfMS02aU44YnIzVjNpSzV…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "2918cba34ea281ed0183f024ada149602b107148",
-      "category": "연구 주제",
-      "title": "700여 경북 미래 과학꿈나무들의 과학축제\"AI 시대 스스로 생각하는 생각의 근육 키운다\" - 헬로디디",
-      "summary": "700여 경북 미래 과학꿈나무들의 과학축제\"AI 시대 스스로 생각하는 생각의 근육 키운다\" 헬로디디",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T07:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTaFYyaGw4XzBoMFVPelVvSFpsUF90QmNCUzJJVjUwZlZRcDhCSUVNbHBmSmQ5c3YxMFVhME1wdU1NS09qMU4xVG44OG1Dc05GX01BLXB1MGJFLXFHSjdFTG9XaWtnZi1…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "8b6ba067f7b287c2c9681e86718d48dea5c5f46c",
-      "category": "연구 주제",
-      "title": "79달러 빈국서 R&D 투자 세계 2위 대한민국'과학기술입국' 이을 다음 60년의 서사는? - 헬로디디",
-      "summary": "79달러 빈국서 R&D 투자 세계 2위 대한민국'과학기술입국' 이을 다음 60년의 서사는? 헬로디디",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T07:20:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ETnBpT0VNa0JBWUlmNG5CTnA1NHBuMGNpTnMyQUFMaUZ1OXRrektkdFVQcE9tdkpKUzVJbExkb3ItaXd5TlNPWFdiaVNFOF9qYXc4N09YWG4zZEJES3VsX0dYN1BuSkx…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "f35ecb19da3acd981fc2923b5f44939454a4c4f7",
-      "category": "특허",
-      "title": "특허까지 조작해 경쟁사 막은 대웅제약..법원 \"회사 책임 더 무겁다\" - 한국정경신문",
-      "summary": "특허까지 조작해 경쟁사 막은 대웅제약..법원 \"회사 책임 더 무겁다\" 한국정경신문",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T06:24:34+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51UkhYVWY3aFdCWEVWXzI5blpXVnZQRC1zRUs1VEY4LU9naXZqNk1fbjZ5UmdJRzNNQkRrakZJR1A2VFFmTXMxOHVxVUY0bXM4cGc?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "779b5de4de3d32b03e3fcb064a13eae444136cb2",
-      "category": "연구 주제",
-      "title": "국가과학기술자에 대학교수 13명+삼성맨 3명+생명연 1명 - 지디넷코리아",
-      "summary": "국가과학기술자에 대학교수 13명+삼성맨 3명+생명연 1명 지디넷코리아",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T06:22:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XMEpPRWNLWldGU2xOWEZNQlpiaW1QeWxhYlVJX3MtN2F0NnhwOXVUUGs0bmY0d3ZXYlZaWW5ONjhRbEc5dFRzbXlzNTB6Mkh6M3VzOGt3?oc=5",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "ba91898d2cff573b94ccc149dda6ab41e95692d5",
-      "category": "연구 주제",
-      "title": "55세 미만 대한민국 대표 과학인은?···국가 미래 개척 기대주 - 헬로디디",
-      "summary": "55세 미만 대한민국 대표 과학인은?···국가 미래 개척 기대주 헬로디디",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T06:15:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VN252a18yZVEwTUtlUm9SaFZpbWNRUTFIeFpiZlg1bUZiN25pTWpDZU5vQ3F2MGJDV3Vhc2JnOHd0NmxaclEzNTM5Vzc2STBNRl9lTHhZUDFTcURaQjJScVRUVUZqakR…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "7b733b6005e41fed7a4710b41256106132faca40",
-      "category": "연구 주제",
-      "title": "첫 '국가과학기술자' 4명 대전서 나왔다…KAIST 3명·생명연 1명 - 티제이비",
-      "summary": "첫 '국가과학기술자' 4명 대전서 나왔다…KAIST 3명·생명연 1명 티제이비",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T05:39:39+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXUW50Y2VDeWF4RjVxQzdTbzIzZHBDeGJTZGx0VlpOaVVzRGZkT1F0TjRJRVMxSFFzLVNNeG9IV1c3S2hrSWF6d0p6SFdMWGlfMXp1b2JPczlOUGw4?oc=5",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "586be713f765fb642ad2d7b40a93a77607142340",
-      "category": "특허",
-      "title": "알테오젠 “아일리아HD, 신규 제형 국제특허 출원” - 데일리메디",
-      "summary": "알테오젠 “아일리아HD, 신규 제형 국제특허 출원” 데일리메디",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T05:33:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HNUFYWWtncVNwUXB1WGluXzlLaU9NYThwT1NFb0NuU3hwVy1ldzVsX1ZXR055cHY4QkN6eXVhRmFzYkhwdGRQbEx1cm15UGl3ZTVwMHhvMXBuSWxrVF9RQklESlQyRXh…",
-      "coverType": "patent",
       "tags": []
     },
     {
@@ -766,61 +436,6 @@
       "tags": []
     },
     {
-      "id": "da29f4e80490541672bc4232496697ce189f329f",
-      "category": "특허",
-      "title": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” - 다나와 자동차",
-      "summary": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T03:36:45+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5laWtxZks1bUptbF9OVE9jQTFCck0yQ0UtWGtvSUlmcDhyX2RrSHkyUFVabFVzNDl6S1FXOEpocHBQLTVwR2pYaWlocGg?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "721e5774f95fa98b8d6d34bd6720bc3527e86de7",
-      "category": "특허",
-      "title": "가짜 데이터에 뚫린 특허심사…대웅제약 2심도 유죄(종합) - 이데일리",
-      "summary": "가짜 데이터에 뚫린 특허심사…대웅제약 2심도 유죄(종합) 이데일리",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T03:16:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV1k3ck41Z3V2elo0MU9JNVhEbkJKeV9GdGN1NGN3aWY1UWd0cVNDT2JWNmlia3FQdDJTT3poQXhxQU5jSnEyNG9qRWZIS2phQmt4cEhfZzJZVHZ0Q1poSEppcFZzU0t…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "f57663bf7ea19e4d80c52003d2eeb8fe0ea41e05",
-      "category": "연구 주제",
-      "title": "첫 국가과학기술자 17명 선정…산업계 3명 모두 삼성 - 연합인포맥스",
-      "summary": "첫 국가과학기술자 17명 선정…산업계 3명 모두 삼성 연합인포맥스",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T03:00:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15aHNWb1dKYW5wMmlIT3VxQWR6SWVsMWc5TmpJZ0lFbmxqbm1tV1pNZ0RWV2dmUlhUU0ExNzl4VGN1aHYwR0xqcjNuaTJXYzBnamJWWWU0aW5oaWdra2pOVzZhbEdzU1l…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "b06033c5d556380c8fbe03a832d01f165dc19112",
-      "category": "연구 주제",
-      "title": "첫 국가과학기술자 17명 선정…내년 초 추가 지정 - 연합뉴스",
-      "summary": "첫 국가과학기술자 17명 선정…내년 초 추가 지정 연합뉴스",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T03:00:06+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MMHdpNnRhc2ZzNXlxbXdSaDdqUVoySkxQMXl0RTJoQ0M3RGZSVFpIMS1kN1AyaFNzVmI1cUt1cV9SMWF0dnlUM0pUN1BmRk1wa09oSkFCQ0lDRUNaaEdyRNIBYEFVX3l…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "3a0518f7e611507e4585ea61bc57c5efafe5ceb6",
-      "category": "연구 주제",
-      "title": "첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진 - AI타임스",
-      "summary": "첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진 AI타임스",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T03:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWHBXSElYYTJ1SW14ekhvT2I0SGlCVjI1N0gzeUVyVUhLSUV1WHhIVlVCekE5cFpKcDM4aUQ4UE5hb1dyTks0cFVPY2lfQ0EyLVAzMTVudEtqSzFWNlY5WkRyU2dGbHJ…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
       "id": "1893c64b4155eee3f4e14199bccd0b85495b031e",
       "category": "제품 출시",
       "title": "JW중외제약, 페인엔젤 첫 대용량 제품 출시...30캡슐 라인업 확대 - 이코노미사이언스",
@@ -829,50 +444,6 @@
       "publishedAt": "2026-12-24T02:11:24+00:00",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oR1BPR2pTdUo5SzdDVURmUWdaZFJ4WVpWS1dDOEo1UjJyU1h0X2NDSk51Qk4xaC1aeWRMOEVGMFdxYXhGRm83NTFjVEV2SFBrdnNhUVN3UnZVc0xiTWx2UW5mUVVQd3J…",
       "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "31782c808813b94962d2c72e980f31a5944ae5a5",
-      "category": "연구 주제",
-      "title": "'과학 AI 랩' 첫선…내년 상반기 공식 서비스 - YTN 사이언스",
-      "summary": "'과학 AI 랩' 첫선…내년 상반기 공식 서비스 YTN 사이언스",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T02:03:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNjFDSnJIcExPRXFyQ3ZsMGpZTmJvaUlsVndIX3VfS0RFelptaU1IdWt5WmJCZkg3Q21YN0t0MXJ5MG5LNXNvTEFPTmtZN2syQWRuaGoxbUV2MC1vMkE2RGsyNEo4OEd…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "60d8db4f07d18b13383bcc94f088e10a90814e37",
-      "category": "연구 주제",
-      "title": "[AI 이슈] 인공지능이 과학의 기록을 왜곡한다…코넬대·UC버클리, 한 해 허위 논문 인용 12만8000건 추산 - 인공지능신문",
-      "summary": "[AI 이슈] 인공지능이 과학의 기록을 왜곡한다…코넬대·UC버클리, 한 해 허위 논문 인용 12만8000건 추산 인공지능신문",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T01:50:51+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aYUxtY05CYzlGMmtmVkFtYlcxVlB6VExNSk1mVmp4ZmFzaFBBVFdjVzZlTjBZNFZKekFZcUlMRVhjdkd5SmUyQmdNVEE3VUozU0hYTnlST0JKVGlkTUNxMGV2alR6ckk…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "1a77b3ae01327c88c0c14d29973f815e6ebd9460",
-      "category": "특허",
-      "title": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원 - 한국경제",
-      "summary": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원 한국경제",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T01:45:06+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WR2IwRnkyTEc5eDgwRC1TYzZVdEJ6dk53NTVZZDJjTk9kbFpYQmd0YnJ1dmFVdHdDTFBOdXYydkNaSjVucEdpa0RNRk9CN1ZXZ2Fac09fdHRuUQ?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "d4d72403d43d9e9649a5fd2c2215e6b877d57ca2",
-      "category": "연구 주제",
-      "title": "전북대, 기초과학 연구성과 공유…미래 연구혁신 모색 - 투데이안",
-      "summary": "전북대, 기초과학 연구성과 공유…미래 연구혁신 모색 투데이안",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T01:43:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3M0lqZjFoOE1zUUhIZ3A2aG1wQ3ZyNS1NSmIwZWY5dkhCSUp3cDRpR3NuZ3ZyZjdFNjd4RVlZUzM5LUF3SXRWdldWT0NoUkl1S1pQUkZHckxpNThfTWxLS3MwMm1UeFF…",
-      "coverType": "research",
       "tags": []
     },
     {
@@ -909,39 +480,6 @@
       "tags": []
     },
     {
-      "id": "64f22e0c170403c5490f5dfc60684c2f209711a2",
-      "category": "특허",
-      "title": "“환자에게 도움이 되는 의사가 되고 싶습니다” - AI 판독모델 특허 출원한 영상의학과 박정구 교수 - 고신뉴스 KNC",
-      "summary": "“환자에게 도움이 되는 의사가 되고 싶습니다” - AI 판독모델 특허 출원한 영상의학과 박정구 교수 고신뉴스 KNC",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T01:05:55+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSYS1kT0llNFJIT1p6eVdYVjc3RVZBYjRxMzM0QnBpbUc1b2pTdko5WWxaWVpIdFhRTkVhSmN2VkJmTnhyaTFRVk91QV9kTnYzemZTb0lsTzdYT2VoUzh3NlEwNnV6TVV…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "915856484e67c90c5f5ebbe32cac2818a7e12d16",
-      "category": "특허",
-      "title": "알테오젠, '아일리아 HD' 시밀러 제형 특허 출원… 고용량 시장 정조준 - 아주경제",
-      "summary": "알테오젠, '아일리아 HD' 시밀러 제형 특허 출원… 고용량 시장 정조준 아주경제",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T00:50:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdVh4NWVpNDJ1eWNRNjZyVFhSTjBmOTh1M2F4MWI3WTJIM3pkYkIzdE0ydXV1RFpjblRONGpuRERFN3F6cE5hdUxzbEg5aWRIZXBrZXdobUd4dw?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "f84a62067fb45531633fd67c2537d8ef992a49c1",
-      "category": "특허",
-      "title": "알테오젠, 고용량 아일리아 시밀러 제형 국제특허 출원 - 이투데이",
-      "summary": "알테오젠, 고용량 아일리아 시밀러 제형 국제특허 출원 이투데이",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T00:49:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyLVV3R2I0clA5VU5mY2RqYlRoX0RkZjZfUlBra3VvdnIxeEdoaGpOZUlHdndIOXdKWlJPVElaMnl5MjVOZWhWZGx1Qy1rWG4ySlV1ZA?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
       "id": "1287a2db4dbf417ce628c939191cfeaf14bc993b",
       "category": "제품 출시",
       "title": "JW중외제약, 소염진통제 '페인엔젤 프로' 대용량 제품 출시 - 팜이데일리",
@@ -953,17 +491,6 @@
       "tags": []
     },
     {
-      "id": "0c6b3e3c190383cc7b9500b5cced2f598824f3ff",
-      "category": "연구 주제",
-      "title": "생명체의 수면·10억년전 암석…과학의 수수께기를 풀다 - 연합뉴스",
-      "summary": "생명체의 수면·10억년전 암석…과학의 수수께기를 풀다 연합뉴스",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-24T00:18:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8td0stTkpaUlhIdFZqcU5QNjhwU1JvX21ZblpTbmQ3SVNFdERRcWlEcXRYekpDcllSdmJEUHdKeDZCZnJsVHBMUlN1c29nLTRQTGs1d2pFcmZXeEFHanlKMNIBYEFVX3l…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
       "id": "b6d8735dbf0d6c66846dcee6fc97aa4e811205a6",
       "category": "제품 출시",
       "title": "JW중외제약, '페인엔젤' 대용량 시장 공략…30캡슐 제품 출시 - 메디파나뉴스",
@@ -972,105 +499,6 @@
       "publishedAt": "2026-12-24T00:12:17+00:00",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10Q1NaYWxFRzRRazBXNWphcjV3UGdZLW9aQ1dLR3VuYWZrVUJCVTMtanloU2lZR0lHUjl0VEV1RVQyWTBoZnIyX3lZTkhlRUI3dE9JWmxvUTZ6TWcxVGRCYTQ5VFZvbS1…",
       "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "910b8ca02b45349aa5dde05b459630645e57fad9",
-      "category": "특허",
-      "title": "알테오젠, 아일리아 시밀러 신규 제형 기술 국제특허 출원 - 데일리한국",
-      "summary": "알테오젠, 아일리아 시밀러 신규 제형 기술 국제특허 출원 데일리한국",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T00:07:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IMWFmNE50UE11S0hXM0RIOXlQZkhFb1MyVzBDRWJMRDM0ZU9nRnNHeEdkZElBcVlmMlBLd0JXZzJGOWVrYmgwekh1cEk2OEw1TDZDQ0YtaUFxSEpQSHRTYzNLSDZ0TGg…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "8b1af8bc0d5be4854e782bae1264658bb3bb9b82",
-      "category": "특허",
-      "title": "제니어트의원, 지방분해주사 젠컷 특허 출원 - 대한경제",
-      "summary": "제니어트의원, 지방분해주사 젠컷 특허 출원 대한경제",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-24T00:00:19+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOWmlrdXFFTnRUajRzMHRkS0JsWWh0czVNNFRsdTZPRVdOd0xQbENNVTBGczBmUmtXcThNRzZROUhTMDMyaXplQUtUaVJfajdhY2RuUXBfdXlDeEdqNjBOOExoTzVMVUZ…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "9ef3472999d70283a8ddb91a53cf0230416cc9ea",
-      "category": "특허",
-      "title": "알테오젠, 아일리아 HD 제형 기술 특허 출원 - 뉴시스",
-      "summary": "알테오젠, 아일리아 HD 제형 기술 특허 출원 뉴시스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T23:49:53+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MRmtEbzVRRno0WlE3NmwxLVJRX2xxVXZ2Q2RVaWpQdUpQTEY4UGRyTm5pWkRhb241OTZnaE44c0xvLWdqSXQ3ZnFaR2lhcU9Zc2hMVG9JS0F0ak5sWERXRdIBeEFVX3l…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "731ab3b7d609e43b5a655d0837aba32e95886e8e",
-      "category": "특허",
-      "title": "알테오젠, 고용량 아일리아 시장 정조준…제형 특허 추가 출원 - 팜이데일리",
-      "summary": "알테오젠, 고용량 아일리아 시장 정조준…제형 특허 추가 출원 팜이데일리",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T23:46:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96R3Vsa1VBMmJ3SEpPb1JsOFRtb3ZGd1VOOGxkYktYZlNYOUthc0JHQThCYTNoU1dkeTFkRHJxMjdYbVZCS2FiakQ0OTNZUXdWRWswLV9zZXFVRWJybURzcjB2OG1yRmt…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "c09af5b6d3b56c2e3e1da57f0ac23887f2d42fc9",
-      "category": "특허",
-      "title": "알테오젠, 아일리아HD 신규 제형 국제특허 출원 - 뉴스타운",
-      "summary": "알테오젠, 아일리아HD 신규 제형 국제특허 출원 뉴스타운",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T23:42:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05OXliTjNCY21zSUE5R01lUDRfWUplVHRrVXFJdHB1U1NBYXBsZ1VCdW5DYXJmQVdITUd6bkthTUpRbXBXc2x5U1hHTUJhSjNySHA2ZmpHQXRfWUNqSnN6VUhSOGMxZnN…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "0969d0b8ba0da0e97487031ee1c1857e70e1268c",
-      "category": "특허",
-      "title": "알테오젠, 고용량 아일리아 '신규 제형' 국제특허 출원 - 바이오스펙테이터",
-      "summary": "알테오젠, 고용량 아일리아 '신규 제형' 국제특허 출원 바이오스펙테이터",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T23:42:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWkJBUzR6RFNVTEdocm1HczBMcVJ1UmdDRWhId1VkQmY3cDYtbzVGNGs5NGt0UWVVNFRVVTRhbGZGYW5OQm5ZNVdpbm9QMDNFRlhJQ2F0R3UwckRUa3BxR1pyaFRNUER…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "2c33fbc989cd463453235c09081ae3221f3aa349",
-      "category": "특허",
-      "title": "알테오젠, '고농도 아일리아' 신규 제형 국제특허 출원 - 히트뉴스",
-      "summary": "알테오젠, '고농도 아일리아' 신규 제형 국제특허 출원 히트뉴스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T23:33:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9US0NyVDV4R29iRXVPWTFXVEVacEg0WHNkblpTQW9KcUVnaUVMOG5tQ3lLQzAwMGlhQ21XR2RSSW84LUxBQkRHWU5zRWNuVEg2SkM2TkRxT2Ixb3NEQ0hFRW5NRC1yekc…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "18c28e773d44d80dfb038ad9b74dc610270d98b2",
-      "category": "특허",
-      "title": "알테오젠, 아일리아 HD 바이오시밀러 신규 제형 국제특허 출원 - 뉴스핌",
-      "summary": "알테오젠, 아일리아 HD 바이오시밀러 신규 제형 국제특허 출원 뉴스핌",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T23:26:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11dTQzVzJfTXl5dGVYaVljdXdoUjhpRnpISWE3dTg5eGFadWZRQnpLYlhzVXE1SXFtUGowZ0oxenZmOURyTmpKZW5qMy12SlRHRHFhMEhhNDQ0SjNF?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "2b411b9764dfa740ee195817f35a44e56582a6a3",
-      "category": "특허",
-      "title": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원 - 서울경제TV",
-      "summary": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원 서울경제TV",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T23:16:23+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zbTdhM2Jkbm11dUhNbWVITmFNNEs4ZEhyajVJNGQtNUdDUmpMSzhfQXozYmRKdWR3bFV0aWlxMFdKd292N1dfTW1xRkU4c2ZxaGFFdU52UFNKVHgzb2NncDVWRHA?oc=…",
-      "coverType": "patent",
       "tags": []
     },
     {
@@ -1093,17 +521,6 @@
       "publishedAt": "2026-12-23T21:21:23+00:00",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUk9QSjdROUs4T3RTX1M1X3FsVXEzOXpBX3diV1UzSWJFa1dlWm9lS0hacGk4c1BwNlhMYVFTNm1wbzNJVUVHMER6Zmxic1BORzdWcGdTVWRrbzDSAWBBVV95cUxQb3N…",
       "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "91e3b9e1b08b9fdfa3d93c3d6a580f7518fa23d8",
-      "category": "특허",
-      "title": "스텔란티스, 겨울 주행 위한 '휠 하우스 히팅 기술' 특허 출원 - 다나와 자동차",
-      "summary": "스텔란티스, 겨울 주행 위한 '휠 하우스 히팅 기술' 특허 출원 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T16:12:14+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94NEFJd0JQcFJrR3hIcllUOURMcjhGUjVOWjN0TmJIaERQOUVkQzZPSU8tSmVFZkQyYl8wN0M0WS1TYlhnaEJZVGt1UFE?oc=5",
-      "coverType": "patent",
       "tags": []
     },
     {
@@ -1162,28 +579,6 @@
       "tags": []
     },
     {
-      "id": "5e18363ae33e03d76de2a37faee78d039aa2cd9f",
-      "category": "연구 주제",
-      "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력 - AI타임스",
-      "summary": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력 AI타임스",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-23T08:21:35+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15TE9GQlFZUDRLRDZ4bjBraUNyWnRsNDhCSHlreDVLeUFrM3VyN05mMWNaaTNRSi1sT3VHNVNKbGlnZlJQQ0hLZDRaY2ZmaTdYTThuM245SWJlbzJ0YkxidlNJR3Z3WTZ…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "e278cbf0de31b83b699082e6dc1d5892f1940ec1",
-      "category": "연구 주제",
-      "title": "AI 기술패권 경쟁의 해…韓 과학 빛낸 건 ‘한 우물 연구’ - 매일경제",
-      "summary": "AI 기술패권 경쟁의 해…韓 과학 빛낸 건 ‘한 우물 연구’ 매일경제",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-23T08:18:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BdnVXLVNZckxPbmt5dzBheWstd1d1OS1IMHp5bVVkRERLdHNudC1jZ1JMazBQUHNqWnJUWFlaSWhGRXRVUUdkV3p5Skw3Zw?oc=5",
-      "coverType": "research",
-      "tags": []
-    },
-    {
       "id": "40ff6be137386ec8c68303b8ed676f4114f4784b",
       "category": "뉴스",
       "title": "포천시, 2027년 1월 1일 자 간부공무원 16명 인사발령 - 포천매일뉴스",
@@ -1214,28 +609,6 @@
       "publishedAt": "2026-12-23T07:37:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZXdiSWxLR09oNm1wdjhFNWtlN3RJZVFEMUFRYXU5MzV5TTNxRkZzNzh4ZmR4aTZFZlJURnFzLUNleW5BS2tlSVF4eEZaUzlseXJRb3ZvZUZWWE5nVzFYRHhYbHF1Wnd…",
       "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "11eee2738594705b2428df2a507e9e778d68aa46",
-      "category": "연구 주제",
-      "title": "[과학통통 시즌5] 행정은 내가 할게, 연구는 누가 할래? - 외국 학회 준비는 참여 연구원 등록부터 - BRIC",
-      "summary": "[과학통통 시즌5] 행정은 내가 할게, 연구는 누가 할래? - 외국 학회 준비는 참여 연구원 등록부터 BRIC",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-23T07:21:49+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxQcjNFNVN3VldwRGVlSWFESkNSUUlVUjFuWVUtcEpCbkREM0RMZy1pSUltbE01LUdkTi0zYXNGNTNnZzBuSDBfcXVqejJkZUc3WURKSzFLSEpFTEotY0VScE52Q1E4akd…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "831dcc693eacf81a2467435d85ab047af58863c2",
-      "category": "연구 주제",
-      "title": "제주대, 은퇴 과학기술자 특임교수 위촉…연구·개발 역량 강화 - 연합뉴스",
-      "summary": "제주대, 은퇴 과학기술자 특임교수 위촉…연구·개발 역량 강화 연합뉴스",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-23T07:13:23+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPVHpCWms3SDNTaHNLdDd2TFNmM1VtVjFBUVhDeUlId0JheGpuNWZNc250clUyWDRSUE12NGVReTdUYjhmWWlRWnVZWVVJSVFQRjFBVXFWM3o5M03SAWBBVV95cUxPVzl…",
-      "coverType": "research",
       "tags": []
     },
     {
@@ -1272,61 +645,6 @@
       "tags": []
     },
     {
-      "id": "377debac39f9d0f9082f5d3583fee8d4f6c4e55d",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 분야 특허출원 1위 - 연합뉴스",
-      "summary": "바디프랜드, 치료보조기기 분야 특허출원 1위 연합뉴스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T05:02:32+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kSndqWmd2SjNFbkxmRjQwMDNWbnhzTlA0ZnZXcVhoTFNXc0hOVG9aaThVaEcyeVRvV2F6Nnl4akhLVHluTWxuUVBGUTVmQkp6bXlWamNtRUFrRFnSAWBBVV95cUxOX1R…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "55ff3569e9db29bbe5c7b4623b5ef27081ed7137",
-      "category": "연구 주제",
-      "title": "정부, '과학 AI랩' 내년초 공개…'독파모' AI모델 활용 - 연합뉴스",
-      "summary": "정부, '과학 AI랩' 내년초 공개…'독파모' AI모델 활용 연합뉴스",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-23T05:00:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRZ3VGSkhNR3B0YUxUQ0VNcG5PX1p5NWxYb1J3N0lKanBCdFAyODZQUGQ5MlpMX0NJNFRFcERhQ2ZveFZ3LXJfM2hxQlo3VjhHS2dBWDFrQnMwYknSAWBBVV95cUxNT0s…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "1cf720a28723af1f799b797958455cff2d8e3080",
-      "category": "연구 주제",
-      "title": "AI 기반으로 연구 전주기 지원…‘과학 AI-Lab’ 첫 선 - 머니투데이",
-      "summary": "AI 기반으로 연구 전주기 지원…‘과학 AI-Lab’ 첫 선 머니투데이",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-23T05:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWRmdRQjBFMUpfSURhdDhURFMtbl9LcExranRySkMxaW1ZT1FiajhtQmVJblVfR2FYa2N6M2tGSW5QVFp1NWEtM3ZBd083MVBSQ21LSmNQdFhJaF9CM0d0RzhvbGVTOXP…",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "3127202dc1c1124bf51ae325b475bd0b1b44c4ad",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 - 중소기업신문",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 중소기업신문",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T04:50:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15TERBNm9VaThWa3djVUZXZjludnU1LXlsdjV4VHlMZFFRTl9wZEdZVHRYVnlnbGp4ZVI3YUEtV291Rng3eUJTVjFCMUdmbU1lZlZEYTQwR3FnTVFwY0tMajZXeFB1R2F…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "1f38792edd44219ebe59dd207bdd2a1b3d546a9a",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 수성…의료기기 특허 1,172건 - 공감신문",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 수성…의료기기 특허 1,172건 공감신문",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T04:35:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KRXA2Q0I1ZFB1TUNRRFhzZGdfSWRVdjdUTTZyVGtCZkFjMUpEMzlQaGVyc3FEcEZHNHEwSU4xR2oyWXpiaTd5cnhqd1B6Ul9KRmlvN1hWcXY4YTU3akNHc1VTVWVLZHk…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
       "id": "41d2c8ae3a93b6d51f706f85f1b8f526abb2b6d5",
       "category": "제품 출시",
       "title": "유한양행, 러닝 특화 음료 '비컴플 런' 기획 제품 출시 - 뉴스핌",
@@ -1335,6 +653,688 @@
       "publishedAt": "2026-12-23T04:29:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BUjhyUkhpN2RSM19yeV9aM2otMWtDZEtqTzdOZzNydi1SWFBLRDkycXJKT3pnSUI4SENlNTQ5SF9QVzY0SHBRaDlUUHBEcG9sNmN5blZtTTVHOHJW?oc=5",
       "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "5223fda106cb80d4a3401840596214edb27d9b3b",
+      "category": "제품 출시",
+      "title": "유한양행, ‘비컴플 런’ 야광팔찌 인팩 기획 제품 출시…겨울철 야간 러너 공략 - 오늘경제",
+      "summary": "유한양행, ‘비컴플 런’ 야광팔찌 인팩 기획 제품 출시…겨울철 야간 러너 공략 오늘경제",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-23T03:10:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XY1NpVFA2SFhMWjFEdTluTDYzVXNSOUswZlkwYjBZcXo5Wi1lT0dsSDc2Y19WWnM0VFJhX3Z4RmNjR1g5d0R4UTRraFpGT0tJRTczNktoRVhqbkFRcF9CUnpQOXNFRHd…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "3cd47210892a6df187cee9b8a0f17daf4b139be0",
+      "category": "뉴스",
+      "title": "제3대 포천시체육회장에 정종근 회장 연임 - 포천매일뉴스",
+      "summary": "제3대 포천시체육회장에 정종근 회장 연임 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T02:42:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9raHZEdE9rdUR3U0liblpzMDYyaDktTVdxb21jeU1JX0hBQXV5UW5zSzJmMk1hdUFoS3pfNkJB?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "dcc6dc5abfae854fd3dd11ea0d1249d221cdfa23",
+      "category": "뉴스",
+      "title": "마레스카, 뉴캐슬전 앞두고 최신 팀 뉴스 전해 - Manchester City FC",
+      "summary": "마레스카, 뉴캐슬전 앞두고 최신 팀 뉴스 전해 Manchester City FC",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T02:02:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzFhQjUxMDAyX2Q5UDhHTlZKdnZLemQzdmExaDl2N2N5SmwzaE1uS2NpOTJPYldlTm9TS1o2VGV1d3lSRURyVXJ4RWZZeEtQWS16RzhrbzFkYWdxZVVCUVBRcFM2QnQ…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "e3e1c9f4f4f60869b4d3ea3e7e104c2fa24845a5",
+      "category": "제품 출시",
+      "title": "유한양행, ‘비컴플 런’ 기획 제품 출시…야간 러닝족 겨냥 - 서울경제",
+      "summary": "유한양행, ‘비컴플 런’ 기획 제품 출시…야간 러닝족 겨냥 서울경제",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-23T01:36:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uWUQyYmhzYVoxY0M1ekxVTmRVMTRtaG9vdGlXdUxQUmliMWh0OEZ2T1ZDYjZiZFFfYVpXYVVPUXhTVUwtdDZYWXpaQ2RWZHZ6TkHSAVNBVV95cUxPNkpiRDFvQ3dxVE1…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "4686c3c3ec043477aba0f0879e9bb31936d2324e",
+      "category": "제품 출시",
+      "title": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시 - 메디소비자뉴스",
+      "summary": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시 메디소비자뉴스",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-23T00:54:11+00:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VY0VUVm1xa2J1SXBwcjN3QVJ0bG5zZ1VvWjh4cW1GTjFvNlVES0pqa3ZBbVQwcmtVUm04OWt6NGRoS0V1bXhWeURUeGhEM0YxLXBqLXZ3N1d1SjZIaXh2TzhuQ3Jnd0p…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "269d1ca666823b31fe9cbf80d472293d1f2a8917",
+      "category": "제품 출시",
+      "title": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시 - 메디파나뉴스",
+      "summary": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시 메디파나뉴스",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-23T00:51:51+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hVk1zZDdva04ydEpONlFfOF9wVWdqbGt0NjljdnFwYzlIYkRTaGFVZk5ROHk5ZGlYenEwN1htWUpUR0N4Q29tc1hKNFJSZlQ1ejhlT2pVa2FCaEczUXNYODhFYUU2MWt…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "36f33d7c4d9c510903314c5b08b94d2813bebd6d",
+      "category": "뉴스",
+      "title": "한미, 전작권 전환 맞춰 작계 최신화…강신철 \"당연히 업데이트\" - 연합뉴스",
+      "summary": "한미, 전작권 전환 맞춰 작계 최신화…강신철 \"당연히 업데이트\" 연합뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T00:46:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJTUZCZFZwS0FfcVhVd1F6YnVGeE9nZFl1NTJld2d5ZGloS0JUdzF4U2RPTlhqSjRhNS15MnU2a1ZSNk93TXZtQkszcGpLeUVYb2ZfdTJyYVY1TmvSAWBBVV95cUxPa3M…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "d8ee339279f7d3cebf1c259c0e37e565d6c582e6",
+      "category": "기사",
+      "title": "[오늘의 국회 게시판](23일·수) 국회 일정 - 투데이N",
+      "summary": "[오늘의 국회 게시판](23일·수) 국회 일정 투데이N",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-22T20:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzeUJXRWM0Rm9FVkFCQ08yd1NfMy1oZE5Ba3NDOG1hS1hOaWFXOWFrWkw0M0hxdlpMUkQ1TXVpM0JaaEtKOURHek1XZGNST25yb3RwNWoya0xmWDdQcFdOYTNoMzhvWmP…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "a6fe9d45df06c855d0b49d5fd144f2528d2cdde6",
+      "category": "뉴스",
+      "title": "정부, 공사비 현실화·하도급대금 지급기한 단축 추진 - 대한전문건설신문",
+      "summary": "정부, 공사비 현실화·하도급대금 지급기한 단축 추진 대한전문건설신문",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-22T08:49:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RTlEZVNQQzVTMlRnc2ZVQUFRTmJzMzlwXzJzeFFRRUZEeGxEVEoyV0hXVVFxV0xHRVhsLXZ0bl95MlFzc3dXZEI0alcyTWxkbEpHOE92RWd3Y2E5clFUTG5QZlBqa2V…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "4fcf30a75d878d0a497d1e274971a94bea2b5592",
+      "category": "뉴스",
+      "title": "포천~광주 고속버스 노선 12월 29일부터 운행 - 포천매일뉴스",
+      "summary": "포천~광주 고속버스 노선 12월 29일부터 운행 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-22T01:28:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HYnJLcU0tWTduMDczVGZheDhpODNWZmxsTklORHlkNU1wQmNzVnJUV3gwemJkcmk4MUY0Sndn?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "831a97846dbeddaf768a3b2cbf53d31dc66f956c",
+      "category": "뉴스",
+      "title": "26년 12월 22일 화요일 최신 뉴스/시황 정리~ - 네이버 프리미엄콘텐츠",
+      "summary": "26년 12월 22일 화요일 최신 뉴스/시황 정리~ 네이버 프리미엄콘텐츠",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-22T00:32:22+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYnhWbWdVZWhOQmk5alY4ZndaVUF6Nk1uUW1lZmxDTmxhUUdDRjFqLUFqN3pWclVEa0dSazNZUDNWcFBMYXlZLUx4Vm50ZWFXbXhXSi1ZS1AzYjN1YzBaQkxURmN3WWN…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "c391af6350e8913785230b1c2ed53577d09a5b5b",
+      "category": "기사",
+      "title": "부산시, 관광기념품점 브랜드 '부산슈퍼'로 통일 - 비즈월드",
+      "summary": "부산시, 관광기념품점 브랜드 '부산슈퍼'로 통일 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-21T07:07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oeGxha2w3TXJKVGRSX21LTUgzZHYwTURTVUxXVVQ5SFFMV055WmlUT3p6dnBxd3ZkbW1FUTBfa0QzZXIzaTU1Y1owR0F0UjRXQS00cHdqZlQyYWpBelFIaEVJZmVWWnd…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "845d550fd699f8b64bf793b635e279dcc5c10e82",
+      "category": "기사",
+      "title": "국회기록원-대통령기록관, 입법·행정 기록 잇는다 - 투데이N",
+      "summary": "국회기록원-대통령기록관, 입법·행정 기록 잇는다 투데이N",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-18T05:10:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pb0xHeER5OWg2X2cwWGIxZlpYWXN6akx4XzRad2hiYk9pNXpWZWZDTm5EUnd2eEVNeGdDTmV4aWNHRXNHM0tBcG51TVJHd2x3eHRmd1pIZnBDSTI3NVFMd0ptZlFiY1n…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "a9c3a81299e54012cfffbf176b9f11fec98d36d6",
+      "category": "뉴스",
+      "title": "포천막걸리, ‘포천주도’로 새로운 도약…옛 명성 되찾는다 - 포천매일뉴스",
+      "summary": "포천막걸리, ‘포천주도’로 새로운 도약…옛 명성 되찾는다 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-18T04:19:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBLZzZGMUp4dDRGVEswZ3JtN2tNWmktejg1aTlzbzd0a2U1N2F0N1FIY1ZDUU4xYjdGaS1tSG9R?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "01097e4d2952f3a9d2ecafba31b00d94528e308d",
+      "category": "제품 출시",
+      "title": "블루포인트, 인바디라이크 1기 성과 공개…제품 출시·기기탑재 연결 - 아시아경제",
+      "summary": "블루포인트, 인바디라이크 1기 성과 공개…제품 출시·기기탑재 연결 아시아경제",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-17T23:48:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MUmdWVk9kaVJnUXZ1VXdtanBkb2Q1am1qcEN2Ymd4S2RVbWdxSnBCWVJZYkI2UzV4d185WU1WcmFCNXZJY3FBVHMzbEp1MlBweDJ4SS0xSlo1Y0FFSDl4TA?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "61556ec0da20eb7b915d51aa9c3f1da679d260f2",
+      "category": "뉴스",
+      "title": "공정위, 설 앞두고 하도급대금 해결센터 운영한다 - 대한전문건설신문",
+      "summary": "공정위, 설 앞두고 하도급대금 해결센터 운영한다 대한전문건설신문",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wd3h5WjV2djVWeGxya0pRNXFPbDUyQ21aMDI2T214ZmhtZk9BNG1hdFlwQnlaTndNeEVVWHVoQy1oZmtrbHZzVUpWY0pNdi03YXNfTGljTXpyUXhBNENWX0xoX1BYeTF…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "ccb35e46a5ea5bb565d0bcc90215b67ac3e28ee5",
+      "category": "뉴스",
+      "title": "백영현 포천시장, 농협중앙회 ‘2026년 농업발전혁신인상’ 수상 - 포천매일뉴스",
+      "summary": "백영현 포천시장, 농협중앙회 ‘2026년 농업발전혁신인상’ 수상 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-16T08:08:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFB5eVczMUZqTlV3ZFVEZVR5WEtZTUpQcGxjX1dCSjBKYWlleHM4UGw0S1JqWGE1SzQ3UnNJcjR3?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "f64557a02a1fe375aebb02c41ebb4f47c598238c",
+      "category": "제품 출시",
+      "title": "CU, ‘귀멸의 칼날’ 콜라보 제품 출시... 가격 라인업은? - 금강일보",
+      "summary": "CU, ‘귀멸의 칼날’ 콜라보 제품 출시... 가격 라인업은? 금강일보",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-16T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md1dzTVoxQVdFM05BYUZsRnBWUEpzVjhOYV9yR0ZzakdPVnVfdkFhNmx2VmVPeW1MVTEtaWctT21PUEFMUFR2a3U2RzM4MkI2M1pzeWFPdlBDYkZCVVJmRWF2MFdib3V…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "cb4d22e3de982045cd0f78bd7ee76c272847a098",
+      "category": "기사",
+      "title": "담양군, ‘보훈회관’ 개관식 가져 - 비즈월드",
+      "summary": "담양군, ‘보훈회관’ 개관식 가져 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-15T07:52:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZlB1N3F0S0Y3akoyZ1A5Y1BWZWprdTNyblh2aXA3N3p6dGFiMlBCNHcyb044WkRDS3ZyOVNGVXM0SjlRWGVlSVUwaXI1Qkx2MjZvbkhuVVJkV01SdTVTS2pnSE5iRVl…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "9e4c8f80c3329fa814667fb5c2b303455cc43067",
+      "category": "뉴스",
+      "title": "[2026년 포천시 결산 기획] 시민이 선택한 포천의 변화, 더 큰 미래를 열다 - 포천매일뉴스",
+      "summary": "[2026년 포천시 결산 기획] 시민이 선택한 포천의 변화, 더 큰 미래를 열다 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-15T07:07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1jcjc2TThCMHlzVDVKMS1KaTd5ajdTdmtJSENWbVNuWk1oM0RvVVpEdHJpV2tBUWwySFlBdUl3?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "a6cd62365738622417c93cfb4d1d1ed77755f8f5",
+      "category": "제품 출시",
+      "title": "조폐공사, 8만 개 팔린 ‘돈명태’ 후속 제품 출시 - 핀포인트뉴스",
+      "summary": "조폐공사, 8만 개 팔린 ‘돈명태’ 후속 제품 출시 핀포인트뉴스",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-15T05:56:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UTHNLMFFCZkZkUXhmTG5uUTF3NjNsVWo2MHdraTJvMUk2WjJHekdOLWJ3aXNsOFAyTV9jcnlRd3dzbVJmQ0QwcjFwQmx5MUNoS0VBUUpXaEZCUGw2YkFndFBIc0JFRWZ…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "b892c1ba8407c901201216d729e4e6d7a13c85be",
+      "category": "뉴스",
+      "title": "정부, 반도체클러스터 지정 본격화 - 넷제로뉴스",
+      "summary": "정부, 반도체클러스터 지정 본격화 넷제로뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44Wl9CdEN2VlJwUkd1SlhoNDJrVmt4YXdWRnBLYkgyVk5KTDlpaThwMFgzdFhCLVpibjcwcTZIVjNrNWVXMk54RDFqcVc3QVdNTEthcEpKOFFNRnFySVY2OGRTUmxQMnh…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "acc7e030de1a16ce615a2572f61b6b6d757cfae1",
+      "category": "기사",
+      "title": "[시사금융용어] 에브리싱 크래시(Everything Crash) - 연합인포맥스",
+      "summary": "[시사금융용어] 에브리싱 크래시(Everything Crash) 연합인포맥스",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3S2RrTEJYenNqYWNSUG1PbHJ4ZVl0THFFZU5FdndqcWJJSnpYZHRBd1VWd1RLNVljUXBsSjhMajlkTVZrZWpPZl80XzVINzRCbmhlSElkamItVWFHZzhsdE1FWGFzTGN…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "beec8a6764f2bc0a82f69ef4bfe5dfa417ffe2cc",
+      "category": "뉴스",
+      "title": "정부, 전국 간선·광역철도망 확충···철도 연계 개발 활성화 - 대한전문건설신문",
+      "summary": "정부, 전국 간선·광역철도망 확충···철도 연계 개발 활성화 대한전문건설신문",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-14T06:59:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yd2JJdWhjRUs1QXVhT0E1Ukh6OFlXWUVya3p4VFJrMlJDLTdhbTNwMlduV3RUQVpDVUFrZWlNbmVqUmRDdkRMWUpzXzNSYTdSWUlSWVlJMm9RVENRR0pLRzVwa3QzXzJ…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "cadea15f03a576323f349467f9864526e42182d9",
+      "category": "뉴스",
+      "title": "내년 소규모 개발사업 표준비용 1.2% 인상 - 대한전문건설신문",
+      "summary": "내년 소규모 개발사업 표준비용 1.2% 인상 대한전문건설신문",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xUHVhMzd1TThHT0c1Zk1mMWVMVmJDVFNYeEkxYXNwdVFJbVdINzJzci1Tcldtdk9SREFSRml5OHhrY0oxcl91YWxRYnZWaS1iazVwNVVxTmUxMVJGMjl4Q29sdUFZcTF…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "c3dba974eb1ed95b2d31bd69851244610ab5c69b",
+      "category": "기사",
+      "title": "화순군, ‘제7회 장애인한가족대축제’ 열려 - 비즈월드",
+      "summary": "화순군, ‘제7회 장애인한가족대축제’ 열려 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-11T06:16:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XQ1k0LXdpVnRWSnFzVzQ4bmNKdFkzRlZZMVh3MnQxUXM2S1RjX09fUFVLVG1vcTNXd3pwaklUOTVMRElhYXktTDBOSGlSbmVEM1l2UnNmMF96WlpoZEJDT2g2UHJQeGR…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "eb124d234db2ba7b3bd460365315f883ae932daa",
+      "category": "뉴스",
+      "title": "한국머크 헬스케어, 맞춤형 난임 치료 최신 지견 공유 - 메디팜뉴스",
+      "summary": "한국머크 헬스케어, 맞춤형 난임 치료 최신 지견 공유 메디팜뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-11T01:06:14+00:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhVTRzRkpTRFF4RzhmMXlhNWVPdUtITjBRa1BPNlpDLXR3bGVWb1EtcWU3NTVjUEpWTHNaTXhCRi1vRnY1ZEtSQW5YUFlKano0d2psRl9PSVpQOFIya0FSYWtnUWw4SG4…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "ef37567b971e600fdf5cbbe36bda332663c3e57e",
+      "category": "뉴스",
+      "title": "[PRNewswire] 화웨이, 자이텍스 글로벌 2026에서 최신 혁신 선보여 - 연합뉴스",
+      "summary": "[PRNewswire] 화웨이, 자이텍스 글로벌 2026에서 최신 혁신 선보여 연합뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GOVFkZndoYjRzSEFnaE5XWXJ0SGVKWlJqdW45Tkd2R2ZaeDBfZE4wUEMxR2tWZi02TzBNUUJNV01KSWFuZ0VJUC1WYlF6RnV1MG1sMXIzeFpTVVk?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "3e97ea23ad47766fd9f572be704bfa4472646cce",
+      "category": "제품 출시",
+      "title": "오디니어, 클린 브랜드 디오드락 첫 제품 출시 - 중앙일보",
+      "summary": "오디니어, 클린 브랜드 디오드락 첫 제품 출시 중앙일보",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WbThyZnZQZ1Z6TDRHTml4a1RRZEFGUHdiQ01od3EzdnRxSUpKZGxrX3Q5cnExRVdiMVlxMFVUWnB5MG9xY1ZNNUphbDhQMGZYeW1LMFB3?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "af878cfd652e36882bd907fbd60f9d6b61eaa626",
+      "category": "제품 출시",
+      "title": "서울시·어노브, 한정판 헤어케어 제품 출시 - 연합뉴스",
+      "summary": "서울시·어노브, 한정판 헤어케어 제품 출시 연합뉴스",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FX3h0MENHZnRTVlp3Vm9vemdiZm1LclVQdGlrbmE5Q3RMd1FuRWVrdVhSQXc1YnNDYWNMeVNYYXEzSnJScTNHQTYtWTNtcXhZR3FFcWcwYVdhMWfSAWBBVV95cUxQMkl…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "53be82a099343d9d77f7aba87618249f5a6fc670",
+      "category": "기사",
+      "title": "부산시, '보육사업 발전 유공' 대통령 표창 수상 - 비즈월드",
+      "summary": "부산시, '보육사업 발전 유공' 대통령 표창 수상 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-10T05:02:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KTVJQVVZrRFRiNTVJaU5EVm5tSjF0VkY1Q1RnMlJuWUpXNDU3TVlkQjZjamhDNVdqV29wZHk3dWxkeXNFRFpONXY2ZG1HZEsxNEhHRGVjb3lacVZWRnJxV0RpUkZ5MHZ…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "452f847ba69d1f2e51394de843b1b87d9d32e51a",
+      "category": "연구 주제",
+      "title": "국회미래연구원, ‘통합돌봄 과제’ 브리프 발간 - 투데이N",
+      "summary": "국회미래연구원, ‘통합돌봄 과제’ 브리프 발간 투데이N",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-10T01:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vVzR6ZVJ5dmQ4bzFVM19YbWprT2RxclpTYmFKQmlaS1U1SUhQdS1ReEgtYW1uVGdoZGZ1cGxfUmJhT3otaUlLX2F0bW9sS2FzNUczdUpPTVJpUHB1MENBN0NzcE5GWW_…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "cde33b0ada694a65b109ce43c8d1b6a7fb7fe6a6",
+      "category": "제품 출시",
+      "title": "아모레퍼시픽, 고급 화장품 라인업 확대…에이피 뷰티 클렌징 제품 출시 - 팍스경제TV",
+      "summary": "아모레퍼시픽, 고급 화장품 라인업 확대…에이피 뷰티 클렌징 제품 출시 팍스경제TV",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wMzFpdVRBMzlkYl9jY0xMOFpMbjRya2xyTVg1ZHh2R28tbDJGeFF0aGt4TU5WbmhiMlRCZktmS0RBVnhYbmFydHpYbm85LXl5VW05NUd6MHJ4bl8yU3RnSHVwQ01OY3M…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "44fd904448566fbea470b2617d22c5e85f04ab34",
+      "category": "제품 출시",
+      "title": "[에이피알] 에이피알, 친환경 소이 원료 제품 출시하며 ESG 경영 강화 - 에이피알 공식 블로그",
+      "summary": "[에이피알] 에이피알, 친환경 소이 원료 제품 출시하며 ESG 경영 강화 에이피알 공식 블로그",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3TXFmYW1xenAweWFGbG4wVEtTcXlCRGtfSElOV05wTEFnQXF1SEJ3MG9jMXd6Z1RGcV9DdTlZMTVjN3BaS0pQUlN5eTZocjJpbmxRNGUtdkx4RWlSakE?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "e3e4a1262d6da7459e74b3e1d1c71ea620d868f0",
+      "category": "기사",
+      "title": "나주시, 일자리종합지원센터 민간수탁기관 모집 - 비즈월드",
+      "summary": "나주시, 일자리종합지원센터 민간수탁기관 모집 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-09T06:51:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Fc0FXR2swSWI0VGw0M0N5LXU2dGE5cHJxWXRhU1Bid3NjSng2MVNiWHl0WURnNHNaN1F3cVBTSWEzam1iNHJoUUtGbkJtcjVoS0E0ZnFLMU01RXFUZWh0VlVUMkpueEM…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "8170dac3b6f879c0aab32627eb339beb135032ce",
+      "category": "뉴스",
+      "title": "울산시, 올해 지역하도급률 37.02% 달성···목표치 초과 - 대한전문건설신문",
+      "summary": "울산시, 올해 지역하도급률 37.02% 달성···목표치 초과 대한전문건설신문",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-08T08:51:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wX3E2NExUUmF5SFZIdTJRbFZUVXg3RHdhZU9hVEE3OW92QjFiSEJySG5oZHB5TncxNTdBNzloaURxYWMyRDQyYjRjZlk2UVFZaldWbG9kLWpJVjAzLWZhZ2c1dWtiRE5…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "b5a66e6c7b7f2cae965d3b69d689e5f4ce631f3f",
+      "category": "기사",
+      "title": "부산국제매직페스티벌, 크리스마스 갈라쇼 개최 - 비즈월드",
+      "summary": "부산국제매직페스티벌, 크리스마스 갈라쇼 개최 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-08T08:48:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13NWVQY0YyQ3J5MWRfeTFvbUhtdmd0ZGcyUzJvWHJrTzE1cmh0bjgtZDVPZEZzckx3M3dPUkRXSUlIX3ktR2NTclJlZ1dLdk5wYjRHRUMwQ0NaRE1JNVRyX1U1eF9mbkZ…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "ced2559067d6012a4467dcdd6a0d75c6c1da0fc9",
+      "category": "뉴스",
+      "title": "[게시판] JYP, 부패 방지 국제 인증 최신 규격으로 갱신 - 연합뉴스",
+      "summary": "[게시판] JYP, 부패 방지 국제 인증 최신 규격으로 갱신 연합뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83VUxvMDh3MVBrMmFsNHR0Yml2Q2NOYkU2czVScnZnWDlKSWttT2g0emFoaUtDblgzOXhSRHVTZm1ia1YxRVZsV2tNZ1NkclJPNmFUVzA0RWd2WnPSAWBBVV95cUxNek9…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "f72449e5eab89f969508ba3214fde8f9389fbadf",
+      "category": "뉴스",
+      "title": "[칼럼] 포천의 미래, 인구의 숫자보다 도시의 가치를 높여야 - 포천매일뉴스",
+      "summary": "[칼럼] 포천의 미래, 인구의 숫자보다 도시의 가치를 높여야 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBVSjdhNG9aUUhKNTA2MHRIZ0ozcWZQTDh1aUQ1Vk5DdEtMLWx6bGNDV3QzNkNFZzQ4Rkdwb2x3?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "b0ef34800c8c5a9cdd90f31be5813a3c42936436",
+      "category": "뉴스",
+      "title": "서울시, 하수관로 정비 국비 415억원 확보···“노후화 심각” - 대한전문건설신문",
+      "summary": "서울시, 하수관로 정비 국비 415억원 확보···“노후화 심각” 대한전문건설신문",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yM0FsZGhmVC1JNDRmblp1NmxBWEVCNTVVQ29WSnlZZUJYLV84T2NSRk9EZGYyRVM0d3BjWXAyYzNhR0c0TmI4SG9DclRmSmpsWE8tUFdERzczU0pEc1VCNHZQVjZXTm1…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "72d438763f1c14994b4a8772d119dca739fec920",
+      "category": "뉴스",
+      "title": "경기도 ‘스마트 그린산단’ 지정 확대 추진 - 대한전문건설신문",
+      "summary": "경기도 ‘스마트 그린산단’ 지정 확대 추진 대한전문건설신문",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Bbnltc0N4NFZDaldqU1N2bWlweWtJNkd0cUJfLUtmb19YQXBMcUUzMEV4eWFSRjlxVkJQNWVGYTd6OU03S016WXJpemtCQlpSbmszTFpoRF9FLXYtNUJJVWdOemttREt…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "aa7ce99ea4ae446153a93e3402686bcf2eefd12f",
+      "category": "제품 출시",
+      "title": "메디큐브, 약국으로 오프라인 접점 넓힌다…전용 제품 출시 추진 - 뉴스1",
+      "summary": "메디큐브, 약국으로 오프라인 접점 넓힌다…전용 제품 출시 추진 뉴스1",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSTTZvUHctR2hBcjdxZFZWUnd6eFRlMGs3ekQycTVJcDd4ZFpPbnZUYmxYZ2xVR2daQ1NZMkdOdkthblFIQUFaMFVtbGZmNkdMNXhvdXdjWXpTZ2h1eGsxbS1hRWE?oc=…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "d90038d74db7cc7c0f56c473f0d09d4325edc972",
+      "category": "제품 출시",
+      "title": "정관장, 건강 순환 브랜드 '레드써클' 론칭…첫 제품 출시 - 국제뉴스",
+      "summary": "정관장, 건강 순환 브랜드 '레드써클' 론칭…첫 제품 출시 국제뉴스",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-07T11:59:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40em1ITVhXMC1JUGdDeUN5Wk1td1lyLUF5MkVEVW5qWjktQkZqcFkzMGVOdkRTNHYwX3d3MTduaFZMV3BtcWhkUWl6aHlkc0ktNlNLYjRRSm9taGJ2STllRFYxdDM2bXV…",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "c2187ea7c98feaece4e07711adbbe827d0e89f58",
+      "category": "기사",
+      "title": "부산시, 기장군 재생에너지 보급에 40억원 투입 - 비즈월드",
+      "summary": "부산시, 기장군 재생에너지 보급에 40억원 투입 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-07T11:07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01aXZVbDlfLXI0ME9ja3dMVlJUWnVfNU1WNG9VRWpub3VTTlk1Zm9HUW4zZEZpcDFNWDNwNWtQbzZBYzFWSGZGYmZpeWRsY3kxTHIzSWlobldpMlo1VkdwOW9FWEF6TDJ…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "4b7ce9a3d3e9211bbbb958edc67db3ce247ebeab",
+      "category": "기사",
+      "title": "담양군, 추월산서 산불 에방 캠페인 전개 - 비즈월드",
+      "summary": "담양군, 추월산서 산불 에방 캠페인 전개 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-07T09:29:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FU2otT2pDbERkZWxXOG5GLTdydkFXWGFocUUzWnB0RWtLbS1mald2OWgtTlUteXQ5MTBQMjZETFVTcnFETUhiMndaUHNuSmVUWG9TYzZNSGZJdEJPSjhzQU1QREFEb0h…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "261e18a6ad79b90c01b8312d327dd20e12869dac",
+      "category": "기사",
+      "title": "부산시, 12일 광복로서 '발코니 뮤직쇼' 개최 - 비즈월드",
+      "summary": "부산시, 12일 광복로서 '발코니 뮤직쇼' 개최 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-07T09:17:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43SGNwaHY3UU9oTHRiWmFWX2JhVXVFMmo1RGFCdjBUSDZZN2hGN1RrUEt6czZteVJtQXFKNk5KLVJkODdMazRKYkhITHJHdUVtc1Q5eFlUWlpOSThLcWlLSnBvbFVXQ24…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "9de963115218972e6c32c8c2b3ac4fa03d8fc06b",
+      "category": "뉴스",
+      "title": "시리가 읽어주는 조선일보 뉴스? 애플과 계약 더 많아질까 - 한국기자협회",
+      "summary": "시리가 읽어주는 조선일보 뉴스? 애플과 계약 더 많아질까 한국기자협회",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93ZmZDTEFEZS1qeWxmRzY0ZVFLTjRJby1TNmN2UFlITjA0cDlkYWs4dmJuTWdaWm0tSFZhMmJLdi1WSUxfRHhwZU9tUF9aUEkwdDI2WTBkZndGZUZ5dG1yT1AzQkpxdw?…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "ff935c74fc7e73a2fed9970c10582e7969e4a629",
+      "category": "특허",
+      "title": "칸트사이언스, '암환자 영양식' 美 특허 등록 승인…\"내년 제품 출시\" - 머니투데이",
+      "summary": "칸트사이언스, '암환자 영양식' 美 특허 등록 승인…\"내년 제품 출시\" 머니투데이",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xZXJaaXZNQ0JRZGw5RjB3WlAyVzdxVVM2V0JMWnI1OVQxRXFkQXdOR3NfQU4ya1ZGSmh6RVctSHBKQXBtbnRTaXhHRERsM3NMaW5idDI1SmZ6V0xUZkx0cEtvVEc0Zzc…",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
+      "id": "fad8c99ca54e8ec7fe74606876f6c7464fc844e1",
+      "category": "기사",
+      "title": "[시사금융용어] 클락슨 신조선가 지수 - 연합인포맥스",
+      "summary": "[시사금융용어] 클락슨 신조선가 지수 연합인포맥스",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wOXJuamxtenIyU3hZZE9aM2llZlpSRWdITmp3VTc4TlJMNkY5MU8wWndoWUNiLWR4SUNWR3FfeTFmSUZtU2cwNFc0OWg4WWFmS01tdHpPcWtfODd1Nnk1M2ZDNXFBOHB…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "b732620dc9057c5295581fe3681b99229c270afd",
+      "category": "기사",
+      "title": "순천시, '세계 에이즈의 날' 캠페인 전개 - 비즈월드",
+      "summary": "순천시, '세계 에이즈의 날' 캠페인 전개 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBac1BHVUJoQkI0dk1SVTFCNXVhV1FFdGtSdmlTWU40eW9DcVhzaWExVWpKLWd5QnF2UlVTNTlTRlF1M0lPbGRVMVFub2xGbmI5Mmpwb0xyNmp1OG5sTVZWc0gyeVBDREl…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "ecb1f83c6d8f51357660d1c57f932fcce5f3699c",
+      "category": "뉴스",
+      "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려···내년 3.1%로 상향 - 대한전문건설신문",
+      "summary": "OECD, 한국 성장률 전망 올해 3.8%로 올려···내년 3.1%로 상향 대한전문건설신문",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-07T00:21:55+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYbnZIaG5YTWlTcFpYQWtadmQ5SVpjbnUwak03a29nYm93bzk2enpYNjRqUWUyTFhuU0J6RUhYeE4xbWRjLTh1LXFsalJBMzlFWjhhRXVWeS1pOXlmMDluU285UVFUMWd…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "d7fba0caab42c4344eb4be3c1b334e60a58472cf",
+      "category": "기사",
+      "title": "부산시민도서관, 크리스마스 북캉스 운영 - 비즈월드",
+      "summary": "부산시민도서관, 크리스마스 북캉스 운영 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-06T00:14:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oR0FCcE14SDVZTUFacGVfT082LTVZOE1FQ1RhRTEyS1dHRXo1ZWJZcG9RTEFjTE5ERkdSZjg4X3RQcW9nc3BtbWNpNnFNa19hYjgzMm1SNEJFRlJVU2JDZUQ3TkRNVTJ…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "70025d9d7850107312014c60e2a2e396382c566d",
+      "category": "기사",
+      "title": "(보)[시사금융용어] 포고(FOGO) - 연합인포맥스",
+      "summary": "(보)[시사금융용어] 포고(FOGO) 연합인포맥스",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4T0I0eUI1SlVXZkRXbFM5S21HMlJGUFpGa3FrcGwyZUlJYU0zUHRXSUhEWkU2azhGajk3c2l0SVB1dkpZVjIwcDBldEtNRWdQQjd3UnJJSkpPakhnSUhHanA1M1AyS2h…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "79ba1fcea8f195163eca4e89336a5e0825b67283",
+      "category": "기사",
+      "title": "\"북한 핵추진잠수함 외형 건조 마무리 단계\" - 더리포트",
+      "summary": "\"북한 핵추진잠수함 외형 건조 마무리 단계\" 더리포트",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ENmN3dGhxMVVSWV9xUWNGT1cxQkJqMHZDek9HYXB6QXNKMC1aMWMzUFJZc1J3bWNjWV8zWUdDbEZ6VXhIVkUydktQUEROM0JQUnhXTG5KYW5uZ0tzbFJUNDFudUtRdzd…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "8ffe7ca78e8b27f86f805692639d16116fc47e1d",
+      "category": "기사",
+      "title": "부산시, 공공하수도 운영·관리 평가 '최우수' 영예 - 비즈월드",
+      "summary": "부산시, 공공하수도 운영·관리 평가 '최우수' 영예 비즈월드",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-03T10:12:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81N2dwZHhGV0E5YU5fcE81b1VXS1B1bHY1X0NNWVBrQk5jZmpVZ19jNGFyTHlFbzBVLWZWU2x4b2l1MFBTNHVXcG52S3EwMkczYzVXY0IzY0lqNlRaTy0xVC1qVGNXZmR…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "dffcf36e0eb58f1697ccaf62cad4eb583f414e0a",
+      "category": "뉴스",
+      "title": "업스테이지, 한국어 AI 답변 최신성 평가 도구 2종 공개 - 연합뉴스",
+      "summary": "업스테이지, 한국어 AI 답변 최신성 평가 도구 2종 공개 연합뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yMWkxbWJxb2V6SS1yTjNnVzA2dzlpRnBJM0ExUXc0STA3TUoxa2tILTZxOWxHbjY4ak5ieGo2eDVvTmVaT3JMTnZVQlN0WWVRN09EZ2NfVTI4MEHSAWBBVV95cUxNU3B…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "b4f8935355171e3e4d204d4e6c83d9376701accd",
+      "category": "뉴스",
+      "title": "[최신과학뉴스] 광주 도심에 자율주행차가 달린다…'도시 전체가 실험실' 첫발, 연말 120대 - 이로운넷",
+      "summary": "[최신과학뉴스] 광주 도심에 자율주행차가 달린다…'도시 전체가 실험실' 첫발, 연말 120대 이로운넷",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3WFJId19HbXRiUlFwZXd1bXFzcWhNd05QOFFfVjh3XzBETXZjQzE4dllYSE1kRlU1Z1pPb2FyRkNmaG9sUEg5aEdaZ2stVENDeDh6N09pN283eWhDT1NBU3BVTEM4UQ?…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "a0d248216b10b7460ee77522eed65793a29db423",
+      "category": "뉴스",
+      "title": "메타와 전략적 협업하는 메르세데스-벤츠 - 모터피디",
+      "summary": "메타와 전략적 협업하는 메르세데스-벤츠 모터피디",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWlRkQThObTV2OE9wNk01bTJCT0I3QUw3VGJhRFJ0UEVKWExaUjVnSVpWZ29ybUs4VXpTbDRfOVhKZHBhdjFqdTZMSk0wTnZLZWhVclMyWkJFeHlvZEQ4dFNDQmNKUXZ…",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "1801655f69228d01cbcad3845e900a0f581149b0",
+      "category": "제품 출시",
+      "title": "스누피•찰리브라운과 연말을⋯ 던킨, ‘피너츠’ 제품 출시 - 브릿지경제",
+      "summary": "스누피•찰리브라운과 연말을⋯ 던킨, ‘피너츠’ 제품 출시 브릿지경제",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrQUhiTDZnci1PcDFVSzBaTXAxeEFKQi1TOXVPQTQtVFRkSzRpWkxLZEFXUEcwVHpVeU5ocnh0MlkyU0FwN0FETEZ1b2JDblZDYUhORkpwX1lfQQ?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "503958df6545c3d84817a819fe4a25e01b7d3a09",
+      "category": "기사",
+      "title": "12.3 재판 mbc 제작 지도 - (노원뉴스) 나우온",
+      "summary": "12.3 재판 mbc 제작 지도 (노원뉴스) 나우온",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ua3M5MnF3dmJMYkFzN0VqUG5Tb21GZC1USEJ2cGhzSWM2eTBKR0F5bGdVMzNIVlI4RDRWdjNUc0pQQmE2NmhjSnQ1NG9RTmtGRHFoN2NMMEo0TlVVLWU4SkRSTjlKTFB…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "b8c173561e4150fedd6edf5ef51de471a5ad8aba",
+      "category": "기사",
+      "title": "[칼럼] 우리 강아지는 행복할까요? - 한국연예스포츠신문",
+      "summary": "[칼럼] 우리 강아지는 행복할까요? 한국연예스포츠신문",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtczdzdlhkSzk1bkp4LVMwNmRNNnhjMFpGbWJVWkxndVhxaUZvcTA1cEF0RnBrTFlQa00tdnpJcWdYSWYzVGJlcEVpY0VmVDBzREdOMkE1bFJpckFJZGZ0eWFwdUFMN29…",
+      "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "cb9744bdc060a8d96a46c48c348babd8151e986b",
+      "category": "기사",
+      "title": "[오늘의 국회 게시판](3일·목) 국회 일정 - 투데이N",
+      "summary": "[오늘의 국회 게시판](3일·목) 국회 일정 투데이N",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-02T17:15:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HZjRDcmxZcGk5VHhoQ19EZklwQm1CaWlBcV8xYmtOX0pLRzJENXQzRUZrUnA1NHFfQmNtWGQtTmVhMGJJTjFYZWhNR2JzTDYwX210cUwxOVBDamtQbkxFcFJ1aGlvM1n…",
+      "coverType": "article",
       "tags": []
     }
   ]
