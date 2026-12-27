@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:22:38.643703+00:00",
+  "updatedAt": "2026-12-27T07:27:10.122861+00:00",
   "items": [
     {
       "id": "sample-product-ai",
@@ -131,6 +131,17 @@
       "source": "Google News - 연구",
       "publishedAt": "2026-12-27T00:56:04+00:00",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXZjlmUkdWMFRhVEdPc08tWVdTdG84SExLNk5aaXN1RmpKWUZqamNGODZDRllqWENmQ2xwOHVjOEFlQjU2dUtPQjBXWEkwdG5IOUMwQ0JiZ05pMnByTXR5V05tc0NqTXB…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "110e9b9bc07a0472f794921a90d494ea2e45c56f",
+      "category": "연구 주제",
+      "title": "KIST, 은퇴 과학자의 경험을 중소기업 성장동력으로 - 충남일보",
+      "summary": "KIST, 은퇴 과학자의 경험을 중소기업 성장동력으로 충남일보",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-27T00:45:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3MmJ6WnNBU3pLNlRFemJqVnFEbzlMUGZESWRTOUdHaVdHRXRiYzV6UFllaEV5eGd1em5GZjAzUTQtS3RxSjBfVzBGS2ZBNVZUa21kZDBybzhRTjBjeHc0UXpGUnYyVnp…",
       "coverType": "research",
       "tags": []
     },
@@ -1324,17 +1335,6 @@
       "publishedAt": "2026-12-23T03:13:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IWmdtZmR5VlIyTXpOYzhaMW9nNExUZEsweld1MnpvNFYxeUFVTGJVUXVWMmh5TXVVejRmTXpUNkQtWDN0blNHUWJTa2tkYW9CNXlFVmlNS3BVU3J2?oc=5",
       "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "5223fda106cb80d4a3401840596214edb27d9b3b",
-      "category": "제품 출시",
-      "title": "유한양행, ‘비컴플 런’ 야광팔찌 인팩 기획 제품 출시…겨울철 야간 러너 공략 - 오늘경제",
-      "summary": "유한양행, ‘비컴플 런’ 야광팔찌 인팩 기획 제품 출시…겨울철 야간 러너 공략 오늘경제",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-23T03:10:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XY1NpVFA2SFhMWjFEdTluTDYzVXNSOUswZlkwYjBZcXo5Wi1lT0dsSDc2Y19WWnM0VFJhX3Z4RmNjR1g5d0R4UTRraFpGT0tJRTczNktoRVhqbkFRcF9CUnpQOXNFRHd…",
-      "coverType": "product",
       "tags": []
     }
   ]
