@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:05:56.923523+00:00",
+  "updatedAt": "2026-12-27T08:09:30.297019+00:00",
   "items": [
     {
       "id": "sample-product-ai",
@@ -143,6 +143,17 @@
       "publishedAt": "2026-12-27T00:45:45+00:00",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3MmJ6WnNBU3pLNlRFemJqVnFEbzlMUGZESWRTOUdHaVdHRXRiYzV6UFllaEV5eGd1em5GZjAzUTQtS3RxSjBfVzBGS2ZBNVZUa21kZDBybzhRTjBjeHc0UXpGUnYyVnp…",
       "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "80252c41481a8260babbdf232f7c16380cc15d1c",
+      "category": "뉴스",
+      "title": "2023 CES - LG디스플레이, 최신 차량용 디스플레이 공개 - 다나와 자동차",
+      "summary": "2023 CES - LG디스플레이, 최신 차량용 디스플레이 공개 다나와 자동차",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-27T00:27:48+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45SnVXV1BoY3g2elJYUjNEWmpzODhsRjFRTGNrNHZOaWhLWkx1cC1qeHNBcm5BVGpOYXVrYTVMblM3Zm96VkZMVEI3Rk1sclRvMGxBMmpBQmFSWVBNTkE?oc=5",
+      "coverType": "news",
       "tags": []
     },
     {
@@ -414,6 +425,17 @@
       "tags": []
     },
     {
+      "id": "1a1a320b6811fcf17da57eef14e781d0482db218",
+      "category": "특허",
+      "title": "포드, 스티어 바이 와이어 기술 개발 위한 특허 출원 - 다나와 자동차",
+      "summary": "포드, 스티어 바이 와이어 기술 개발 위한 특허 출원 다나와 자동차",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-25T21:49:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnhIQTF2RHM2bnF5cDQ5N092Znd4dFcwMHZSUXFyeUdJTURNeTJ4b0d1eDVUQzdzRTF4VzBCc0RhMDhGMDRLMHNmSFdsUlN2SEhpa3JxSlhfSGlPMGFsS0N1S0NabUp…",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
       "id": "80459be7c012cb9876fa380d903dea743b2a7ac7",
       "category": "특허",
       "title": "단순 실수나 착오 등 ‘고의’가 아니라면… ‘특허권 회복’ 쉬워진다! - IPDaily",
@@ -421,6 +443,17 @@
       "source": "Google News - 특허",
       "publishedAt": "2026-12-25T21:36:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQaFpvdHg0MmtFNmpfVWZ3T0NubDZLXzZBQ1F0aTF6Yzc2NWJmeTdqYUJQeGVTQjZ4OWhZX3FDNm9TdTRicVcyc0lrOEtVamtPN2dSUFVYVE0wcGl5akJ5SDJqUlo0WHN…",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
+      "id": "ab270128c61e07734b2f2de12ed42b10259251e2",
+      "category": "특허",
+      "title": "현대모비스 지난 3년간 전체 특허출원 8천여 건…전동화 포함 미래기술이 40% - 다나와 자동차",
+      "summary": "현대모비스 지난 3년간 전체 특허출원 8천여 건…전동화 포함 미래기술이 40% 다나와 자동차",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-25T18:12:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NT3NZZHdHQXptcU1MLTV4YUdMTnJfTEN5VUhnaWhpUDZhVUJkdlJhZEtBbWUtN09RVmZJTFFqeVpXTVVaVE5jQ0ZULTV2S1J2amVJQjNzbkcwX3luSmc?oc=5",
       "coverType": "patent",
       "tags": []
     },
@@ -436,6 +469,17 @@
       "tags": []
     },
     {
+      "id": "01b6f36990ffe8970302951f6a1e321c859da910",
+      "category": "특허",
+      "title": "특허출원 '40호가창' 사용자들 수익 - 이투데이",
+      "summary": "특허출원 '40호가창' 사용자들 수익 이투데이",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-25T13:10:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOZ1VBSl81REdyaENfcGNaa2FlZXdQN3FwZXVha19yOHdxOUlCOGFlb2tTQ09WNlpxQzMwZEozVVZqaUY5OEFDdzlMS0lEYlMxdWQyMnJsaUV5MzRpakt1TnRCa2FuZDY…",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
       "id": "342bc5219d0260100866ade8a58742d1ec529861",
       "category": "특허",
       "title": "XRP 커뮤니티 들썩인 리플 특허! 알고 보니 2024년 공개된 기술 - 코인리더스",
@@ -444,6 +488,17 @@
       "publishedAt": "2026-12-25T12:55:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yVXNCZXRrU1NFS2kzWjJ3VFV5RDRCbnVNSkVoUi0weURWMlNwZlp4aEdmaFJST3JLTWxsOUtuVHdGbDNPQ0UxQTF3?oc=5",
       "coverType": "patent",
+      "tags": []
+    },
+    {
+      "id": "b813d9454c2705ba2cfd1cf23c8e7663ead0c201",
+      "category": "연구 주제",
+      "title": "꽝찌성 학생들이 제출한 110개 이상의 과학 및 공학 프로젝트가 성(省) 차원의 상을 받았습니다. - Vietnam.vn",
+      "summary": "꽝찌성 학생들이 제출한 110개 이상의 과학 및 공학 프로젝트가 성(省) 차원의 상을 받았습니다. Vietnam.vn",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-25T11:51:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDhuQjYxSnRFajQzVzlVd09LaHlRZmU0dkpxR2JWQmE2T2RjaEsyTkNtZzFWVlRxUEFQd2R4cDBxbTFHV3FvRHV2TVZwN1VjUU5GekFCM2UxNEdGM3J1WnJnNDJ2TVp…",
+      "coverType": "research",
       "tags": []
     },
     {
@@ -458,6 +513,28 @@
       "tags": []
     },
     {
+      "id": "811161f7ab5ac0851ea28973b944e9f7256feb8f",
+      "category": "연구 주제",
+      "title": "[윤성임 AI에이전트] 오픈AI, 추론 연구에 사전 안전 승인… 과기정통부 '과학 AI-Lab'도 첫선 - 파이낸스투데이",
+      "summary": "[윤성임 AI에이전트] 오픈AI, 추론 연구에 사전 안전 승인… 과기정통부 '과학 AI-Lab'도 첫선 파이낸스투데이",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-25T07:50:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82eW56X0tDSVVXNmhjdjEyRFF3X2dmOUdqbEhma1dtZDlOVngzWU05Szd0ei1ndmhXX3pXRndjZTdQQ05rZ1BHR0QzSFhjMXhhb0VMNm5XVFR4ZFFROVN4Wmlvcm90UEV…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "254ba26952ae40a425feb68a6e25297647a2dad9",
+      "category": "연구 주제",
+      "title": "KIST 서울 본원 유지하고 대전에 신규 연구거점 확충 '무게' - 연합뉴스",
+      "summary": "KIST 서울 본원 유지하고 대전에 신규 연구거점 확충 '무게' 연합뉴스",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-25T06:01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZmhPMWE1QWY1cTB6WENjUjBYYVRJYVdBVUZtblRJVW1sNUlVeVk4Vm40QmlwY1Fsa3JmRzd4WGV6WERuY3N6WHd5OTRvY01WNGQ0UEZNa2Q2bknSAWBBVV95cUxQYVl…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
       "id": "c9e4762180ac77ae4c05d2d484d3394faaa493de",
       "category": "제품 출시",
       "title": "해리포터 마법에 빠진 K뷰티... 새해 한정판 출시 예고 눈길 [최기자의 화장품 털기] - 시장경제신문",
@@ -466,6 +543,17 @@
       "publishedAt": "2026-12-25T04:24:47+00:00",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yRHYtQXJuSG9oTmEtV1FkM0JyYkxMSjdDMUhJQzJxeDVaU19XYTBnQjFVSjFTbTYzRjhsRE9pRFBES1ZOUElFZHZ6RTBHMFZaRURma2NtQ3JrdEx4Snl3cGFXMHdtNGp…",
       "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "1b8a523efdc7e33e8a70c227f76c851830f59879",
+      "category": "연구 주제",
+      "title": "대한민국 과학기술의 자부심, '리더급 국가과학기술자' 첫 선정 - 뉴스데일리",
+      "summary": "대한민국 과학기술의 자부심, '리더급 국가과학기술자' 첫 선정 뉴스데일리",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-25T03:33:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOVJsbHRFcDhWT0NGeGUtUkRIMHNuTXJ5T3Y4ejBTVlo3NkF3RTFHM043UGxqSzlvRHY5cHBSRzVUUzl0VjRaenQyVDZlYlBmQTNIOEpuVUdmUVlxWGFNc2k2NGhxRlh…",
+      "coverType": "research",
       "tags": []
     },
     {
@@ -535,6 +623,17 @@
       "tags": []
     },
     {
+      "id": "d1a5e6f217e5b9384a214d9c11829fb80f24f4f2",
+      "category": "특허",
+      "title": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” - 다나와 자동차",
+      "summary": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” 다나와 자동차",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-24T10:38:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tSVI0b3dBOHh5RzJ0bTJKc05PR2hfMFk1ZTNUR05QY3VTSURnZEdrU0dzbGRYRWlFcDFSUDZfVUl6MUdPTkEtRXhfOU8xSGVnTGUyS2NqUUFWOGkzRmc?oc=5",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
       "id": "bf4df8c79b69e1dd4e355abf1f120f52eb82a309",
       "category": "제품 출시",
       "title": "네오팜 더마비, CJ온스타일서 피부장벽 관리 제품 '제로이치' 판매 - 지디넷코리아",
@@ -590,6 +689,50 @@
       "tags": []
     },
     {
+      "id": "c3759dd62781e15c1185742ecad1cbbe6060e701",
+      "category": "연구 주제",
+      "title": "반도체 연구·사업화 기관 지방행…한국나노기술원 잔류 - 아이티데일리",
+      "summary": "반도체 연구·사업화 기관 지방행…한국나노기술원 잔류 아이티데일리",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T07:58:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44djc0LWdUWFVNU3JlenRHWFNiVDB4MWx2TVR3c3ZXUk5lZTFLUWhPZkFweUMzby1KMm5OSEJlZEtBbEZ1TWJheXdVQjJRb0dlVkJIVzFVajBfMS02aU44YnIzVjNpSzV…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "2918cba34ea281ed0183f024ada149602b107148",
+      "category": "연구 주제",
+      "title": "700여 경북 미래 과학꿈나무들의 과학축제\"AI 시대 스스로 생각하는 생각의 근육 키운다\" - 헬로디디",
+      "summary": "700여 경북 미래 과학꿈나무들의 과학축제\"AI 시대 스스로 생각하는 생각의 근육 키운다\" 헬로디디",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T07:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTaFYyaGw4XzBoMFVPelVvSFpsUF90QmNCUzJJVjUwZlZRcDhCSUVNbHBmSmQ5c3YxMFVhME1wdU1NS09qMU4xVG44OG1Dc05GX01BLXB1MGJFLXFHSjdFTG9XaWtnZi1…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "e6b219099bb0583bc09ab416a48c84af406e9df2",
+      "category": "연구 주제",
+      "title": "올해 슬램D 화려한 피날레···8인이 증명한 \"과학은 재밌다!\" - 헬로디디",
+      "summary": "올해 슬램D 화려한 피날레···8인이 증명한 \"과학은 재밌다!\" 헬로디디",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T07:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zTzlVSlczbmRBT2VaWE91Zl9LN0F3T2JmWmp4c2l5MUJkSXRMYjFxTUZGczV3b3hMekxGYXFwbVRybHNwVVJjN3d3ZXhGQnVuU0Mtd2xCcnZaVVdrNHFhSElIMTJJRHN…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "8b6ba067f7b287c2c9681e86718d48dea5c5f46c",
+      "category": "연구 주제",
+      "title": "79달러 빈국서 R&D 투자 세계 2위 대한민국'과학기술입국' 이을 다음 60년의 서사는? - 헬로디디",
+      "summary": "79달러 빈국서 R&D 투자 세계 2위 대한민국'과학기술입국' 이을 다음 60년의 서사는? 헬로디디",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T07:20:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ETnBpT0VNa0JBWUlmNG5CTnA1NHBuMGNpTnMyQUFMaUZ1OXRrektkdFVQcE9tdkpKUzVJbExkb3ItaXd5TlNPWFdiaVNFOF9qYXc4N09YWG4zZEJES3VsX0dYN1BuSkx…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
       "id": "f35ecb19da3acd981fc2923b5f44939454a4c4f7",
       "category": "특허",
       "title": "특허까지 조작해 경쟁사 막은 대웅제약..법원 \"회사 책임 더 무겁다\" - 한국정경신문",
@@ -598,6 +741,39 @@
       "publishedAt": "2026-12-24T06:24:34+00:00",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51UkhYVWY3aFdCWEVWXzI5blpXVnZQRC1zRUs1VEY4LU9naXZqNk1fbjZ5UmdJRzNNQkRrakZJR1A2VFFmTXMxOHVxVUY0bXM4cGc?oc=5",
       "coverType": "patent",
+      "tags": []
+    },
+    {
+      "id": "779b5de4de3d32b03e3fcb064a13eae444136cb2",
+      "category": "연구 주제",
+      "title": "국가과학기술자에 대학교수 13명+삼성맨 3명+생명연 1명 - 지디넷코리아",
+      "summary": "국가과학기술자에 대학교수 13명+삼성맨 3명+생명연 1명 지디넷코리아",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T06:22:29+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XMEpPRWNLWldGU2xOWEZNQlpiaW1QeWxhYlVJX3MtN2F0NnhwOXVUUGs0bmY0d3ZXYlZaWW5ONjhRbEc5dFRzbXlzNTB6Mkh6M3VzOGt3?oc=5",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "ba91898d2cff573b94ccc149dda6ab41e95692d5",
+      "category": "연구 주제",
+      "title": "55세 미만 대한민국 대표 과학인은?···국가 미래 개척 기대주 - 헬로디디",
+      "summary": "55세 미만 대한민국 대표 과학인은?···국가 미래 개척 기대주 헬로디디",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T06:15:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VN252a18yZVEwTUtlUm9SaFZpbWNRUTFIeFpiZlg1bUZiN25pTWpDZU5vQ3F2MGJDV3Vhc2JnOHd0NmxaclEzNTM5Vzc2STBNRl9lTHhZUDFTcURaQjJScVRUVUZqakR…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "7b733b6005e41fed7a4710b41256106132faca40",
+      "category": "연구 주제",
+      "title": "첫 '국가과학기술자' 4명 대전서 나왔다…KAIST 3명·생명연 1명 - 티제이비",
+      "summary": "첫 '국가과학기술자' 4명 대전서 나왔다…KAIST 3명·생명연 1명 티제이비",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T05:39:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXUW50Y2VDeWF4RjVxQzdTbzIzZHBDeGJTZGx0VlpOaVVzRGZkT1F0TjRJRVMxSFFzLVNNeG9IV1c3S2hrSWF6d0p6SFdMWGlfMXp1b2JPczlOUGw4?oc=5",
+      "coverType": "research",
       "tags": []
     },
     {
@@ -645,6 +821,39 @@
       "tags": []
     },
     {
+      "id": "f57663bf7ea19e4d80c52003d2eeb8fe0ea41e05",
+      "category": "연구 주제",
+      "title": "첫 국가과학기술자 17명 선정…산업계 3명 모두 삼성 - 연합인포맥스",
+      "summary": "첫 국가과학기술자 17명 선정…산업계 3명 모두 삼성 연합인포맥스",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T03:00:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15aHNWb1dKYW5wMmlIT3VxQWR6SWVsMWc5TmpJZ0lFbmxqbm1tV1pNZ0RWV2dmUlhUU0ExNzl4VGN1aHYwR0xqcjNuaTJXYzBnamJWWWU0aW5oaWdra2pOVzZhbEdzU1l…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "b06033c5d556380c8fbe03a832d01f165dc19112",
+      "category": "연구 주제",
+      "title": "첫 국가과학기술자 17명 선정…내년 초 추가 지정 - 연합뉴스",
+      "summary": "첫 국가과학기술자 17명 선정…내년 초 추가 지정 연합뉴스",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T03:00:06+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MMHdpNnRhc2ZzNXlxbXdSaDdqUVoySkxQMXl0RTJoQ0M3RGZSVFpIMS1kN1AyaFNzVmI1cUt1cV9SMWF0dnlUM0pUN1BmRk1wa09oSkFCQ0lDRUNaaEdyRNIBYEFVX3l…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "3a0518f7e611507e4585ea61bc57c5efafe5ceb6",
+      "category": "연구 주제",
+      "title": "첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진 - AI타임스",
+      "summary": "첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진 AI타임스",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T03:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWHBXSElYYTJ1SW14ekhvT2I0SGlCVjI1N0gzeUVyVUhLSUV1WHhIVlVCekE5cFpKcDM4aUQ4UE5hb1dyTks0cFVPY2lfQ0EyLVAzMTVudEtqSzFWNlY5WkRyU2dGbHJ…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
       "id": "1893c64b4155eee3f4e14199bccd0b85495b031e",
       "category": "제품 출시",
       "title": "JW중외제약, 페인엔젤 첫 대용량 제품 출시...30캡슐 라인업 확대 - 이코노미사이언스",
@@ -656,6 +865,28 @@
       "tags": []
     },
     {
+      "id": "31782c808813b94962d2c72e980f31a5944ae5a5",
+      "category": "연구 주제",
+      "title": "'과학 AI 랩' 첫선…내년 상반기 공식 서비스 - YTN 사이언스",
+      "summary": "'과학 AI 랩' 첫선…내년 상반기 공식 서비스 YTN 사이언스",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T02:03:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNjFDSnJIcExPRXFyQ3ZsMGpZTmJvaUlsVndIX3VfS0RFelptaU1IdWt5WmJCZkg3Q21YN0t0MXJ5MG5LNXNvTEFPTmtZN2syQWRuaGoxbUV2MC1vMkE2RGsyNEo4OEd…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "60d8db4f07d18b13383bcc94f088e10a90814e37",
+      "category": "연구 주제",
+      "title": "[AI 이슈] 인공지능이 과학의 기록을 왜곡한다…코넬대·UC버클리, 한 해 허위 논문 인용 12만8000건 추산 - 인공지능신문",
+      "summary": "[AI 이슈] 인공지능이 과학의 기록을 왜곡한다…코넬대·UC버클리, 한 해 허위 논문 인용 12만8000건 추산 인공지능신문",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T01:50:51+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aYUxtY05CYzlGMmtmVkFtYlcxVlB6VExNSk1mVmp4ZmFzaFBBVFdjVzZlTjBZNFZKekFZcUlMRVhjdkd5SmUyQmdNVEE3VUozU0hYTnlST0JKVGlkTUNxMGV2alR6ckk…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
       "id": "1a77b3ae01327c88c0c14d29973f815e6ebd9460",
       "category": "특허",
       "title": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원 - 한국경제",
@@ -664,6 +895,17 @@
       "publishedAt": "2026-12-24T01:45:06+00:00",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WR2IwRnkyTEc5eDgwRC1TYzZVdEJ6dk53NTVZZDJjTk9kbFpYQmd0YnJ1dmFVdHdDTFBOdXYydkNaSjVucEdpa0RNRk9CN1ZXZ2Fac09fdHRuUQ?oc=5",
       "coverType": "patent",
+      "tags": []
+    },
+    {
+      "id": "d4d72403d43d9e9649a5fd2c2215e6b877d57ca2",
+      "category": "연구 주제",
+      "title": "전북대, 기초과학 연구성과 공유…미래 연구혁신 모색 - 투데이안",
+      "summary": "전북대, 기초과학 연구성과 공유…미래 연구혁신 모색 투데이안",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T01:43:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3M0lqZjFoOE1zUUhIZ3A2aG1wQ3ZyNS1NSmIwZWY5dkhCSUp3cDRpR3NuZ3ZyZjdFNjd4RVlZUzM5LUF3SXRWdldWT0NoUkl1S1pQUkZHckxpNThfTWxLS3MwMm1UeFF…",
+      "coverType": "research",
       "tags": []
     },
     {
@@ -741,6 +983,17 @@
       "publishedAt": "2026-12-24T00:31:54+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVzFFTWE4aU9EaGtMSTVfelNnUFVVVUl4a2FSSmoyd2lRZFhiZVJJbHF2MnhvUlFiUTAtak5UNzRhcmZPd2F4SEpKaThOdjJHOVZ5RmJtTVlPcElIeUh0RWFqN2tmLVF…",
       "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "0c6b3e3c190383cc7b9500b5cced2f598824f3ff",
+      "category": "연구 주제",
+      "title": "생명체의 수면·10억년전 암석…과학의 수수께기를 풀다 - 연합뉴스",
+      "summary": "생명체의 수면·10억년전 암석…과학의 수수께기를 풀다 연합뉴스",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-24T00:18:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8td0stTkpaUlhIdFZqcU5QNjhwU1JvX21ZblpTbmQ3SVNFdERRcWlEcXRYekpDcllSdmJEUHdKeDZCZnJsVHBMUlN1c29nLTRQTGs1d2pFcmZXeEFHanlKMNIBYEFVX3l…",
+      "coverType": "research",
       "tags": []
     },
     {
@@ -887,6 +1140,17 @@
       "tags": []
     },
     {
+      "id": "91e3b9e1b08b9fdfa3d93c3d6a580f7518fa23d8",
+      "category": "특허",
+      "title": "스텔란티스, 겨울 주행 위한 '휠 하우스 히팅 기술' 특허 출원 - 다나와 자동차",
+      "summary": "스텔란티스, 겨울 주행 위한 '휠 하우스 히팅 기술' 특허 출원 다나와 자동차",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-23T16:12:14+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94NEFJd0JQcFJrR3hIcllUOURMcjhGUjVOWjN0TmJIaERQOUVkQzZPSU8tSmVFZkQyYl8wN0M0WS1TYlhnaEJZVGt1UFE?oc=5",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
       "id": "7e78f656a4f733f3334006518093b4c6f3b833f9",
       "category": "제품 출시",
       "title": "RBC, PEO 사업 호조·AI 제품 출시 기대에 Paychex 목표가 130달러 유지 - Investing.com 한국어",
@@ -942,6 +1206,28 @@
       "tags": []
     },
     {
+      "id": "5e18363ae33e03d76de2a37faee78d039aa2cd9f",
+      "category": "연구 주제",
+      "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력 - AI타임스",
+      "summary": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력 AI타임스",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-23T08:21:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15TE9GQlFZUDRLRDZ4bjBraUNyWnRsNDhCSHlreDVLeUFrM3VyN05mMWNaaTNRSi1sT3VHNVNKbGlnZlJQQ0hLZDRaY2ZmaTdYTThuM245SWJlbzJ0YkxidlNJR3Z3WTZ…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "e278cbf0de31b83b699082e6dc1d5892f1940ec1",
+      "category": "연구 주제",
+      "title": "AI 기술패권 경쟁의 해…韓 과학 빛낸 건 ‘한 우물 연구’ - 매일경제",
+      "summary": "AI 기술패권 경쟁의 해…韓 과학 빛낸 건 ‘한 우물 연구’ 매일경제",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-23T08:18:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BdnVXLVNZckxPbmt5dzBheWstd1d1OS1IMHp5bVVkRERLdHNudC1jZ1JMazBQUHNqWnJUWFlaSWhGRXRVUUdkV3p5Skw3Zw?oc=5",
+      "coverType": "research",
+      "tags": []
+    },
+    {
       "id": "40ff6be137386ec8c68303b8ed676f4114f4784b",
       "category": "뉴스",
       "title": "포천시, 2027년 1월 1일 자 간부공무원 16명 인사발령 - 포천매일뉴스",
@@ -972,6 +1258,28 @@
       "publishedAt": "2026-12-23T07:37:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZXdiSWxLR09oNm1wdjhFNWtlN3RJZVFEMUFRYXU5MzV5TTNxRkZzNzh4ZmR4aTZFZlJURnFzLUNleW5BS2tlSVF4eEZaUzlseXJRb3ZvZUZWWE5nVzFYRHhYbHF1Wnd…",
       "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "11eee2738594705b2428df2a507e9e778d68aa46",
+      "category": "연구 주제",
+      "title": "[과학통통 시즌5] 행정은 내가 할게, 연구는 누가 할래? - 외국 학회 준비는 참여 연구원 등록부터 - BRIC",
+      "summary": "[과학통통 시즌5] 행정은 내가 할게, 연구는 누가 할래? - 외국 학회 준비는 참여 연구원 등록부터 BRIC",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-23T07:21:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxQcjNFNVN3VldwRGVlSWFESkNSUUlVUjFuWVUtcEpCbkREM0RMZy1pSUltbE01LUdkTi0zYXNGNTNnZzBuSDBfcXVqejJkZUc3WURKSzFLSEpFTEotY0VScE52Q1E4akd…",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "831dcc693eacf81a2467435d85ab047af58863c2",
+      "category": "연구 주제",
+      "title": "제주대, 은퇴 과학기술자 특임교수 위촉…연구·개발 역량 강화 - 연합뉴스",
+      "summary": "제주대, 은퇴 과학기술자 특임교수 위촉…연구·개발 역량 강화 연합뉴스",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-23T07:13:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPVHpCWms3SDNTaHNLdDd2TFNmM1VtVjFBUVhDeUlId0JheGpuNWZNc250clUyWDRSUE12NGVReTdUYjhmWWlRWnVZWVVJSVFQRjFBVXFWM3o5M03SAWBBVV95cUxPVzl…",
+      "coverType": "research",
       "tags": []
     },
     {
@@ -1019,322 +1327,14 @@
       "tags": []
     },
     {
-      "id": "3127202dc1c1124bf51ae325b475bd0b1b44c4ad",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 - 중소기업신문",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 중소기업신문",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T04:50:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15TERBNm9VaThWa3djVUZXZjludnU1LXlsdjV4VHlMZFFRTl9wZEdZVHRYVnlnbGp4ZVI3YUEtV291Rng3eUJTVjFCMUdmbU1lZlZEYTQwR3FnTVFwY0tMajZXeFB1R2F…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "1f38792edd44219ebe59dd207bdd2a1b3d546a9a",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 수성…의료기기 특허 1,172건 - 공감신문",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 수성…의료기기 특허 1,172건 공감신문",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T04:35:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KRXA2Q0I1ZFB1TUNRRFhzZGdfSWRVdjdUTTZyVGtCZkFjMUpEMzlQaGVyc3FEcEZHNHEwSU4xR2oyWXpiaTd5cnhqd1B6Ul9KRmlvN1hWcXY4YTU3akNHc1VTVWVLZHk…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "41d2c8ae3a93b6d51f706f85f1b8f526abb2b6d5",
-      "category": "제품 출시",
-      "title": "유한양행, 러닝 특화 음료 '비컴플 런' 기획 제품 출시 - 뉴스핌",
-      "summary": "유한양행, 러닝 특화 음료 '비컴플 런' 기획 제품 출시 뉴스핌",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-23T04:29:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BUjhyUkhpN2RSM19yeV9aM2otMWtDZEtqTzdOZzNydi1SWFBLRDkycXJKT3pnSUI4SENlNTQ5SF9QVzY0SHBRaDlUUHBEcG9sNmN5blZtTTVHOHJW?oc=5",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "e95739d00f2008e379d450dec49feee08914c966",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 유지 - 뉴스핌",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 유지 뉴스핌",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T03:13:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IWmdtZmR5VlIyTXpOYzhaMW9nNExUZEsweld1MnpvNFYxeUFVTGJVUXVWMmh5TXVVejRmTXpUNkQtWDN0blNHUWJTa2tkYW9CNXlFVmlNS3BVU3J2?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "5223fda106cb80d4a3401840596214edb27d9b3b",
-      "category": "제품 출시",
-      "title": "유한양행, ‘비컴플 런’ 야광팔찌 인팩 기획 제품 출시…겨울철 야간 러너 공략 - 오늘경제",
-      "summary": "유한양행, ‘비컴플 런’ 야광팔찌 인팩 기획 제품 출시…겨울철 야간 러너 공략 오늘경제",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-23T03:10:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XY1NpVFA2SFhMWjFEdTluTDYzVXNSOUswZlkwYjBZcXo5Wi1lT0dsSDc2Y19WWnM0VFJhX3Z4RmNjR1g5d0R4UTRraFpGT0tJRTczNktoRVhqbkFRcF9CUnpQOXNFRHd…",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "5e57ac961fc9d014f26b48f1b20f3aecc58680d4",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 유지…R&D 투자 지속 - 디지털데일리",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 유지…R&D 투자 지속 디지털데일리",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T02:46:34+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkckNkNDAtT0pLME5CLWVQb2xDbXFyLTZnRURldkQ3eFBsRWlPRzNKQU1UVWZsakV6WUFkdUdrOXY0Ylhlc2Y0cEdsajl5UUtqRWNQc2tWOUhMc2dtZXd2ZU93Z1E?oc=…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "3cd47210892a6df187cee9b8a0f17daf4b139be0",
-      "category": "뉴스",
-      "title": "제3대 포천시체육회장에 정종근 회장 연임 - 포천매일뉴스",
-      "summary": "제3대 포천시체육회장에 정종근 회장 연임 포천매일뉴스",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-23T02:42:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9raHZEdE9rdUR3U0liblpzMDYyaDktTVdxb21jeU1JX0hBQXV5UW5zSzJmMk1hdUFoS3pfNkJB?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "dcc6dc5abfae854fd3dd11ea0d1249d221cdfa23",
-      "category": "뉴스",
-      "title": "마레스카, 뉴캐슬전 앞두고 최신 팀 뉴스 전해 - Manchester City FC",
-      "summary": "마레스카, 뉴캐슬전 앞두고 최신 팀 뉴스 전해 Manchester City FC",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-23T02:02:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzFhQjUxMDAyX2Q5UDhHTlZKdnZLemQzdmExaDl2N2N5SmwzaE1uS2NpOTJPYldlTm9TS1o2VGV1d3lSRURyVXJ4RWZZeEtQWS16RzhrbzFkYWdxZVVCUVBRcFM2QnQ…",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "e3e1c9f4f4f60869b4d3ea3e7e104c2fa24845a5",
-      "category": "제품 출시",
-      "title": "유한양행, ‘비컴플 런’ 기획 제품 출시…야간 러닝족 겨냥 - 서울경제",
-      "summary": "유한양행, ‘비컴플 런’ 기획 제품 출시…야간 러닝족 겨냥 서울경제",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-23T01:36:57+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uWUQyYmhzYVoxY0M1ekxVTmRVMTRtaG9vdGlXdUxQUmliMWh0OEZ2T1ZDYjZiZFFfYVpXYVVPUXhTVUwtdDZYWXpaQ2RWZHZ6TkHSAVNBVV95cUxPNkpiRDFvQ3dxVE1…",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "7d37aa05f1afd7cb10bf6590260fdf7f56fcc9ab",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위...10년 누적 - 지디넷코리아",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위...10년 누적 지디넷코리아",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T01:29:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfenRXQXFlN1NTUTEwOXNGUzI2TkhaNTU4X3JweDJWMjhqYVhRamVaaVk4c1l2bXRYSjlsVVhnZXAyZmxoRGJxT01PV0RFRHNnenlNSFB3?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "44f56ff113c8c163cb086b40db422a06e7a43f39",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위…의료기기 1172건 - 전자신문",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위…의료기기 1172건 전자신문",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T01:16:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00T3NRa2xXaU1qUlp6Mk1nMmJrU0pXSFBGNWtqaUtYOUlEcjBpWjlHUWxQczlmUUdJakpRdEktYkR1bG9UbHpiYVhNNTlBZw?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "08cb58f332c639f0654d2969a68d2678f5555e66",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위…\"10년간 1172건 출원\" - 머니투데이",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위…\"10년간 1172건 출원\" 머니투데이",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T01:11:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CeHVqcTZCTlE2NUgzeUJWSExGODdCX3VOWk41RXkzNTRxVVdLUmZEMHhoM0FCRmFXM3hxTDdKUGdQQTVqVkd0TFozYTZ0UXhZRi1nMlN2YThseV9kNnpIenRPQzRkQ1l…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "4686c3c3ec043477aba0f0879e9bb31936d2324e",
-      "category": "제품 출시",
-      "title": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시 - 메디소비자뉴스",
-      "summary": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시 메디소비자뉴스",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-23T00:54:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VY0VUVm1xa2J1SXBwcjN3QVJ0bG5zZ1VvWjh4cW1GTjFvNlVES0pqa3ZBbVQwcmtVUm04OWt6NGRoS0V1bXhWeURUeGhEM0YxLXBqLXZ3N1d1SjZIaXh2TzhuQ3Jnd0p…",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "269d1ca666823b31fe9cbf80d472293d1f2a8917",
-      "category": "제품 출시",
-      "title": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시 - 메디파나뉴스",
-      "summary": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시 메디파나뉴스",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-23T00:51:51+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hVk1zZDdva04ydEpONlFfOF9wVWdqbGt0NjljdnFwYzlIYkRTaGFVZk5ROHk5ZGlYenEwN1htWUpUR0N4Q29tc1hKNFJSZlQ1ejhlT2pVa2FCaEczUXNYODhFYUU2MWt…",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "88e484fcdb6367dc73fe7b0af5081149e91efc38",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 - 뉴스포스트",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 뉴스포스트",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T00:51:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MQWN4Vl9VckV5T1RqdThfZ2ZXVkUtY1czc2RIMkROQ1Q4ZUNDZHdmS18ya3B6cG80X2dzemdyc0s3Sl8ydlY1VTJfWXhXYTI4a2pnUUV5NnZsT2c1QWRuSkQ4Mm4yeUR…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "36f33d7c4d9c510903314c5b08b94d2813bebd6d",
-      "category": "뉴스",
-      "title": "한미, 전작권 전환 맞춰 작계 최신화…강신철 \"당연히 업데이트\" - 연합뉴스",
-      "summary": "한미, 전작권 전환 맞춰 작계 최신화…강신철 \"당연히 업데이트\" 연합뉴스",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-23T00:46:34+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJTUZCZFZwS0FfcVhVd1F6YnVGeE9nZFl1NTJld2d5ZGloS0JUdzF4U2RPTlhqSjRhNS15MnU2a1ZSNk93TXZtQkszcGpLeUVYb2ZfdTJyYVY1TmvSAWBBVV95cUxPa3M…",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "12ee31bbc1c5f8aebdd2569ec271957ce91526a1",
-      "category": "특허",
-      "title": "MDS인텔리전스, 차량용 암호 키 관리 기술 국제특허 출원 - 뉴스핌",
-      "summary": "MDS인텔리전스, 차량용 암호 키 관리 기술 국제특허 출원 뉴스핌",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T00:41:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qcDdDR2t2VWZnZWFZUF9XSFl4UXV0cXhVdUtfNFBmdGtfdUZhbnliOFU1UHlvUE9TTXVORjBlcVBSZExBQlE0Ul9FM2RfTkpmSzRkRzQ4MmsxRmF3?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "577bf2a8ffe4c26ab21ec51c5b664a1b850766e5",
-      "category": "특허",
-      "title": "바디프랜드, 최근 10년간 의료기기 특허 1172건 출원 - Chosunbiz",
-      "summary": "바디프랜드, 최근 10년간 의료기기 특허 1172건 출원 Chosunbiz",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T00:17:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQnBKaENyTFVaeFZxa1hBbVVGazZUanBfZ1pZN1U3M1k4WUE2RXF0cFQtd2tFQlpfWDhpdjlhckZ2Zk42bHRBUWlfRTc1T2w5TFFvSmRyWnM0aTM1ampPM1ozQVJUZmd…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "78ae3c18102a1dfbbefef490ce80b0b57eb92afc",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 기록 - 아시아투데이",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 기록 아시아투데이",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T00:16:26+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhSy1aN2JmMm5vU0pjOWR5cWxDODBqdnJpQzlOLTVEdkRmaEVCWk9Ldk9mRGhDUFFaWGxUUzNRT1Noamw1Q2lrZENUOGtYLUc2WHg0ckZOcVNlTDd3Q2R2c2JFSVgwSFB…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "762437dfc63198546ed13e9731cd1efb07f0b7b4",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 - 글로벌이코노믹",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 글로벌이코노믹",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-22T23:28:37+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEpqOVpqcmt6ZFU0UzgxSlZDQjNDY1JySnhsYWJPZGlJaDhuNk5ZUVdRVGxjMlk3Q2JvWXRfQVdYYU9MRnJBVWZYZ2N5UkdkS3ppZURESlZoZjl3UTE2b2R4NDJEVm1…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "6eb4563eadac9e676f86a63b9d098862df3cce35",
-      "category": "특허",
-      "title": "삼성바이오에피스, 비만 유전자치료제 연구…삼중작용 기술 특허 출원 - 서울경제TV",
-      "summary": "삼성바이오에피스, 비만 유전자치료제 연구…삼중작용 기술 특허 출원 서울경제TV",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-22T23:09:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NenFZdnJmazlfT3c5OGpEcFhKSDVxS0N1dEJhLTV3aGl3WWpJV3dSWkI5U3REWXdIZGY0MnFLajJqUjBWQmhNUkgxT3E3VjJXM1d6eDMtbEc2SVFGbkllQjN1N3k?oc=…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "d8ee339279f7d3cebf1c259c0e37e565d6c582e6",
-      "category": "기사",
-      "title": "[오늘의 국회 게시판](23일·수) 국회 일정 - 투데이N",
-      "summary": "[오늘의 국회 게시판](23일·수) 국회 일정 투데이N",
-      "source": "Google News - 기사",
-      "publishedAt": "2026-12-22T20:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzeUJXRWM0Rm9FVkFCQ08yd1NfMy1oZE5Ba3NDOG1hS1hOaWFXOWFrWkw0M0hxdlpMUkQ1TXVpM0JaaEtKOURHek1XZGNST25yb3RwNWoya0xmWDdQcFdOYTNoMzhvWmP…",
-      "coverType": "article",
-      "tags": []
-    },
-    {
-      "id": "a6fe9d45df06c855d0b49d5fd144f2528d2cdde6",
-      "category": "뉴스",
-      "title": "정부, 공사비 현실화·하도급대금 지급기한 단축 추진 - 대한전문건설신문",
-      "summary": "정부, 공사비 현실화·하도급대금 지급기한 단축 추진 대한전문건설신문",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-22T08:49:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RTlEZVNQQzVTMlRnc2ZVQUFRTmJzMzlwXzJzeFFRRUZEeGxEVEoyV0hXVVFxV0xHRVhsLXZ0bl95MlFzc3dXZEI0alcyTWxkbEpHOE92RWd3Y2E5clFUTG5QZlBqa2V…",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "8f3a5c4ecec4c317251e02a0bd6cdb6a535ed62e",
-      "category": "특허",
-      "title": "K-디지털치료제의 약진…특허출원 미국 제치고 2년 연속 세계 1위 - 뉴스후플러스",
-      "summary": "K-디지털치료제의 약진…특허출원 미국 제치고 2년 연속 세계 1위 뉴스후플러스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-22T04:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZ2NwMHBvWEhzZlVVcWMwYjJGLURHNlBaQTZnUXg4M2d0bDJfRzZ1OFExeDRmbk1CYmhNSFpaTk9QTzhMVFdpREM0bE9vZDBPUVhlNExIaTBHSi1oWWtWdHdTaXEyelR…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "162534e79cd1077778cdef9c3c844e9f3aae692b",
-      "category": "특허",
-      "title": "코리아넷뉴스 - 디지털치료제 특허출원, 미국에 이어 세계 2위 - 문화체육관광부 한국문화원",
-      "summary": "코리아넷뉴스 - 디지털치료제 특허출원, 미국에 이어 세계 2위 문화체육관광부 한국문화원",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-22T03:17:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT0R6SE5Vekpjd0RfR2tTbGgwYWtSTDhYSlBqd04xcG1wSzhEQTZoTHdCMWxQeTVQQk5QdDRra3U3RzZZRlZCcURLd000MnBXanR5Ui0tYm5zaFFHVzQ3LTRaU25WLV9…",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "4fcf30a75d878d0a497d1e274971a94bea2b5592",
-      "category": "뉴스",
-      "title": "포천~광주 고속버스 노선 12월 29일부터 운행 - 포천매일뉴스",
-      "summary": "포천~광주 고속버스 노선 12월 29일부터 운행 포천매일뉴스",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-22T01:28:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HYnJLcU0tWTduMDczVGZheDhpODNWZmxsTklORHlkNU1wQmNzVnJUV3gwemJkcmk4MUY0Sndn?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "261ec91f5e550935a93e3e4d91d5cb312f1e5cc8",
-      "category": "특허",
-      "title": "[제21회 유망특허기술대상] “발명의 차이를 찾아 특허심사의 품질을 높이다”... 한국특허기술진흥원 손화정 선임, ‘특허기술 조사·분석’ 부문 대상 수상 - 특허뉴스",
-      "summary": "[제21회 유망특허기술대상] “발명의 차이를 찾아 특허심사의 품질을 높이다”... 한국특허기술진흥원 손화정 선임, ‘특허기술 조사·분석’ 부문 대상 수상 특허뉴스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-22T01:21:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxbWUwa2Q2WDMyQndmeF96bUM4UjdxZUotNHU2UEFnemF1TmRJV2o4aW5FZDZhN1pPZC1JVWhEeW40OW1NdEpfVg?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "1eacc824efcf091659030b3eb8b4d27e185ffe8b",
-      "category": "특허",
-      "title": "AI를 이용한 셀프 특허 출원의 위험성 - 브런치",
-      "summary": "AI를 이용한 셀프 특허 출원의 위험성 브런치",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-22T00:49:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15U3FSQ0liM2JSTnFOREJkZnFWa2trTXE3Y3lrSHgyNjFNSDM0UC1BcWtLdkZtbU90NU11YlFpNlQ0S2VHZXl5ckUzdE02TFNXamc?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "831a97846dbeddaf768a3b2cbf53d31dc66f956c",
-      "category": "뉴스",
-      "title": "26년 12월 22일 화요일 최신 뉴스/시황 정리~ - 네이버 프리미엄콘텐츠",
-      "summary": "26년 12월 22일 화요일 최신 뉴스/시황 정리~ 네이버 프리미엄콘텐츠",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-22T00:32:22+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYnhWbWdVZWhOQmk5alY4ZndaVUF6Nk1uUW1lZmxDTmxhUUdDRjFqLUFqN3pWclVEa0dSazNZUDNWcFBMYXlZLUx4Vm50ZWFXbXhXSi1ZS1AzYjN1YzBaQkxURmN3WWN…",
-      "coverType": "news",
+      "id": "55ff3569e9db29bbe5c7b4623b5ef27081ed7137",
+      "category": "연구 주제",
+      "title": "정부, '과학 AI랩' 내년초 공개…'독파모' AI모델 활용 - 연합뉴스",
+      "summary": "정부, '과학 AI랩' 내년초 공개…'독파모' AI모델 활용 연합뉴스",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-23T05:00:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRZ3VGSkhNR3B0YUxUQ0VNcG5PX1p5NWxYb1J3N0lKanBCdFAyODZQUGQ5MlpMX0NJNFRFcERhQ2ZveFZ3LXJfM2hxQlo3VjhHS2dBWDFrQnMwYknSAWBBVV95cUxNT0s…",
+      "coverType": "research",
       "tags": []
     }
   ]
