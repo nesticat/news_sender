@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:18:32.240159+00:00",
+  "updatedAt": "2026-12-27T08:18:55.833883+00:00",
   "items": [
     {
       "id": "f7f3be31defef853e327bdc756e4af668bbcdb88",
@@ -361,6 +361,17 @@
       "source": "Google News - 특허",
       "publishedAt": "2026-12-26T19:50:44+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80dW5haHJKbXNkYVd0VUo2eXpvdmNBWndjYnlpRmJtZl9ITVZkOHNyeURTLVdKdWJMRTR0bGRsZEMta2lCWXFyOVYwSlZVSlBiVmZJajEtQmcwTHpOM1E?oc=5",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
+      "id": "a44c101d82079d1a92e10477fc29aeb95986f127",
+      "category": "특허",
+      "title": "현대모비스, 국내외 특허 출원 3천여 건, 해외 출원 비중 국내 넘어서 - mauto.danawa.com",
+      "summary": "현대모비스, 국내외 특허 출원 3천여 건, 해외 출원 비중 국내 넘어서 mauto.danawa.com",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-26T19:43:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlVzdkaEUtTU4tLWNTbGpjRnhMZ2VseWRIMnRfbmlQSTJ4cUprTE1xTFNQWFVtZVNib2RfUU5mRVcyUmllVEZfczRZNFhxVE5nVkFRcUZwaEtNcEZBQ1BjdmxlRlRWWk1wRGZrTnkwZG9ZS28?oc=5",
       "coverType": "patent",
       "tags": []
     },
@@ -926,6 +937,17 @@
       "tags": []
     },
     {
+      "id": "da29f4e80490541672bc4232496697ce189f329f",
+      "category": "특허",
+      "title": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” - 다나와 자동차",
+      "summary": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” 다나와 자동차",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-24T03:36:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5laWtxZks1bUptbF9OVE9jQTFCck0yQ0UtWGtvSUlmcDhyX2RrSHkyUFVabFVzNDl6S1FXOEpocHBQLTVwR2pYaWlocGg?oc=5",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
       "id": "6e08622c8d0163805f5c4cf055eb66e9ec70fee8",
       "category": "특허",
       "title": "가짜 데이터에 뚫린 특허심사…대웅제약 2심도 유죄(종합) - 이데일리",
@@ -1296,28 +1318,6 @@
       "source": "Google News - 제품 출시",
       "publishedAt": "2026-12-23T14:49:04+00:00",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwbDRPRS15RXNmdk1yaGp4a1dEaXBMY3NVUTJXNjBsVUV2WVBfbE82UU5FT3F3Z1dUZ2lubTBSTExKUXMwcXlzZjM3V081d2Zud0R4a1cxM3ozSXg2N3p3SS11REZYVVY2Rnpv?oc=5",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "f95e0bcd91639433dae8af9a0c52c2fee5ebce9f",
-      "category": "제품 출시",
-      "title": "유한양행, ‘비컴플 런’ 야광팔찌 동봉 기획 제품 출시 - 메디포뉴스",
-      "summary": "유한양행, ‘비컴플 런’ 야광팔찌 동봉 기획 제품 출시 메디포뉴스",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-23T10:15:26+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TZzRxVW1wXzVtOGxOWEs0a2VjTUdRYlg0WXFoeWl1aDhYQXQ3RWFvMGxpS2pPSGZIQkhqc1EySHNvb1ZLQ19pQjRyMEE3eEZOR2dpWU1PaEhVVFJucHNielVseVM?oc=5",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "b86757a11485cd87e6dc3ea9a02bde397e87f2d5",
-      "category": "제품 출시",
-      "title": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시···CU 단독 판매 - 현대경제신문",
-      "summary": "유한양행, '비컴플 런' 야광팔찌 기획 제품 출시···CU 단독 판매 현대경제신문",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-23T08:54:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HaU53c2QwRGdJUjl6V1QyM042UTN3T3lubXM0REpxaWMyZTNzUjBJRTVrWFZwQWpZM1VwMGVlVnFBZXQydUt1RkVzaTFKNnFhQUYtbjNGd21tZzhnOUdBOWxuSDUxS3fSAWtBVV95cUxQajZPd085SGNDd0NLR2pWUFdMcTVFVjB2ME9qS2ZIZFd6R3N1bjFqdnhSN2NHdVZ3SEI1aFlxWUVHV1NZa3RXbXBWRU9vMHlrWDJMNFp5SWZ4UGpfdGpHZVp6bmhaNTJrNDFwdw?oc=5",
       "coverType": "product",
       "tags": []
     }
