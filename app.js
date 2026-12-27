@@ -14,15 +14,6 @@ const badgeStyles = {
   "기타": ["#f2f4f7", "#344054"]
 };
 
-const coverSvg = {
-  news: `<svg viewBox="0 0 96 104" aria-hidden="true"><rect width="96" height="104" fill="#eef4ff"/><rect x="17" y="25" width="62" height="54" rx="5" fill="#3538cd"/><path d="M27 39h42M27 52h42M27 65h30" stroke="#fff" stroke-width="5"/></svg>`,
-  product: `<svg viewBox="0 0 96 104" aria-hidden="true"><rect width="96" height="104" fill="#d1e0ff"/><path d="M18 81l23-31 18 20 12-14 12 12v23H18z" fill="#84adff"/><circle cx="70" cy="28" r="9" fill="#fff" opacity=".8"/></svg>`,
-  research: `<svg viewBox="0 0 96 104" aria-hidden="true"><rect width="96" height="104" fill="#ddf4ee"/><circle cx="48" cy="52" r="28" fill="#75cdba"/><circle cx="48" cy="52" r="13" fill="#fff" opacity=".9"/><path d="M48 24v56M20 52h56" stroke="#fff" stroke-width="2" opacity=".5"/></svg>`,
-  patent: `<svg viewBox="0 0 96 104" aria-hidden="true"><rect width="96" height="104" fill="#fef0c7"/><rect x="20" y="23" width="56" height="58" rx="6" fill="#dc9853"/><path d="M31 40h34M31 52h34M31 64h24" stroke="#fff" stroke-width="5"/></svg>`,
-  article: `<svg viewBox="0 0 96 104" aria-hidden="true"><rect width="96" height="104" fill="#eef4ff"/><rect x="18" y="21" width="60" height="62" rx="5" fill="#3538cd"/><path d="M28 37h40M28 49h40M28 61h28" stroke="#fff" stroke-width="4"/></svg>`,
-  community: `<svg viewBox="0 0 96 104" aria-hidden="true"><rect width="96" height="104" fill="#fbe7f6"/><circle cx="48" cy="52" r="27" fill="#ce5fa8"/><circle cx="48" cy="52" r="12" fill="#fff" opacity=".85"/><path d="M48 25v54M21 52h54" stroke="#fff" stroke-width="2" opacity=".45"/></svg>`
-};
-
 const feedList = document.querySelector("#feed-list");
 const itemCount = document.querySelector("#item-count");
 const topicTabs = document.querySelector(".topic-tabs");
@@ -30,6 +21,7 @@ const topicEditorBackdrop = document.querySelector(".topic-editor-backdrop");
 const topicEditorList = document.querySelector(".topic-editor-list");
 const defaultTopics = ["IT·개발", "뉴스", "제품 출시", "연구 주제", "특허", "기사", "커뮤니티", "기타"];
 const topicSettingsKey = "newsHubTopics";
+const activeTopicKey = "newsHubActiveTopic";
 
 function loadTopicSettings() {
   try {
@@ -64,6 +56,21 @@ let visibleTopics = new Set(savedTopicSettings.visible);
 let customTopics = new Set(savedTopicSettings.custom);
 let topicChangesSaved = false;
 
+try {
+  const savedActiveTopic = localStorage.getItem(activeTopicKey);
+  if (savedActiveTopic === "전체" || visibleTopics.has(savedActiveTopic)) activeCategory = savedActiveTopic;
+} catch {
+  activeCategory = "전체";
+}
+
+function saveActiveTopic(topic) {
+  try {
+    localStorage.setItem(activeTopicKey, topic);
+  } catch {
+    // Keep the current selection for this page when storage is unavailable.
+  }
+}
+
 function matchesTopic(item, topic) {
   if (defaultTopics.includes(topic)) return item.category === topic;
   const searchable = [item.title, item.summary, item.source, item.category, ...(item.tags || [])].join(" ").toLowerCase();
@@ -71,7 +78,10 @@ function matchesTopic(item, topic) {
 }
 
 function renderTopicTabs() {
-  if (activeCategory !== "전체" && !visibleTopics.has(activeCategory)) activeCategory = "전체";
+  if (activeCategory !== "전체" && !visibleTopics.has(activeCategory)) {
+    activeCategory = "전체";
+    saveActiveTopic(activeCategory);
+  }
   const active = activeCategory;
   topicTabs.querySelectorAll(".topic-tab").forEach(tab => tab.remove());
   const orderedVisibleTopics = topicOrder.filter(topic => visibleTopics.has(topic));
@@ -173,19 +183,18 @@ function render(itemsToRender) {
   feedList.innerHTML = visibleItems.map((item, index) => {
     const category = item.category || "기타";
     const styles = badgeStyles[category] || badgeStyles["기타"];
-    const coverType = item.coverType || "news";
     const saved = getSavedIds().includes(item.id);
 
     return `
       <article class="feed-card" data-category="${escapeHtml(category)}" data-index="${index}">
-        <a class="card-cover" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(item.title)} 원문 보기">
-          ${coverSvg[coverType] || coverSvg.news}
-        </a>
         <div class="card-content">
-          <span class="category-badge" style="--badge-bg:${styles[0]};--badge-text:${styles[1]}">${escapeHtml(category)}</span>
+          <div class="card-labels">
+            <span class="category-badge" style="--badge-bg:${styles[0]};--badge-text:${styles[1]}">${escapeHtml(category)}</span>
+            <span class="meta-source">${escapeHtml(item.source)}</span>
+          </div>
           <h2><a href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a></h2>
           <p class="summary">${escapeHtml(item.summary)}</p>
-          <div class="meta">${escapeHtml(item.source)} · ${escapeHtml(formatTime(item.publishedAt || item.time))}</div>
+          <div class="meta">${escapeHtml(formatTime(item.publishedAt || item.time))}</div>
         </div>
         <button class="bookmark${saved ? " active" : ""}" type="button" data-id="${escapeHtml(item.id)}" aria-label="${escapeHtml(item.title)} 북마크" aria-pressed="${saved}">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"></path></svg>
@@ -248,6 +257,7 @@ topicTabs.addEventListener("click", event => {
   const tab = event.target.closest(".topic-tab");
   if (!tab) return;
   activeCategory = tab.dataset.category;
+  saveActiveTopic(activeCategory);
   visibleLimit = 20;
   topicTabs.querySelectorAll(".topic-tab").forEach(current => current.classList.toggle("active", current === tab));
   render(filteredItems());
