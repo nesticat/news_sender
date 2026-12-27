@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-27T08:57:56.521875+00:00",
+  "updatedAt": "2026-12-27T08:58:20.960648+00:00",
   "items": [
+    {
+      "id": "4df6fc5853f487dcb5ed9e115d7494dc7d027027",
+      "category": "뉴스",
+      "title": "[여자농구 청주전적] KB 77-67 신한은행",
+      "summary": "◇ 27일 전적(청주체육관)",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T08:55:22+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227052000007",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "a3be9eb4465ec9d3ad8ff8cda7adbcfc980286a6",
+      "category": "뉴스",
+      "title": "서울 전역에 대설주의보",
+      "summary": "(서울=연합뉴스) 기상청은 27일 오후 5시 40분을 기해 서울 동남·동북·서북권에 대설주의보를 발효한다고 밝혔다.",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2026-12-27T08:51:50+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20261227051500527",
+      "coverType": "news",
+      "tags": []
+    },
     {
       "id": "86388245f748564c0a39c6c40e8acfc5b0117fd6",
       "category": "뉴스",
@@ -339,28 +361,6 @@
       "source": "연합뉴스 - 최신뉴스",
       "publishedAt": "2026-12-27T07:51:19+00:00",
       "url": "https://www.yna.co.kr/view/AKR20261227046000704",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "43ccde262eb60a8d3866ce61b627a241da8b3d2d",
-      "category": "뉴스",
-      "title": "[부고] 홍정호(머니투데이·뉴시스 총괄사장)씨 별세",
-      "summary": "▲ 홍정호(머니투데이·뉴시스 총괄사장)씨 별세, 문신희씨 남편상, 홍상현씨 부친상, 유혜진씨 시부상, 홍승준군 조부상 = 27일 오후 12시1분...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T07:48:41+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227046600004",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "42041230df93c1af43cc85b5ddb5dd0ec2bbdd6b",
-      "category": "뉴스",
-      "title": "김진태의 '한국은행 춘천 이전' 공약 두고 강원 여야 공방(종합)",
-      "summary": "(춘천=연합뉴스) 양지웅 기자 = 이재명 대통령이 사회관계망서비스(SNS)에 '2022년 당시 국민의힘 김진태 강원지사 후보가 한국은행 본점의 ...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2026-12-27T07:47:36+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261227045800062",
       "coverType": "news",
       "tags": []
     },
