@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+  <rect width="1440" height="920" fill="#F5F7FB"/>
+  <style>
+    .title { font-family: Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #182230; }
+    .text { font-family: Arial, sans-serif; font-size: 13px; fill: #667085; }
+    .small { font-family: Arial, sans-serif; font-size: 11px; fill: #667085; }
+    .cardTitle { font-family: Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #182230; }
+  </style>
+
+  <!-- Desktop frame -->
+  <rect x="32" y="36" width="1068" height="848" rx="18" fill="#FFFFFF" stroke="#D0D5DD"/>
+  <text x="56" y="68" class="title">데스크톱 화면 — 주제별 실시간 소식 피드</text>
+
+  <!-- Header -->
+  <rect x="52" y="88" width="1028" height="66" rx="10" fill="#FFFFFF" stroke="#EAECF0"/>
+  <rect x="72" y="108" width="150" height="28" rx="6" fill="#155EEF"/>
+  <text x="147" y="127" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="13" font-weight="700">News Hub</text>
+  <rect x="242" y="108" width="520" height="28" rx="14" fill="#F9FAFB" stroke="#D0D5DD"/>
+  <circle cx="264" cy="122" r="6" fill="none" stroke="#98A2B3" stroke-width="2"/>
+  <line x1="268" y1="126" x2="273" y2="131" stroke="#98A2B3" stroke-width="2"/>
+  <text x="290" y="126" class="small">제목, 출처 또는 키워드 검색</text>
+  <circle cx="1000" cy="122" r="16" fill="#F2F4F7"/>
+  <circle cx="1042" cy="122" r="16" fill="#F2F4F7"/>
+  <circle cx="1000" cy="122" r="5" fill="#667085"/>
+  <circle cx="1042" cy="122" r="5" fill="#667085"/>
+
+  <!-- Tabs -->
+  <rect x="52" y="166" width="1028" height="50" rx="10" fill="#F9FAFB"/>
+  <g font-family="Arial" font-size="12">
+    <rect x="68" y="177" width="74" height="28" rx="14" fill="#155EEF"/>
+    <text x="105" y="195" text-anchor="middle" fill="#FFFFFF" font-weight="700">전체</text>
+    <text x="176" y="195" fill="#344054" font-weight="700">뉴스</text>
+    <text x="232" y="195" fill="#344054">제품 출시</text>
+    <text x="321" y="195" fill="#344054">연구 주제</text>
+    <text x="406" y="195" fill="#344054">특허</text>
+    <text x="451" y="195" fill="#344054">기사</text>
+    <text x="496" y="195" fill="#344054">커뮤니티</text>
+    <text x="579" y="195" fill="#344054">기타</text>
+  </g>
+  <rect x="922" y="177" width="142" height="28" rx="6" fill="#FFFFFF" stroke="#D0D5DD"/>
+  <text x="993" y="195" text-anchor="middle" class="small">최신순  ▼</text>
+
+  <!-- Feed -->
+  <text x="52" y="246" class="title">오늘의 소식</text>
+  <text x="52" y="265" class="small">총 28건 · 방금 전 업데이트</text>
+
+  <g>
+    <!-- Card 1 -->
+    <rect x="52" y="278" width="738" height="112" rx="10" fill="#FFFFFF" stroke="#EAECF0"/>
+    <rect x="68" y="294" width="104" height="80" rx="8" fill="#D1E0FF"/>
+    <path d="M92 344l18-21 16 17 12-10 16 14v30H92z" fill="#84ADFF"/>
+    <rect x="188" y="294" width="58" height="20" rx="10" fill="#EAF0FF"/>
+    <text x="217" y="308" text-anchor="middle" fill="#155EEF" font-family="Arial" font-size="10" font-weight="700">제품 출시</text>
+    <text x="188" y="332" class="cardTitle">차세대 AI 기기가 기업 시장에 공식 출시</text>
+    <text x="188" y="353" class="text">신제품은 온디바이스 처리와 클라우드 연동 기능을 강화했다.</text>
+    <text x="188" y="375" class="small">Tech Daily · 2026.12.27 09:40</text>
+    <circle cx="760" cy="318" r="14" fill="#F9FAFB" stroke="#EAECF0"/>
+    <path d="M755 311h10v14l-5-3-5 3z" fill="none" stroke="#98A2B3" stroke-width="1.5"/>
+
+    <!-- Card 2 -->
+    <rect x="52" y="400" width="738" height="112" rx="10" fill="#FFFFFF" stroke="#EAECF0"/>
+    <rect x="68" y="416" width="104" height="80" rx="8" fill="#DDF4EE"/>
+    <circle cx="120" cy="456" r="24" fill="#75CDBA"/>
+    <circle cx="120" cy="456" r="11" fill="#FFFFFF" opacity=".9"/>
+    <rect x="188" y="416" width="58" height="20" rx="10" fill="#ECFDF3"/>
+    <text x="217" y="430" text-anchor="middle" fill="#067647" font-family="Arial" font-size="10" font-weight="700">연구 주제</text>
+    <text x="188" y="454" class="cardTitle">저전력 반도체 신소재 연구 결과가 공개되다</text>
+    <text x="188" y="475" class="text">동일 성능 대비 전력 소비를 줄인 새로운 구조가 발표됐다.</text>
+    <text x="188" y="497" class="small">Science Wire · 2026.12.27 08:15</text>
+
+    <!-- Card 3 -->
+    <rect x="52" y="522" width="738" height="112" rx="10" fill="#FFFFFF" stroke="#EAECF0"/>
+    <rect x="68" y="538" width="104" height="80" rx="8" fill="#FEF0C7"/>
+    <rect x="89" y="555" width="58" height="46" rx="4" fill="#DCB75A"/>
+    <line x1="101" y1="567" x2="135" y2="567" stroke="#FFF" stroke-width="4"/>
+    <line x1="101" y1="579" x2="135" y2="579" stroke="#FFF" stroke-width="4"/>
+    <rect x="188" y="538" width="58" height="20" rx="10" fill="#FFFAEB"/>
+    <text x="217" y="552" text-anchor="middle" fill="#B54708" font-family="Arial" font-size="10" font-weight="700">특허</text>
+    <text x="188" y="576" class="cardTitle">차량 배터리 안전 기술 관련 특허 출원 공개</text>
+    <text x="188" y="597" class="text">열폭주를 조기에 감지하는 센서 및 제어 기술이 포함됐다.</text>
+    <text x="188" y="619" class="small">Patent Desk · 2026.12.27 07:30</text>
+
+    <!-- Card 4 -->
+    <rect x="52" y="644" width="738" height="112" rx="10" fill="#FFFFFF" stroke="#EAECF0"/>
+    <rect x="68" y="660" width="104" height="80" rx="8" fill="#FBE7F6"/>
+    <circle cx="120" cy="700" r="25" fill="#CE5FA8"/>
+    <rect x="188" y="660" width="58" height="20" rx="10" fill="#FDF2FA"/>
+    <text x="217" y="674" text-anchor="middle" fill="#C11574" font-family="Arial" font-size="10" font-weight="700">커뮤니티</text>
+    <text x="188" y="698" class="cardTitle">개발자들이 꼽은 올해 주목할 기술 트렌드</text>
+    <text x="188" y="719" class="text">실무자 의견과 커뮤니티 반응을 분석한 주요 키워드를 정리했다.</text>
+    <text x="188" y="741" class="small">Dev Community · 2026.12.26 23:50</text>
+  </g>
+
+  <!-- Sidebar -->
+  <rect x="810" y="278" width="270" height="478" rx="10" fill="#FFFFFF" stroke="#EAECF0"/>
+  <text x="830" y="306" class="title">인기 키워드</text>
+  <g font-family="Arial" font-size="11">
+    <rect x="830" y="324" width="86" height="28" rx="14" fill="#F2F4F7"/><text x="873" y="342" text-anchor="middle" fill="#344054"># 인공지능</text>
+    <rect x="922" y="324" width="92" height="28" rx="14" fill="#F2F4F7"/><text x="968" y="342" text-anchor="middle" fill="#344054"># 반도체</text>
+    <rect x="830" y="360" width="74" height="28" rx="14" fill="#F2F4F7"/><text x="867" y="378" text-anchor="middle" fill="#344054"># 배터리</text>
+    <rect x="910" y="360" width="104" height="28" rx="14" fill="#F2F4F7"/><text x="962" y="378" text-anchor="middle" fill="#344054"># 온디바이스</text>
+  </g>
+  <line x1="830" y1="408" x2="1060" y2="408" stroke="#EAECF0"/>
+  <text x="830" y="436" class="title">오늘의 주요 소식</text>
+  <circle cx="840" cy="461" r="4" fill="#155EEF"/><text x="852" y="465" class="text">글로벌 AI 제품 출시 일정 공개</text>
+  <circle cx="840" cy="493" r="4" fill="#155EEF"/><text x="852" y="497" class="text">차세대 배터리 특허 증가</text>
+  <circle cx="840" cy="525" r="4" fill="#155EEF"/><text x="852" y="529" class="text">산업용 연구 주제 확장</text>
+  <line x1="830" y1="550" x2="1060" y2="550" stroke="#EAECF0"/>
+  <text x="830" y="578" class="title">관심 주제 설정</text>
+  <rect x="830" y="594" width="210" height="34" rx="6" fill="#155EEF"/>
+  <text x="935" y="616" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="12" font-weight="700">관심 주제 편집</text>
+  <text x="830" y="650" class="small">선택한 주제와 키워드를 기준으로</text>
+  <text x="830" y="668" class="small">피드와 알림을 개인화합니다.</text>
+
+  <!-- Mobile frame -->
+  <rect x="1128" y="36" width="280" height="848" rx="18" fill="#FFFFFF" stroke="#D0D5DD"/>
+  <text x="1152" y="68" class="title">모바일 화면</text>
+  <rect x="1148" y="88" width="240" height="724" rx="28" fill="#F9FAFB" stroke="#EAECF0"/>
+
+  <!-- Mobile header -->
+  <rect x="1162" y="104" width="212" height="38" rx="8" fill="#FFFFFF"/>
+  <rect x="1174" y="114" width="82" height="18" rx="4" fill="#155EEF"/>
+  <text x="1215" y="127" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="10" font-weight="700">News Hub</text>
+  <circle cx="1350" cy="123" r="10" fill="#F2F4F7"/>
+
+  <!-- Mobile search -->
+  <rect x="1162" y="152" width="212" height="34" rx="17" fill="#FFFFFF" stroke="#D0D5DD"/>
+  <circle cx="1178" cy="169" r="5" fill="none" stroke="#98A2B3" stroke-width="1.5"/>
+  <text x="1192" y="173" class="small">검색어 입력</text>
+
+  <!-- Mobile tabs -->
+  <rect x="1162" y="196" width="212" height="38" rx="8" fill="#FFFFFF"/>
+  <rect x="1172" y="201" width="48" height="28" rx="14" fill="#155EEF"/>
+  <text x="1196" y="219" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="10" font-weight="700">전체</text>
+  <text x="1234" y="219" font-family="Arial" font-size="10" fill="#344054">뉴스</text>
+  <text x="1274" y="219" font-family="Arial" font-size="10" fill="#344054">특허</text>
+  <text x="1314" y="219" font-family="Arial" font-size="10" fill="#344054">기사</text>
+
+  <!-- Mobile cards -->
+  <text x="1162" y="262" class="title" font-size="14">오늘의 소식</text>
+  <g>
+    <rect x="1162" y="274" width="212" height="154" rx="10" fill="#FFFFFF" stroke="#EAECF0"/>
+    <rect x="1174" y="286" width="188" height="62" rx="8" fill="#D1E0FF"/>
+    <path d="M1198 336l26-27 22 24 18-15 22 18v12h-88z" fill="#84ADFF"/>
+    <rect x="1174" y="356" width="58" height="18" rx="9" fill="#EAF0FF"/>
+    <text x="1203" y="368" text-anchor="middle" fill="#155EEF" font-family="Arial" font-size="9" font-weight="700">제품 출시</text>
+    <text x="1174" y="390" fill="#182230" font-family="Arial" font-size="11" font-weight="700">차세대 AI 기기가 출시되다</text>
+    <text x="1174" y="407" class="small">Tech Daily · 09:40</text>
+
+    <rect x="1162" y="438" width="212" height="154" rx="10" fill="#FFFFFF" stroke="#EAECF0"/>
+    <rect x="1174" y="450" width="188" height="62" rx="8" fill="#DDF4EE"/>
+    <circle cx="1268" cy="481" r="25" fill="#75CDBA"/>
+    <rect x="1174" y="520" width="58" height="18" rx="9" fill="#ECFDF3"/>
+    <text x="1203" y="532" text-anchor="middle" fill="#067647" font-family="Arial" font-size="9" font-weight="700">연구 주제</text>
+    <text x="1174" y="554" fill="#182230" font-family="Arial" font-size="11" font-weight="700">저전력 반도체 연구 공개</text>
+    <text x="1174" y="571" class="small">Science Wire · 08:15</text>
+
+    <rect x="1162" y="602" width="212" height="154" rx="10" fill="#FFFFFF" stroke="#EAECF0"/>
+    <rect x="1174" y="614" width="188" height="62" rx="8" fill="#FEF0C7"/>
+    <rect x="1223" y="627" width="90" height="36" rx="5" fill="#DCB75A"/>
+    <rect x="1174" y="684" width="58" height="18" rx="9" fill="#FFFAEB"/>
+    <text x="1203" y="696" text-anchor="middle" fill="#B54708" font-family="Arial" font-size="9" font-weight="700">특허</text>
+    <text x="1174" y="718" fill="#182230" font-family="Arial" font-size="11" font-weight="700">배터리 안전 기술 특허 공개</text>
+    <text x="1174" y="735" class="small">Patent Desk · 07:30</text>
+  </g>
+
+  <!-- Bottom navigation -->
+  <rect x="1148" y="766" width="240" height="46" rx="18" fill="#FFFFFF" stroke="#EAECF0"/>
+  <circle cx="1192" cy="788" r="6" fill="#155EEF"/><text x="1192" y="807" text-anchor="middle" font-family="Arial" font-size="9" fill="#155EEF">피드</text>
+  <circle cx="1268" cy="788" r="6" fill="#98A2B3"/><text x="1268" y="807" text-anchor="middle" font-family="Arial" font-size="9" fill="#667085">검색</text>
+  <circle cx="1344" cy="788" r="6" fill="#98A2B3"/><text x="1344" y="807" text-anchor="middle" font-family="Arial" font-size="9" fill="#667085">저장</text>
+
+  <!-- Footer labels -->
+  <text x="110" y="876" class="small">실제 개발 전 화면 구조와 정보 우선순위를 검토하기 위한 샘플 와이어프레임</text>
+  <text x="1148" y="876" class="small">모바일 우선 피드 화면 예시</text>
+</svg>
