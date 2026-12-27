@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:27:10.122861+00:00",
+  "updatedAt": "2026-12-27T07:39:25.808561+00:00",
   "items": [
     {
       "id": "sample-product-ai",
@@ -212,6 +212,17 @@
       "source": "Google News - 특허",
       "publishedAt": "2026-12-26T19:29:21+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SjQxb1FyTGlycm1jUEpkUjg5S0UxRjVzVVVVU0xPYjJpZ3F3aTBab2lpcEJ5UnhxRXk5amZZN2ZTbGphQmFYV241YVVfd0dCY0E3ZWRNNHVScTlrRlE?oc=5",
+      "coverType": "patent",
+      "tags": []
+    },
+    {
+      "id": "096bf5a4475224af57f68aeec5b17ef7b2ed7d8c",
+      "category": "특허",
+      "title": "현대차, 내연기관 수명 연장의 단초 '신규 점화 플러그' 특허 출원 - 다나와 자동차",
+      "summary": "현대차, 내연기관 수명 연장의 단초 '신규 점화 플러그' 특허 출원 다나와 자동차",
+      "source": "Google News - 특허",
+      "publishedAt": "2026-12-26T15:38:22+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYRlRQWGh0UTZrZmIwcUVZQi1TUnFvNjAycThjS1Y4MUVFNEJYaXVWNURWNVY5MXR3M0wzWThzQjl0QV9wX19MNjJIc0JFY3NHT1FQd0xuQ2pJV0tWRUE?oc=5",
       "coverType": "patent",
       "tags": []
     },
@@ -1324,17 +1335,6 @@
       "publishedAt": "2026-12-23T04:29:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BUjhyUkhpN2RSM19yeV9aM2otMWtDZEtqTzdOZzNydi1SWFBLRDkycXJKT3pnSUI4SENlNTQ5SF9QVzY0SHBRaDlUUHBEcG9sNmN5blZtTTVHOHJW?oc=5",
       "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "e95739d00f2008e379d450dec49feee08914c966",
-      "category": "특허",
-      "title": "바디프랜드, 치료보조기기 특허출원 1위 유지 - 뉴스핌",
-      "summary": "바디프랜드, 치료보조기기 특허출원 1위 유지 뉴스핌",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-23T03:13:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IWmdtZmR5VlIyTXpOYzhaMW9nNExUZEsweld1MnpvNFYxeUFVTGJVUXVWMmh5TXVVejRmTXpUNkQtWDN0blNHUWJTa2tkYW9CNXlFVmlNS3BVU3J2?oc=5",
-      "coverType": "patent",
       "tags": []
     }
   ]
