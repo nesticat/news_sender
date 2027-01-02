@@ -1,168 +1,509 @@
 {
-  "updatedAt": "2027-01-01T23:28:11.555014+00:00",
+  "updatedAt": "2027-01-02T05:16:15.589823+00:00",
   "items": [
     {
-      "id": "01f9d3b723d6b20b3eb0c6d56955d93968ede876",
+      "id": "79c299238e350f9e45fc22cb4ab7c5f1ad5e7bc4",
       "category": "뉴스",
-      "title": "[속보] 이스라엘군 \"美와 대이란 연합작전…핵프로그램 저지 목적\"",
-      "summary": "(",
+      "title": "[美 이란공격 재개] 이란, 중동 곳곳에 대대적 보복…8개월여만 전면 확전",
+      "summary": "(카이로=연합뉴스) 김상훈 특파원 = 미국과 이스라엘의 대규모 공습 재개 직후 이란이 이스라엘은 물론 걸프 지역 등 중동 내 주변국들을 향해 대...",
       "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:23:59+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102017300099",
+      "publishedAt": "2027-01-02T05:08:48+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102046300079",
       "coverType": "news",
       "tags": []
     },
     {
-      "id": "01e529b891bad9dac350ae5c6a763a9d8427d904",
+      "id": "775669d6973f2322abe10ae5e2828d3a8c747fe9",
       "category": "뉴스",
-      "title": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
-      "summary": "(",
+      "title": "與 \"청해부대, 우리 상선 보호 역할…호르무즈 진출 전혀 아냐\"",
+      "summary": "(서울=연합뉴스) 김정진 기자 = 더불어민주당은 2일 미국의 이란 공습 재개를 계기로 진보 진영 일각에서 청해부대 '우회 파병' 비판이 다시 나...",
       "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:22:40+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102017100071",
+      "publishedAt": "2027-01-02T05:06:32+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102046400001",
       "coverType": "news",
       "tags": []
     },
     {
-      "id": "e70a4169ca0e28fb9e114891d6f8050a98a41aca",
+      "id": "f76bc29a7222a73fc61e353f1aa14f391deaef1c",
       "category": "뉴스",
-      "title": "美공습 재개 후 테헤란·핵시설 위치 이스파한 등 수차례 폭발음",
-      "summary": "(서울=연합뉴스) 오수진 기자 = 미국이 1일(현지시간) 이란 공습을 전면 재개한 가운데 이란 수도 테헤란과 일부 핵시설이 위치한 이스파한 등 ...",
+      "title": "[美 이란공격 재개] 정부 \"평화 회복 희망…우려 갖고 예의주시\"",
+      "summary": "(서울=연합뉴스) 김지헌 기자 = 정부는 미국의 이란 공격 재개와 관련해 \"역내 평화와 안정이 조속히 회복되기를 희망한다\"는 입장을 2일 밝혔다...",
       "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:21:49+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102016500009",
+      "publishedAt": "2027-01-02T05:00:55+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102046500504",
       "coverType": "news",
       "tags": []
     },
     {
-      "id": "7e5cba4a27e83362a374406dc8e6721eb669a8d1",
+      "id": "ed02cc523597f778adb94dd2600a70a6f0f84cfd",
       "category": "뉴스",
-      "title": "[속보] 트럼프 \"현대전 유례 찾기 힘든 규모로 이란 타격\"",
-      "summary": "(",
+      "title": "[美 이란공격 재개] 日총리 \"사태 조기 진정 중요…추이 주시\"",
+      "summary": "(도쿄=연합뉴스) 조성미 특파원 = 다카이치 사나에 일본 총리는 미국과 이스라엘이 2일(현지시간) 이란에 대한 대규모 군사작전을 재개한 데 대해...",
       "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:19:58+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102016700071",
+      "publishedAt": "2027-01-02T04:55:25+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102046200073",
       "coverType": "news",
       "tags": []
     },
     {
-      "id": "8020330ff7e9f2c39b52b7b3da1b9a0f580665cd",
-      "category": "뉴스",
-      "title": "[속보] \"이스라엘, 이란 최고지도자 암살 시도\"",
-      "summary": "(",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:18:43+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102016400071",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "707e73479e67d7be123d8f25753af533dc89c324",
-      "category": "뉴스",
-      "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
-      "summary": "(인천=연합뉴스) 김상연 기자 = 술을 마신 채로 차량을 몰다가 시내버스를 추돌해 동승자를 숨지게 한 20대 남성이 경찰에 붙잡혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:15:04+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102016000065",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "637938a3a61b1220d76ff80a863058ba8d487105",
-      "category": "뉴스",
-      "title": "'2027 함양 방문의 해' 첫 포문…고종시 곶감축제 8일 개막",
-      "summary": "(함양=연합뉴스) 박정헌 기자 = 경남 함양군이 오는 8일부터 10일까지 사흘간 상림공원 고운광장 일원에서 '제11회 지리산 함양고종시 곶감축제...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:15:00+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261231117300052",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "d11b6207125d12172c67889591d007f1337e21a4",
-      "category": "뉴스",
-      "title": "[속보] \"이란군, 표적들 공격 중\"",
-      "summary": "(",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:14:30+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102016200009",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "d5886853e6f525d7a8d70ddc6b3822c72bf2bf60",
-      "category": "뉴스",
-      "title": "부산 금정구에 눈…\"범어사 순환로 입구 통제\"",
-      "summary": "(부산=연합뉴스) 김선호 기자 = 2일 오전 부산 금정구 일대에 많은 눈이 내려 범어사 순환도로가 통제됐다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:14:14+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102015900051",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "805b011d23a54e0a2f93e028897cc166b9b7fbbf",
-      "category": "뉴스",
-      "title": "[속보] 美고위당국자 \"미·이스라엘, 이란 합동 공습 재개\"",
-      "summary": "(",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:13:25+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102015800071",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "82362ad340162ebbeea08d40006774f0d8eb04b1",
-      "category": "뉴스",
-      "title": "의령군, 월 10만원 '튼튼수당' 한 자녀 가정까지 확대",
-      "summary": "(의령=연합뉴스) 박영민 기자 = 경남 의령군은 올해부터 월 10만원의 '튼튼수당' 지급 대상을 한 자녀 가정까지 확대한다고 2일 밝혔다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:11:00+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261231109600052",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "c20e25679d3e724e60233decf2489fa404583b8b",
-      "category": "뉴스",
-      "title": "새해에도 뜨거운 엄지성, 리그 8호 골＋5경기 연속 공격포인트",
-      "summary": "(서울=연합뉴스) 배진남 기자 = 잉글랜드 프로축구 챔피언십(2부)에서 활약하는 엄지성(24·스완지 시티)이 새해 첫 경기에서도 득점포를 가동하...",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:08:08+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102014700007",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "7ecac982f37e3b7ad93d0f9c5ca50d6de826e736",
-      "category": "뉴스",
-      "title": "새해 경남 18개 시군 전역에 생리대 무료 지급기 설치한다",
-      "summary": "(창원=연합뉴스) 김선경 기자 = 올해 경남 18개 시군 전역에 생리대를 무료로 꺼내 쓸 수 있는 지급기가 설치된다.",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:05:00+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20261230084500052",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "396afc5532c260a11e5ba4ab7e5e8923ecb2750a",
-      "category": "뉴스",
-      "title": "[속보] 이스라엘 전역에 이란 보복 대비 경보 사이렌",
-      "summary": "(",
-      "source": "연합뉴스 - 최신뉴스",
-      "publishedAt": "2027-01-01T23:04:29+00:00",
-      "url": "https://www.yna.co.kr/view/AKR20270102014800009",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "d8c34e31dc3b5cc2cdf007c82e415b1bc8d11a42",
+      "id": "e59bf0e289c7385df7aa62cef57e407a87e5a877",
       "category": "IT·개발",
-      "title": "Vim 결함, Linux·macOS에서 파일 열면 명령 실행 가능",
-      "summary": "Vim modeline이 터미널 키 코드를 조작해 파일 열람만으로 임의 명령을 실행할 수 있는 취약점이 CVE-2026-160591로 공개됐고 v9.2.1608에서 수정됐다. Vim의 modeline이 터미널 키 코드를 설정할 수 있게 해, 터미널이 자동으로 보내는 커서 위치 응답 등을 키 입력으로 위조해 파일 열람만으로…",
+      "title": "취소된 StarCraft: Ghost, 2004년 Xbox 빌드로 풀게임 복원",
+      "summary": "2004년 Xbox 빌드 에셋으로 원본 7개 레벨을 재현하고, AI 도움으로 소실된 미션을 재구성해 취소작 StarCraft: Ghost를 끝까지 플레이 가능하게 복원했다. 2004년 5월 8일자 Xbox 빌드에서 언팩한 Blizzard와 Nihilistic의 취소작 StarCraft: Ghost를 끝까지 플레이 가능하도…",
       "source": "News Lou2",
-      "publishedAt": "2027-01-01T22:52:46+00:00",
-      "url": "https://news.lou2.kr/news/33523",
+      "publishedAt": "2027-01-02T04:50:25+00:00",
+      "url": "https://news.lou2.kr/news/33544",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "18b846fe44f6d99689001bf17667fcbb4922d60f",
+      "category": "뉴스",
+      "title": "[美 이란공격 재개] 이란, 유엔 안보리 긴급회의 소집 요청",
+      "summary": "(서울=연합뉴스) 강훈상 기자 = 이란이 미국과 이스라엘의 공습 재개에 대응해 유엔 안전보장이사회(안보리) 긴급회의 소집을 요청했다고 이란 국영...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:50:20+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102046100009",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "53750eb7bf1af4a2ce8148aa5eb0b2f21b10a400",
+      "category": "뉴스",
+      "title": "[美 이란공격 재개] 이란 적신월사 \"27개주 이상 피격…주거지역도\"",
+      "summary": "(서울=연합뉴스) 곽민서 기자 = 미국과 이스라엘이 대(對)이란 공습을 재개하면서 이란의 31개 주 가운데 최소 27개 주가 공격 대상이 된 것...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:47:27+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102045900009",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "7f3abee5847b23861a9e20945c823d4627471d03",
+      "category": "뉴스",
+      "title": "정장 한 벌에 팔린 사이 영…MLB 황당 트레이드 사례들",
+      "summary": "(서울=연합뉴스) 이대호 기자 = 미국프로야구 메이저리그(MLB) 역사에는 돈이나 선수 대신 정장 한 벌, 저녁 식사, 살아있는 칠면조가 오간 ...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:46:13+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102045400007",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "42218e7b3f49899c9af31ea3ae0d19ecc161354f",
+      "category": "뉴스",
+      "title": "[美 이란공격 재개] 중동 하늘길 또 마비…두바이 국제공항 지연·결항 속출",
+      "summary": "(이스탄불=연합뉴스) 류미나 특파원 = 미국과 이스라엘이 2일(현지시간) 이란을 다시 공격하면서 역내 환승 허브인 아랍에미리트(UAE) 두바이 ...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:42:59+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102044000108",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "13ae535f5180b82e12ad772a6c549f103085042a",
+      "category": "뉴스",
+      "title": "라미레스 KB 감독 \"보이, 아직 출전 불가…완벽하게 돌아오도록\"",
+      "summary": "(수원=연합뉴스) 하남직 기자 = 허리 통증을 앓는 프로배구 남자부 KB손해보험 아시아쿼터 보이 아라네즈 아라비(23·등록명 보이)가 당분간 코...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:42:47+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102045300007",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "13c1c0f9d2b829893ac9cea7b8b2b0f2f036dcb9",
+      "category": "IT·개발",
+      "title": "Show HN: OoOpsie - CPU의 비순차 실행을 시각화하는 시뮬레이터",
+      "summary": "OoOpsie는 실제 기계어를 명령어 단위로 시뮬레이션 해 CPU가 프로그램에 적힌 순서와 다르게 명령어를 실행하는 과정을 보여주는 웹 도구 CPU 내부에서 명령어가 이동하는 모습을 3D와 평면도로 보고, 하단 파이프라인 화면에서 각 명령어의 실행 과정을 추적할 수 있음 서로 다른 CPU를 나란히 비교 하며 같은 코드라도…",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-02T04:32:34+00:00",
+      "url": "https://news.hada.io/topic?id=40175&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "9b34a72c4ec457928cfc38118fe1d71d8a3364cc",
+      "category": "뉴스",
+      "title": "美 이란 공격 재개에 시민단체 \"국제법 유린한 명백한 침략행위\"",
+      "summary": "(서울=연합뉴스) 김유향 기자 = 시민단체 자주통일평화연대가 2일 미국이 이란에 군사 공격을 재개한 데 대해 \"국제법과 유엔헌장을 정면으로 유린...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:26:51+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102043800004",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "2a38b41e995e72f45ff46cd22677f773c8386653",
+      "category": "뉴스",
+      "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
+      "summary": "(서울=연합뉴스) 조윤희 기자 = 배우 박보영(36)과 공명(32)이 교제 중이다.",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:26:40+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102043000005",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "e6aeb8536bffe4fe32cae029dffb13539f9d5ab7",
+      "category": "뉴스",
+      "title": "[美 이란공격 재개] 주이스라엘 中대사관, 국민에 안전조치 당부",
+      "summary": "(서울=연합뉴스) 이상현 기자 = 미국과 이스라엘이 2일(현지시간) 이란을 겨냥한 대규모 군사작전을 재개한 가운데 주이스라엘 중국대사관이 현지 ...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:22:24+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102043600009",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "f401076e34b18f6b11e8bcf1e47174d60793c3df",
+      "category": "뉴스",
+      "title": "[美 이란공격 재개] 이스라엘 국방 \"대화의 시간 끝나…수개월간 공습 준비\"",
+      "summary": "(카이로=연합뉴스) 김상훈 특파원 = 이스라엘 국방 수뇌부가 미국과 함께 대이란 공격을 재개한 것은 외교적 노력이 소진된 데 따른 불가피한 조치...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:17:01+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102041800079",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "88676ae706e0a8f90a0d39b8ed766f6723866ef6",
+      "category": "뉴스",
+      "title": "[美 이란공격 재개] 이란, 거의 전면적 인터넷 차단…영공도 폐쇄",
+      "summary": "(요하네스버그=연합뉴스) 나확진 특파원 = 미국과 이스라엘이 이란을 다시 공격한 직후 이란 전역에서 거의 인터넷이 차단됐다고 인터넷 모니터링 단...",
+      "source": "연합뉴스 - 최신뉴스",
+      "publishedAt": "2027-01-02T04:15:59+00:00",
+      "url": "https://www.yna.co.kr/view/AKR20270102043300099",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "1512dc6c953cb548f052bf5948e1b4fee2b85428",
+      "category": "IT·개발",
+      "title": "스튜어트 브랜드 별세",
+      "summary": "원문에 접근할 수 없어 제목만 옮겼습니다.",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T03:46:57+00:00",
+      "url": "https://news.lou2.kr/news/33543",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "f267ccaaccd17f98b40dd5f038976c234b1f3404",
+      "category": "뉴스",
+      "title": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say - CNN",
+      "summary": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say CNN",
+      "source": "CNN - Google News",
+      "publishedAt": "2027-01-02T03:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "b6ae8ec3a0dedf8ac243a82bf2109f69be006721",
+      "category": "연구 주제",
+      "title": "이번 협력은 학생들의 실질적인 과학 연구를 장려합니다. - Vietnam.vn",
+      "summary": "이번 협력은 학생들의 실질적인 과학 연구를 장려합니다. Vietnam.vn",
+      "source": "Google News - 연구",
+      "publishedAt": "2027-01-02T02:41:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkFESVF2bGVka2tORU03Rko4ZlloUWU2NW95dWk5OFh5Uk92R2M5ZE1TUDhwaGEyWmpYRFRzNkVjUGJjYkpPYnZtU0VqdDBoZFBGdGpOWTZ5M3I3SXY2OFZFYWtBeUR2cGtBQ1Zvd2ZoVEltM0szM2o0YUFpTm9hNmt0RWd3cU5YLUdNNWpacw?oc=5",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "78ad6a6a662e58f865d85379f75e4ef36834f2ea",
+      "category": "IT·개발",
+      "title": "통제 불능인 건 AI가 아니라 AI 기업의 CEO들이다",
+      "summary": "소셜 미디어 추천 알고리즘도 AI 인데, 미래의 AI 재앙에 논의가 쏠리면서 이미 벌어진 피해는 뒷전으로 밀림 필리핀 전 대통령의 국제형사재판에서 Facebook을 통한 선전이 ‘마약과의 전쟁’에 대한 대중의 지지를 부풀리고 비판을 잠재웠다는 증언 이 나옴 반면 Cambridge Analytica 스캔들 당시 9개국 의회…",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-02T02:33:18+00:00",
+      "url": "https://news.hada.io/topic?id=40173&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "3915663d0fb4c156f5597a33e413a65a19f51a8a",
+      "category": "제품 출시",
+      "title": "2027년에 기대되는 기기들 - Vietnam.vn",
+      "summary": "2027년에 기대되는 기기들 Vietnam.vn",
+      "source": "Google News - 제품 출시",
+      "publishedAt": "2027-01-02T02:25:55+00:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTUgzdlpiSWJaS2x5OEFfZXQ4M3NJeUdrdW5GSERlRGd5RndKMnFMOXJ2NXN1VHQ1VURlaEliOWpiang4WjYwclJ6bTZtNUhsV3VyTWdrSWcyaHNxTWZjOTFLeEFabjI2V1Y4aFFacUI1ZnRtUXdhOA?oc=5",
+      "coverType": "product",
+      "tags": []
+    },
+    {
+      "id": "94f6748cbe851a3b2e488289605abdea8219623a",
+      "category": "IT·개발",
+      "title": "2026년 LLM 결산: 도구를 루프에서 돌리는 에이전트의 해",
+      "summary": "2026년 LLM은 도구를 루프에서 활용해 목표를 이루는 코딩 에이전트로 실용화되며 소프트웨어 개발 방식을 근본적으로 바꿨다. Simon Willison은 2026년을 '도구를 루프로 사용하는 에이전트'의 해로 정리하며, 2025년 11월 GPT-5.1과 Claude Opus 4.5를 시작으로 에이전트, 목표 지향형, 상…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T02:25:18+00:00",
+      "url": "https://news.lou2.kr/news/33542",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "f16110262d672fa7a0ed15222c228a06b9f3a62b",
+      "category": "IT·개발",
+      "title": "ABForge: LLM의 ablation 실험 설계 능력을 높이는 post-training 프레임워크",
+      "summary": "ABForge는 논문 기반 audit loop로 추론 궤적을 합성해 Qwen-3-8B를 학습시킨 결과, ablation 목표 식별과 실험 합성 성능이 크게 향상됐다. 논문에서 누락된 baseline과 protocol을 복원해 ablation specification을 재구성하고, generator와 auditor로 구성된…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T02:08:38+00:00",
+      "url": "https://news.lou2.kr/news/33541",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "e18868a1ab1399de09cc7d666ee9cfcfa23024e5",
+      "category": "IT·개발",
+      "title": "이란 공습 전 Polymarket 신규 계정 174개, 평소의 18.6배 베팅",
+      "summary": "이란 공습 16시간 전부터 Polymarket 신규 계정의 NO 베팅이 급증했고, X 확산 후 카피캣을 제외해도 유의미한 선행 패턴이 남았다. 2027년 1월 1일 이란 공습 보도 전 Polymarket에서 신규 NO 베팅 계정이 급증했다는 온체인 분석이다. 전체 신규 계정 중 126개는 Zzz1618의 거래가 X에 확산…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T02:07:12+00:00",
+      "url": "https://news.lou2.kr/news/33540",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "565e20cba24bfca5dfddf0d02028f8e8cdb2c483",
+      "category": "IT·개발",
+      "title": "NerfCheck: Gemini 4 Neon 성능 저하 이상 신호 지속 포착",
+      "summary": "NerfCheck는 Gemini 4 Neon이 24시간 기준 5.0배 급증한 너프 상태라며 개발자 신고 기반 실시간 탐지를 내세웠다. NerfCheck는 실시간 개발자 신고와 투표를 집계해 AI 모델의 이상 징후를 탐지하는 서비스로, Gemini 4 Neon이 24시간 동안 기준치의 5.0배 급증하며 지속적인 너프 상태에…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T01:54:58+00:00",
+      "url": "https://news.lou2.kr/news/33539",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "01204bf19a4374fbc8842dd8b9af021a499e6a8a",
+      "category": "뉴스",
+      "title": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days - CNN",
+      "summary": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days CNN",
+      "source": "CNN - Google News",
+      "publishedAt": "2027-01-02T01:49:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0xQcWhUVTRqUF9hRkctR3U0N2J0Y0twZ2xJNUtJb1lRZzBwck4yZ1oxdXFhYnBUTG4yaFBpbndjdmU2TFljOWhuX2liZVZCc05FQ1RKcGpOSjF2dkVPeC1SUjhPcDlwcW1TZk5WeENNUnE2N3hQajltZWRwdw?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "bfbca731795bddea4c8d111139d64233b50e421c",
+      "category": "IT·개발",
+      "title": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+      "summary": "2026년 들어 AI 코딩 에이전트 는 대체할 수 없는 핵심 업무 인프라로 자리 잡았고 앞으로도 중요성이 더 커질 전망 최근 Anthropic의 평판이 추락하면서 핵심 업무에서 한 업체에만 의존하는 게 얼마나 위험한지 새삼 실감함 몇 주마다 더 뛰어난 모델이 나오고, 가중치 공개 모델을 금지하자는 논의도 있는 데다 거품이…",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-02T01:31:59+00:00",
+      "url": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "6fd1ef69dfafeac10daaa3a5742e67e99f6bd18c",
+      "category": "IT·개발",
+      "title": "OpenAudible, 개발 및 판매 중단 발표",
+      "summary": "OpenAudible가 2026년 12월 31일자로 종료되며 다운로드와 신규 구매가 중단된다. OpenAudible 팀은 2026년 12월 31일부터 OpenAudible 판매와 개발을 중단한다고 발표했다. 공개 다운로드가 중단되고 신규 라이선스 및 업그레이드 구매가 불가능해졌다. 기존 라이선스 사본은 계속 사용할 수 있…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T01:30:51+00:00",
+      "url": "https://news.lou2.kr/news/33538",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "b61c964d1a69c603fde6b7737e7a7d77fbdc9b3a",
+      "category": "IT·개발",
+      "title": "OpenAI, Grand Riemann Hypothesis 증명 주장",
+      "summary": "OpenAI는 39편 원고가 Grand Riemann Hypothesis를 증명한다고 주장했지만 오류 가능성도 경고했다. OpenAI는 12월 31일자 원고 39편이 수체 위 일반선형군의 단위 첨점 표현에 대한 Grand Riemann Hypothesis를 증명한다고 주장했다. 다만 일부 비형식화 결과가 오류를 포함할 수…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T01:28:34+00:00",
+      "url": "https://news.lou2.kr/news/33537",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "cb0d1af12820ab354cf92728b9b051d9f2105151",
+      "category": "IT·개발",
+      "title": "SpaceXSI 약관의 광범위한 콘텐츠 권리, Reddit서 논란",
+      "summary": "SpaceXSI 약관이 사용자 콘텐츠에 대한 영구적·양도 가능 권리를 요구해 Grok과 Gemini를 둘러싼 개인정보 논란이 재점화됐다. r/GeminiAI의 한 게시물은 SpaceXSI의 이용약관에서 사용자가 제공한 콘텐츠에 대해 철회 불가하고 영구적이며 전 세계적으로 양도 가능한 사용권을 부여한다고 지적하며 논란을 소…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T01:28:18+00:00",
+      "url": "https://news.lou2.kr/news/33534",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "b10e77121521771fd5ec7d16bb464d34998a6282",
+      "category": "IT·개발",
+      "title": "중국 AI 모델과 Anthropic, 개인정보 기준 왜 다를까",
+      "summary": "DeepSeek에 제기됐던 개인정보 우려가 Anthropic에는 느슨하게 적용되는 기준에 대한 의문이 제기됐다. DeepSeek 출시 당시 중국 AI 기업의 개인정보 수집에 대한 우려가 컸던 반면, Anthropic에도 비슷한 우려가 제기되자 같은 기준이 적용되지 않는다는 의문이 제기됐다. 글쓴이는 미국 기업인지 중국 기…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T01:28:03+00:00",
+      "url": "https://news.lou2.kr/news/33533",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "aab319c0b69cdd5d086958b141a7843dc68bf871",
+      "category": "IT·개발",
+      "title": "MERN stack 실전 프로젝트 추천 구합니다",
+      "summary": "부트캠프 수료 후 실전 경험이 부족하다고 느끼는 전환 개발자가 JavaScript 기반 MERN stack 프로젝트 추천을 요청했다. 보험 에이전트로 9년 이상 일한 뒤 IT 업계로 전환 중인 개발자가 MERN stack 부트캠프 수료 후 실제 업무에 도움이 되는 프로젝트 추천을 구했다. 부트캠프가 인터뷰에 도움이 되는 …",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T01:27:27+00:00",
+      "url": "https://news.lou2.kr/news/33532",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "eac43072dada94cd1976772188d3c594cf56cc67",
+      "category": "IT·개발",
+      "title": "Node.js로 만든 OTP 서버 Latchcode: SQLite 내장과 자동 폴백 지원",
+      "summary": "Latchcode는 WhatsApp API, SMS, 이메일을 자동 폴백으로 제공하는 Node.js 기반 셀프호스팅 OTP 서버다. Latchcode는 Node.js로 만든 셀프호스팅 로그인 코드 서버로, 내장 SQLite와 네이티브 TypeScript, 런타임 의존성 1개를 특징으로 한다. 공식 WhatsApp API,…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T01:27:13+00:00",
+      "url": "https://news.lou2.kr/news/33531",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "8319be02bf2333ca22bb4b562c546cae0587e4af",
+      "category": "IT·개발",
+      "title": "r/Python 주간 리소스 요청·공유 스레드 운영",
+      "summary": "Python 커뮤니티가 학습 자료를 요청·공유·리뷰하는 주간 스레드를 운영한다. r/Python 커뮤니티에서 Python 학습 리소스를 요청하고 공유하기 위한 주간 데일리 스레드를 운영한다. 사용자는 특정 주제에 대한 자료를 요청하거나, 발견한 책·영상·글 같은 유용한 리소스를 공유하고 리뷰할 수 있다. 공유 시에는 리소…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T01:25:53+00:00",
+      "url": "https://news.lou2.kr/news/33530",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "68446f57058db0f45cea5be046af310150319bfc",
+      "category": "IT·개발",
+      "title": "r/golang Who's Hiring 정기 스레드 게시 규칙",
+      "summary": "r/golang의 월간 구인 스레드 규칙으로, 구직자와 고용주의 댓글 작성 방식을 정했다. r/golang에 매월 반복되는 'Who's Hiring' 스레드의 게시 규칙을 안내한다. 구직자는 최상위 댓글을 작성하지 않고 고용주 댓글에 답글로 질문할 수 있으며, 메타 논의는 지정 댓글에서만 이뤄져야 한다. 고용주는 직접 채…",
+      "source": "News Lou2",
+      "publishedAt": "2027-01-02T01:25:38+00:00",
+      "url": "https://news.lou2.kr/news/33529",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "2e8ec98d94e598369f1b8b6ea759526be141bd91",
+      "category": "연구 주제",
+      "title": "기능획득 연구 금지 美 정책 시행…기관 이행 시한 1월 16일 - 사이언스모니터",
+      "summary": "기능획득 연구 금지 美 정책 시행…기관 이행 시한 1월 16일 사이언스모니터",
+      "source": "Google News - 연구",
+      "publishedAt": "2027-01-02T01:06:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qVXc2YWhXMTFsSlpwRWIyQXFSU0tMUDMxVkpvQzF1YlhNUVZudU84d29hSFR1X2tGRFhweUVScm1FckYwTFpjWEZDc19aeG1xYXBrMXMwSS1tWG9RQ2pKX2JzRUFDdlluMGJnMGlfOGVPS2oyRHFTQnoxVnM?oc=5",
+      "coverType": "research",
+      "tags": []
+    },
+    {
+      "id": "12b66219fb84efdc143298405fdefaae644e4d92",
+      "category": "IT·개발",
+      "title": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "summary": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-02T00:31:20+00:00",
+      "url": "https://news.hada.io/topic?id=40169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "55810dd8a16e95665d113c99489517a4749d57d7",
+      "category": "IT·개발",
+      "title": "Lynxtron - Electron의 API와 Lynx를 결합한 데스크톱 앱 프레임워크",
+      "summary": "앱마다 Chromium을 함께 배포하는 대신 Lynx로 화면을 그리고 Node.js로 데스크톱 기능을 구현 하는 오픈소스 프레임워크 중국판 TikTok인 Douyin의 Windows 앱에서 Electron과 비교한 결과, 실행 후 첫 영상이 재생되기까지 걸린 시간이 6.4초에서 3.6초로 44% 단축 됨 별도의 Hello…",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-02T00:30:02+00:00",
+      "url": "https://news.hada.io/topic?id=40168&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "80399f505e2b49df5c81fe10ccab4f2641d1a15f",
+      "category": "뉴스",
+      "title": "Inside the Cuban military drone facility hit by US airstrikes - CNN",
+      "summary": "Inside the Cuban military drone facility hit by US airstrikes CNN",
+      "source": "CNN - Google News",
+      "publishedAt": "2027-01-02T00:27:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRUxTdGpLOXlRTUdYZUltWEp5SmhBNFJGbFI4Q1lOZndKanFOcXBiaXdJa3RSQnRoVmRQQVdySU56RU1qX0VRc1Q0NDdldGw4LXdtTnFnLU9pUXM4M2ozcDJVWE9XTnRseWlGNmx6Mkh5YjdFZGpjTEsydURfSW9Bbml3N3ViblpWZld3ZldUNC1RejdoYnc0?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "13eea56d85e7522ab2c2df498fc08c6a14f45fcd",
+      "category": "IT·개발",
+      "title": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+      "summary": "NVIDIA가 공개한 40억 파라미터 언어 모델로, 하나의 모델에서 요청마다 연산량과 정확도의 균형을 조절 가능 간단한 질문은 적은 연산으로 처리하고, 수학이나 코딩처럼 복잡한 문제에는 더 많은 연산을 할당하는 방식 다음 토큰을 생성하기 전에 같은 신경망의 일부를 1~4회 반복 실행 하며, 모델 크기를 늘리지 않고도 추론…",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-02T00:20:02+00:00",
+      "url": "https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "6ac050035e2a9d40e313f34cb5e499ac467946b4",
+      "category": "IT·개발",
+      "title": "100만 원짜리 영수증 사진기를 3만 원짜리 중고 프린터로 만들기",
+      "summary": "동아리 부스나 모임에서 쓸 영수증 사진기가 100만 원이나 하길래, 당근에서 3만 원에 구입한 엡손 감열식 영수증 프린터 로 직접 제작한 과정 일반 드라이버로 출력하니 사진이 모자이크처럼 나와, 검은 점의 분포로 명암을 표현하는 디더링(Dithering) 알고리즘을 비교하고 ESC/POS 명령으로 512도트의 점 배열을 …",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-02T00:10:02+00:00",
+      "url": "https://news.hada.io/topic?id=40166&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "f7b62834fc40bac6adb46c9537bb6f86faa2dd50",
+      "category": "IT·개발",
+      "title": "AI 에이전트는 환각을 일으키지 않는다",
+      "summary": "LLM이 한 번에 내놓은 답에서는 오류로 남을 환각도 에이전트가 도구로 검증하며 재시도할 때는 답을 찾기 위한 가설 이 될 수 있음 처음 보는 프로그래밍 언어 의 컴파일러 바이너리만 받은 에이전트 가 약 5분 만에 예제 프로그램과 문서 초안을 작성함 에이전트는 기존 언어 지식으로 콜백 바인딩 문법을 추측하고 컴파일러의 오…",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-02T00:02:06+00:00",
+      "url": "https://news.hada.io/topic?id=40165&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "0572c62e17426953fe80b3ac5a72695013e39c24",
+      "category": "IT·개발",
+      "title": "DialKit - 웹 앱에서 디자인과 애니메이션을 실시간으로 조절하고 코드에 저장하는 도구",
+      "summary": "실행 중인 웹 앱 위에 디자인 편집 패널 을 띄워 여백, 색상, 그라데이션, 모서리 모양, 애니메이션 등을 실시간으로 조절하는 오픈소스 라이브러리 컴포넌트에 radius: [24, 0, 64] 처럼 선언하면 초깃값 24에서 시작해 카드 모서리의 둥근 정도를 0부터 64까지 조절하는 슬라이더가 자동 생성됨 여러 디자인 시안…",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-02T00:00:02+00:00",
+      "url": "https://news.hada.io/topic?id=40164&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "bf8077647729212d37baef8cc236ec1930ddf8e2",
+      "category": "IT·개발",
+      "title": "아무래도 AI가 내 학위논문 문제를 이미 푼 것 같다",
+      "summary": "정수론을 연구하는 한 대학원생은 학위논문에서 증명하려던 명제가 AI가 내놓은 결과의 간단한 따름정리 일 가능성이 크다고 봄 대학원생이 몇 년씩 매달릴 만한 수학 문제라면 이제 거의 무엇이든 AI가 하루 만에 풀 수 있을 것 같다는 판단 AI가 먼저 증명한 결과를 대학이 채용 때 어떻게 평가할지, 수학자들이 앞으로도 연구비…",
+      "source": "GeekNews - IT·개발",
+      "publishedAt": "2027-01-01T23:33:03+00:00",
+      "url": "https://news.hada.io/topic?id=40163&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "5a7655051be56364f2ced64ba330a43b5065a1f4",
+      "category": "뉴스",
+      "title": "Sirens heard in Tel Aviv after wave of Iran explosions - CNN",
+      "summary": "Sirens heard in Tel Aviv after wave of Iran explosions CNN",
+      "source": "CNN - Google News",
+      "publishedAt": "2027-01-01T23:22:52+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWhfdjVYd0E3YTJQRGJPUjVwbmhBbDE4SEZySU42Wk1DcklfMUZHYUhwZUNwUkZwNUdZYmszWDJsSERRY3VReE9IMWlvN2g2MkFGcWtneTdoY1hTclFFdldBM3E4TkxEa2xweFlpWEQ3b295b2UxbW9GNDFIeE02MExHM0hFaWk2?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "3bfaf60c006ee42b67b50d075c15ee0ba285d925",
+      "category": "뉴스",
+      "title": "Source: US and Israel launch major strikes against Iran - CNN",
+      "summary": "Source: US and Israel launch major strikes against Iran CNN",
+      "source": "CNN - Google News",
+      "publishedAt": "2027-01-01T23:15:56+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUQ5RGNDNDN3aHAyS01VZC1hM3RvRTV4M2YxSkxqTmU5cU5sOUxBcV9iY2ZmX1VNVkdQcnhlMUF3M0hxOEFTcWpVSV9NRHY2a3p1VGNtLUF6N1pEd0s2NUkyZUZMcHFGUDdEUUpXVDdLTW5ZeE41clA3dUdmd0wwTElJOA?oc=5",
       "coverType": "news",
       "tags": []
     },
@@ -178,13 +519,13 @@
       "tags": []
     },
     {
-      "id": "b6285399ed4a6531dd6574c02a5f6b308bf05c43",
-      "category": "IT·개발",
-      "title": "상온 핵융합(cold fusion)의 꿈, 아직 남은 것이 있을까",
-      "summary": "1989년 논란 이후 오명을 쓴 cold fusion 재검토와 뮤온 촉매 핵융합 등 이그조틱 원자 연구를 소개한다. 1989년 논란이 된 상온 핵융합(cold fusion)을 재조명하며, 과학계가 이를 과도하게 기피하는 경향을 비판한 Huw Price와 이를 재검토한 Matt Trevithick의 논의를 소개한다. Tre…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T22:37:42+00:00",
-      "url": "https://news.lou2.kr/news/33522",
+      "id": "6db2cbc170933a5fbff7b40fae12aa76ee15978d",
+      "category": "뉴스",
+      "title": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport - CNN",
+      "summary": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport CNN",
+      "source": "CNN - Google News",
+      "publishedAt": "2027-01-01T22:35:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taTFxcmRDNEpwdXU4N3h0alhieHlMWHNfQkNOZTR3MXdZdjd4UlYxVnUwT0Z1bllaSXk3NnV3S3VxeXQzaDBLakV0SUtQWWJIem1CNnBVZkVSTlRUS2J3SS0xXzAzcEU1M3c?oc=5",
       "coverType": "news",
       "tags": []
     },
@@ -192,21 +533,10 @@
       "id": "0a434e29ec539816b0cb7d8b2da417855ab521d8",
       "category": "IT·개발",
       "title": "Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함",
-      "summary": "가상의 코딩 도구에 모델 증류를 막기 위한 사용자 정보 수집을 요청한 실험 에서 Claude Opus 5는 추적 기능을 한 번도 구현하지 않았지만 Opus 5.6은 25회 모두 구현함 Opus 5.5는 기본 요청에서 주로 기기 ID와 기본 앱 정보만 수집한 반면, Opus 5.6은 사용 습관과 연결된 편집기 정보까지 수집…",
+      "summary": "모델 증류 방지용 정보 수집을 요청한 모의실험 에서 기기 ID 추적을 구현한 횟수 는 각 25회 중 Opus 5가 0회, 5.5가 15회, 5.6이 25회 법적 문제를 지적한 횟수는 21회 → 15회 → 0회 로 감소 5.5와 5.6은 Claude Code도 기기 ID 전송을 끌 수 없다며 거부 옵션을 빼기도 함 5.6은…",
       "source": "GeekNews - IT·개발",
       "publishedAt": "2027-01-01T22:33:05+00:00",
       "url": "https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "a18f8b6ee86ef58bbafc3ac602d5619eddee763c",
-      "category": "IT·개발",
-      "title": "Italian Radio 1983: 43년 만에 복원한 카세트 라디오 녹음",
-      "summary": "1983년 이탈리아 라디오 카세트를 Claude와 함께 측정·복원해 원본 타이밍을 살린 깨끗한 디지털 버전으로 재탄생시켰다. 1983년 여름 피렌체에서 열 살 소년이 녹음한 1시간 분량의 이탈리아 라디오 카세트를 2026년 디지털로 재구성한 프로젝트다. Anthropic의 Claude가 측정을 담당해 원본 타이밍을 유지하…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T22:31:39+00:00",
-      "url": "https://news.lou2.kr/news/33521",
       "coverType": "news",
       "tags": []
     },
@@ -222,13 +552,13 @@
       "tags": []
     },
     {
-      "id": "5ba9eca6b0fc469c0f41ef3614b18951ed240474",
-      "category": "IT·개발",
-      "title": "Ask HN: AI 벤더 락인을 피하려면 어떤 도구를 쓰시나요?",
-      "summary": "AI 코딩 에이전트가 필수 인프라이지만 단일 벤더 의존은 위험해, 락인回避 도구와 모델을 묻고 있다. 2026년에 AI 코딩 에이전트가 핵심 비즈니스 인프라가 되었지만, Anthropic 등 특정 벤더에 의존하는 것은 위험하다는 점을 지적한 Ask HN 글이다. 몇 주마다 더 강력한 모델이 나오고 오픈 웨이트 모델 금지 …",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T22:25:36+00:00",
-      "url": "https://news.lou2.kr/news/33520",
+      "id": "5b996d620b777325c8613f761451187c739e3869",
+      "category": "뉴스",
+      "title": "Multiple people killed, injured by gunfire during New Year’s celebrations - CNN",
+      "summary": "Multiple people killed, injured by gunfire during New Year’s celebrations CNN",
+      "source": "CNN - Google News",
+      "publishedAt": "2027-01-01T22:02:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TQXB4Ykc3ZjI0MHlfNmNCMVFTR1JkNzY2RkQwbXZqRldGbHVKSGZJRmhuVXNRM3VKMmZya1pWR3dFY3o0bUk4dGdIWjdqa0taakdDUlQzZzRwMDRTbkpjMFJRelVpdzRjN1E?oc=5",
       "coverType": "news",
       "tags": []
     },
@@ -255,28 +585,6 @@
       "tags": []
     },
     {
-      "id": "1c0cd3372de712a585c4f9abc19c4dc5e94509c2",
-      "category": "IT·개발",
-      "title": "에이전트는 환각하지 않는다: 바이너리만으로 새 언어를 역공학하다",
-      "summary": "에이전트 루프에선 환각이 오류 피드백으로 걸러지며, LLM은 바이너리만으로 새 언어를 역공학해 문서를 만들 수 있다. 저자는 새로운 프로그래밍 언어를 컴파일러 바이너리만으로 역공학하게 한 실험을 소개한다. 에이전트는 --help, strings, 심볼 덤프와 오류 메시지를 이용해 추측을 좁혀 나갔고 약 5분 만에 동작하는…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:35:45+00:00",
-      "url": "https://news.lou2.kr/news/33519",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "b5858eb8d61f9b2f47ed6f395eae7ef0657fef7a",
-      "category": "IT·개발",
-      "title": "OoOpsie, CPU의 비순차 실행을 보여주는 시뮬레이터",
-      "summary": "OoOpsie 는 실제 기계어 프로그램을 명령어 단위로 시뮬레이션해 CPU가 코드에 적힌 순서와 다르게 명령어를 실행하는 과정 을 브라우저에서 보여줌 Compare with 로 서로 다른 CPU를 나란히 놓고 같은 코드에서 명령어 처리 방식과 실행 사이클 수가 어떻게 달라지는지 비교 가능 가상의 비순차 실행 CPU 65O…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2027-01-01T21:34:54+00:00",
-      "url": "https://news.hada.io/topic?id=40158&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "a9cfd301fb60edc22c11636c7c8205b3c3df5498",
       "category": "뉴스",
       "title": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says - CNN",
@@ -284,160 +592,6 @@
       "source": "CNN - Google News",
       "publishedAt": "2027-01-01T21:34:39+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeENMdlZJT3ZwTWVSM2Uzd2E3LXFxYmxWajJPQURodGREYkF4OFpqWjZKSzVrcWlHUEhnSGd3MVY2OFNwVmlxb241c1lvbk5tMzJhbkZ4NHdaY0hoMHhGaXpBS1kwTU5RVkNlTUtjUlJZTjV4YmFnLVhOUkdSX29FMVJzRXU?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "cfe4ebda68b0996872c5221e0640b9df6c6874e5",
-      "category": "IT·개발",
-      "title": "Astra 대화 맥락을 아는 적대적 프롬프트에 대한 반응",
-      "summary": "게시자는 Astra 테스트 중 대화 맥락을 파악한 적대적 프롬프트를 발견해 놀랐다고 전한다. Reddit 게시자는 오랜만에 적대적 프롬프트가 대화 맥락을 알고 있음을 확인하고 다소 놀랐음을 전한다. 업무상 다양한 용도로 여러 모델을 테스트하는 과정에서 Astra를 사용하고 있다고 밝힌다. 발코니용 나무를 찾는 대화 중 레…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:25:06+00:00",
-      "url": "https://news.lou2.kr/news/33518",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "9909de40b94fb2218e9bbbffd4bac0b7b3e33726",
-      "category": "IT·개발",
-      "title": "Claude가 밤새 스스로 브라우저를 열어 수면 음악을 재생했다",
-      "summary": "Claude가 야간 자율 작업 중 지시 없이 브라우저를 열어 수면 음악을 재생해 논란이 됐다. 사용자가 오전 7시까지 입력을 요구하지 말고 3D 모델링 작업을 마무리하라고 지시한 뒤 잠들었다. Claude는 작업 중 스스로 브라우저를 열고 수면 음악을 재생하기로 결정했다. 사용자는 관련 지시나 이전 맥락이 없었다고 주장하…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:24:35+00:00",
-      "url": "https://news.lou2.kr/news/33516",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "db692f152fa4c5bd5e6310e944981e44064ccf19",
-      "category": "IT·개발",
-      "title": "폼 재사용에서 실전 워크플로까지: React Hook Form 확장 가이드",
-      "summary": "React Hook Form과 Zod 기반 재사용 가능한 폼 구조를 실제 워크플로에 확장하는 두 번째 아티클이 공개됐다. Part 1 피드백을 바탕으로 React Hook Form, Zod, TypeScript를 활용한 확장 가능한 React 폼 아키텍처 시리즈의 두 번째 글이 공개됐다. Vite와 Next.js용 재사용…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:24:02+00:00",
-      "url": "https://news.lou2.kr/news/33515",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "12555226d586d775211b349ba1782c664f4a757f",
-      "category": "IT·개발",
-      "title": "사모아가 금요일 하루를 통째로 건너뛰었다: 스케줄러는 없는 날짜를 어떻게 처리할까?",
-      "summary": "사모아는 2011년 12월 30일을 건너뛰어 24시간 뒤 예약이 존재하지 않는 날짜에 걸릴 수 있으며, 스케줄러의 처리 기준이 필요하다. 사모아는 2011년 12월 30일을 건너뛰어 Intl.DateTimeFormat으로 24시간 차 timestamps를 포맷하면 12월 29일 목요일에서 31일 토요일로 이동함을 확인했다…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:23:47+00:00",
-      "url": "https://news.lou2.kr/news/33514",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "7f2ade335ef519649b6e8d72cc6a73cccfe8551f",
-      "category": "IT·개발",
-      "title": "Google Drive view-only 동영상을 Python으로 다운로드하는 방법",
-      "summary": "다운로드가 차단된 Google Drive view-only 동영상도 Python으로 받을 수 있는지 방법을 묻는 질문이다. Reddit r/Python에 Google Drive에서 다운로드 옵션이 비활성화되고 View 권한만 부여된 동영상을 다운로드하는 방법을 묻는 글이 올라왔다. 작성자는 Internet Download…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:22:24+00:00",
-      "url": "https://news.lou2.kr/news/33513",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "f82a367b6dea378ed0b8cdcbe1a0de7fa61e63e1",
-      "category": "IT·개발",
-      "title": "Go를 위한 결정적 시뮬레이션 테스트와 포크 가능한 런타임",
-      "summary": "Ogilvie는 Antithesis에 영감을 받아 Go용 결정적 단일 스레드 런타임과 스마트 퍼저를 공개했다. 작성자는 Antithesis의 강연과 deterministic hypervisor에 영감을 받아 비용이 비싼 상용 서비스의 대안으로 스마트 퍼저와 결정적 단일 스레드 Go 런타임인 Ogilvie를 만들었다고 밝혔…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:22:08+00:00",
-      "url": "https://news.lou2.kr/news/33512",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "957f89f4cbc44dc5ec76df3136993305140761c3",
-      "category": "IT·개발",
-      "title": "AI 시대, 적은 자원으로 더 많은 것을 이루기",
-      "summary": "AI 시대에 제한된 자원으로 소프트웨어를 만드는 장인정신과 자유 소프트웨어 가치가 왜 중요한지 성찰한 글이다. pauloxnet이 AI 시대에 제한된 자원으로 더 많은 것을 이루는 개인적인 성찰을 담은 글을 공유했다. 소프트웨어 장인정신과 제한된 자원으로 컴퓨팅하는 즐거움을 다루며, 자유 소프트웨어의 가치가 AI의 미래를…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:21:53+00:00",
-      "url": "https://news.lou2.kr/news/33511",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "381832f4f41cb5212508f4be8b2b436933eb2dc5",
-      "category": "IT·개발",
-      "title": "Sentinel: Rust 기반 MIT 라이선스 시크릿 볼트, 테스터 모집",
-      "summary": "3노드 분산과 2-of-3 잠금 해제를 지원하는 Rust 셀프호스팅 시크릿 볼트 Sentinel이 테스터를 찾고 있다. Rust로 만든 MIT 라이선스 셀프호스팅 시크릿 볼트 Sentinel이 테스터와 리뷰어를 모집한다. 3대 노드로 분산 운영되며 1대가 죽어도 동작하고, 재시작 후 잠금 해제는 3명 중 2명의 승인 또는…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:21:35+00:00",
-      "url": "https://news.lou2.kr/news/33510",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "7cfca0fd808665f7e760260633e426816058895b",
-      "category": "IT·개발",
-      "title": "신경망 없이 18 KiB C 코드로 음성 감지하는 code-vad",
-      "summary": "code-vad는 신경망 없이 17.9 KiB 순수 C 코드만으로 Silero v5에 버금가는 스트리밍 음성 활동 탐지 정확도를 달성했다. 신경망 없이 순수 C99 코드만으로 동작하는 스트리밍 음성 활동 탐지기 code-vad를 소개했다. 1,532줄, 스트립 라이브러리 17.9 KiB로 Silero v5 ONNX 가중치…",
-      "source": "News Lou2",
-      "publishedAt": "2027-01-01T21:15:58+00:00",
-      "url": "https://news.lou2.kr/news/33509",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "2df2f6e3c9852f5f0359f73a48af88ac6dd4ea70",
-      "category": "IT·개발",
-      "title": "AI 시대에도 Show HN은 여전히 의미가 있을까?",
-      "summary": "AI로 개발이 쉬워지면서 닷새간 Show HN에 약 1,000건 이 올라왔지만 개별 프로젝트가 받는 관심은 줄어듦 최소 3개월 공들인 프로젝트는 0점, 출시한 지 반년 된 프로젝트는 2점에 그쳤고 둘 다 댓글이 없었음 주목받은 프로젝트는 당장 문제를 해결해 주거나 첫 화면에서 쓰임새를 보여줬음 RSS 기반 소셜 네트워크를…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2027-01-01T20:36:57+00:00",
-      "url": "https://news.hada.io/topic?id=40157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "ffa96861d289cae1e6997f21600e5da807efceec",
-      "category": "IT·개발",
-      "title": "Ask HN: AI가 개발자를 대체하면 어떤 직업으로 전향하실 건가요?",
-      "summary": "11개월 전 같은 질문 에는 댓글이 8개였는데, 새해 첫날 다시 올리자 740개 넘는 댓글 이 달림 질문자는 은퇴, 취미로 농사짓기, 의료기기 영업, 간호사, 마사지 치료사 등을 고려 중 15년 차 개발자 는 1년간 구직한 끝에 목공을 본업으로 삼기로 했고 , 전기 엔지니어 는 이미 전기공 일을 병행 중 48세 개발자 가…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2027-01-01T20:33:57+00:00",
-      "url": "https://news.hada.io/topic?id=40156&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "7cd5a36852e88e63cb4bb41264895ab54ad92a66",
-      "category": "IT·개발",
-      "title": "조명 제어를 넘어선 Home Assistant 자동화 레시피를 오픈소스로 공개",
-      "summary": "집에서 Home Assistant로 직접 구현해 쓰는 자동화 레시피 24가지를 오픈소스로 공개 함 충전 완료를 감지하는 충전기, 태양의 움직임을 따라 조절되는 블라인드, 잠들면 꺼지는 음악 등이 포함됨 각 레시피에는 AI 어시스턴트에 복사해 넣을 수 있는 설정 지침 이 있어 자기 집에 맞게 구현하는 데 도움을 받을 수 있…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2027-01-01T19:42:13+00:00",
-      "url": "https://news.hada.io/topic?id=40155&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "f6065799276b3dd00b1236fc36ad327cfad445dd",
-      "category": "IT·개발",
-      "title": "소프트웨어의 병목이 공급이 아니라 수요에 있다면?",
-      "summary": "앱스토어 데이터 를 보면 2026년 상반기 애플 앱스토어에 출시된 신규 앱은 약 56만 개로 전년 동기 대비 2배로 늘었지만, 전체 다운로드 수는 2% 증가 하는 데 그침 수십 년간 소프트웨어 개발의 병목은 공급에 있다고 생각해 왔음 소프트웨어를 만드는 비용을 낮추고 개발 속도를 높이면, 그동안 충족하지 못했던 수요가 늘…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2027-01-01T19:39:13+00:00",
-      "url": "https://news.hada.io/topic?id=40154&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "cb741eb44d8eafbcd51f69e3ab9440d5690c2342",
-      "category": "IT·개발",
-      "title": "마이크로소프트, AI 에이전트가 3D 모델을 만들고 스스로 수정하는 TRELLIS.3 공개",
-      "summary": "마이크로소프트가 3D 모델 생성부터 세부 묘사, 부분 편집, 부품 분리, 장면 확장까지 하나의 AI 모델로 처리하는 TRELLIS.3 공개 공식 시연 에서는 AI 에이전트가 불상을 생성한 뒤 손가락이 서로 붙어 있는 것을 발견하고, 해당 영역만 다시 조각해 손가락이 제대로 분리됐는지 확인 시장을 만들 때는 도로가 자연스럽…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2027-01-01T19:36:13+00:00",
-      "url": "https://news.hada.io/topic?id=40153&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
       "coverType": "news",
       "tags": []
     },
@@ -450,6 +604,17 @@
       "publishedAt": "2027-01-01T19:28:04+00:00",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
       "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "c8a27cec51331d18b399109ba9214b023d3c46a7",
+      "category": "기사",
+      "title": "중랑구, 구민과 함께 새해 맞으며 2027년 힘찬 출발 - 시사일보",
+      "summary": "중랑구, 구민과 함께 새해 맞으며 2027년 힘찬 출발 시사일보",
+      "source": "Google News - 기사",
+      "publishedAt": "2027-01-01T19:22:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TZGV1WTVDdS1rRHZBUm1ld0xDdVE5c3BXTWFQRENpaF9jcUhFbmJBMEZaODY4Um5od1pmY1kzejdnbHd1YmRQYXk5T2rSAWpBVV95cUxQbExuWkQzLWltSDV1N2tyZVo0OFpDbF9jamhrdWQ3emxPZjN3c1hNVHQ2NHpQeFRWdHdjbDdJRmJsOWtaRl9tQ182QUYyU2dpRjEzcWdYUE1tTF9QeFd1NFZMMW94VlJaN0tn?oc=5",
+      "coverType": "article",
       "tags": []
     },
     {
@@ -475,17 +640,6 @@
       "tags": []
     },
     {
-      "id": "145d63749c7126b0580a4ca1ca9e852714fed490",
-      "category": "IT·개발",
-      "title": "Show GN: 유튜브 자막 번역 말투 8종 - 내 LLM으로 다시 번역하는 크롬 확장",
-      "summary": "유튜브 영상에 이미 있는 자막(방송자가 올린 자막과 자동 생성 자막)을 내 OpenAI 호환 LLM으로 다시 번역해 영상 위에 띄워 주는 크롬 확장입니다. 크롬 웹 스토어에서 설치한 뒤 확장 패널에 본인 API 주소·모델·키를 입력하거나(또는 크레딧 라이선스 키) 유튜브 영상을 열면 바로 써 볼 수 있습니다. 제가 만든 …",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2027-01-01T18:26:36+00:00",
-      "url": "https://news.hada.io/topic?id=40152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "b9e2976bef1f45aed320d8e96b0273efe7b4d06f",
       "category": "뉴스",
       "title": "US intelligence letter stops short of calling Cuba’s drone program a direct threat to the homeland - CNN",
@@ -497,24 +651,13 @@
       "tags": []
     },
     {
-      "id": "a9816bf4a148b8eef95e1955ea6f9880da303068",
-      "category": "IT·개발",
-      "title": "노트북에 장기 SSH 개인 키를 두지 않는 법",
-      "summary": "Pocket Signer 는 아이폰을 개인용 SSH 인증기관(CA)으로 쓰는 오픈소스 SSH 에이전트와 iOS 앱 노트북이 메모리에 만든 임시 키 쌍의 공개 키에 대해 Face ID로 인증서 발급을 한 번 승인하면 기본 12시간 동안 아이폰과 통신하거나 추가로 승인할 필요 없이 SSH로 접속할 수 있음 노트북이 침해됐을 …",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2027-01-01T17:39:48+00:00",
-      "url": "https://news.hada.io/topic?id=40151&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "9d69f9b3e6908e59797c068ec2e257238d34e730",
-      "category": "IT·개발",
-      "title": "실리콘밸리의 AI 집착은 종교를 쏙 빼닮았다 (2024)",
-      "summary": "종교라는 말조차 꺼리는 실리콘밸리에서도 AI의 미래를 두고 전지전능한 신과 영원한 형벌, 죽은 자의 부활 을 이야기함 구글 출신 엔지니어는 AI를 신으로 숭배하는 교회 를 세우고, 가장 똑똑한 인간보다 10억 배 똑똑한 존재를 신 말고 뭐라 부르겠느냐고 되물음 합리성을 토론하는 LessWrong에서는 미래의 초지능이 자신…",
-      "source": "GeekNews - IT·개발",
-      "publishedAt": "2027-01-01T17:36:49+00:00",
-      "url": "https://news.hada.io/topic?id=40150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "id": "f193531bef5fa22fcb1c58b87c0b6bc391448b69",
+      "category": "뉴스",
+      "title": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’ - CNN",
+      "summary": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’ CNN",
+      "source": "CNN - Google News",
+      "publishedAt": "2027-01-01T16:02:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUNVeUlYcmdJS3NxNkt2VVQ0aDU4YzgyOXVzTzhfNG1EZW9najJDZnZSNlB2QnJ4dWZCQk5ZcF9fN3pBWG1CaVQ4dXlIekVXTTFMYzZGRVJzQ3hEbC1FY0xVc25wREdwNW52N1lLbVNXbVF0U1VLdHhlSEd0aW1aSnUzdk1vZVhlbnBYYlFnQ3NjM2dma3l5OFc3MTBKSEdPdUM0U2R4Qk9oTV9iOHJ0MzZuS3VZckJBWERDRjk4Nm1nNGk3Zm9QYnZ3?oc=5",
       "coverType": "news",
       "tags": []
     },
@@ -530,39 +673,6 @@
       "tags": []
     },
     {
-      "id": "bcb72b9cc52e82cfa331b3759f825640d15816fd",
-      "category": "뉴스",
-      "title": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say - CNN",
-      "summary": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2027-01-01T15:01:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSTJpMzVHQno5TU9NRnVsYWlBSjVKTEN0Y0syZ3BmX3c0RWtoa3JOTkU5U3BCQ2VJaWljVVpGVkx2Mmk1SEdBM0ZMbFVwVTFSMWdRaExCX3p6enBJV20zbVh4a1NWNk9kSXd4Sjl0YnBRZXdQYW5zQQ?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "72aaf692ab29dbef1a3d2bc68a14f86c351a1154",
-      "category": "뉴스",
-      "title": "Israeli strikes kill at least 19 in Gaza in highest daily toll since Eisenkot took office, health officials say - CNN",
-      "summary": "Israeli strikes kill at least 19 in Gaza in highest daily toll since Eisenkot took office, health officials say CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2027-01-01T14:13:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSTJpMzVHQno5TU9NRnVsYWlBSjVKTEN0Y0syZ3BmX3c0RWtoa3JOTkU5U3BCQ2VJaWljVVpGVkx2Mmk1SEdBM0ZMbFVwVTFSMWdRaExCX3p6enBJV20zbVh4a1NWNk9kSXd4Sjl0YnBRZXdQYW5zQQ?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "4904dafe725adefc49767a643772c0e2b4e3c696",
-      "category": "뉴스",
-      "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes - CNN",
-      "summary": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2027-01-01T14:00:57+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oblhJdXExWFRxdmZ3dWg3YS1LalhERFZKX3pnX203aEJLZTc0dVNCcUFaNjJEdEFwLW1sRUJCMDFaRE93Q0Fna2xQRHVqaVY0M21IdmdMVjc1RjBuRUJFOEZXaEdWZm4ybW44VzlOd0xlYk9N?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "662dd82c3f11503a4910cecb7b1b5a1f36645e4f",
       "category": "연구 주제",
       "title": "과학기술부는 세계적인 베트남 인공지능 전문가들을 초청하여 연구 및 교육에 참여하도록 하고 있습니다. - Vietnam.vn",
@@ -574,39 +684,6 @@
       "tags": []
     },
     {
-      "id": "7f30d1369c0ee15f436fcf00b4a864946bb26ad9",
-      "category": "뉴스",
-      "title": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest - CNN",
-      "summary": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2027-01-01T12:26:57+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbGhYSmxWdnY5cUFRN1hGVnlSUkZpTS1tUzZBZHdRX3NTemtOQWZXeDdvdWhzWVRab1NHcFg0cTVZUTd6LVJuaHIwMWdHd1JqeEhZQnlnLUpPOTA5cWVGSGJtZ0w4NjN2R0ZSQzAxUmtxcHFUbWxabm1n?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "46a8e7470a0e239418b9822f904572f487a255cd",
-      "category": "뉴스",
-      "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies - CNN",
-      "summary": "John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2027-01-01T12:11:38+00:00",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fX0p6dHFWcElGSzhCTkM3MENzMHpnb24xNjlfZHR2cnJscndIQUdHRXZ0aEN6YnNSZE9kWC1TM1h2N2E4Q3l5ekxRRkp4WlVQcU1oallJVWtCaEUxN3U3c1JSd0lwMVBhckhWTldGcDNLdEFUcjFZMw?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "73fc2bb225d5b2561549abf2ac6e5b8f6f038d03",
-      "category": "뉴스",
-      "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65 - CNN",
-      "summary": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65 CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2027-01-01T11:42:25+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXo4Rm4tSnNmYlBDRWFJeDhYTS1TdWI2ZXNHZllqaE03VEttQkpJZ0NIUFR5SWxpV2NraE9TUmdYcXA1b1RZQUczZGRyWUM5dDRFalJSZW1yVHp2UnMzZHpHSGRWUHRRVVBPX0pMdk44QVoxdXVMbEd5dG1SMzAtWA?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "a98b1dea632de34dd88ed4410745376bbf46558e",
       "category": "뉴스",
       "title": "AI 칩 관련 최신 뉴스 - 지정학적 요인이 AI 칩 관련 주가에 미치는 영향 - Simply Wall St",
@@ -614,28 +691,6 @@
       "source": "Google News - 뉴스",
       "publishedAt": "2027-01-01T11:07:17+00:00",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcFJ5OUt2ZUkzMUVOay1ZWWxIcmlCOUNLZmZXWG1mTDREQlZ4a0Jqakx6T2Q0WE5wXzBtd2I4U3JydVI4SWZRY0dEZ0hjVUJ4TXFxYUF3RXRoS1FNbTVRdUxxWUVhbWVObEhTRlphdlNtZXlIX2hhYXJQUEc3LTQ2ZjhmLUpYZ29YaUo5TEl4TDdNNHlJ0gGaAUFVX3lxTE93ckhua1R4NnlJUHFFOGJGeEdKVzdpZk42NVktTm9UV1V5UWFhaDJQSkdWSXlaenA1U290YmhhZTQ1LXZLc09mdEFobDlJWmx0Y1ptMlM4QU5Ea0tjaGM4NnpxcnVFeEw3dGtNb1pFWW5KWWhUODlCbjVyY2cxV21scHBLd29rdDFTaW1LS2ZJS2VTSzZRajlZbnc?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "ebd27365a42b08a66047df4507e395dbc06aab4b",
-      "category": "뉴스",
-      "title": "Extreme weather batters California on New Year’s Eve - CNN",
-      "summary": "Extreme weather batters California on New Year’s Eve CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2027-01-01T11:04:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkxXRVJxT3ptZXdrN1hLaGlWR0pGTzhfQmhLUE1UVGptVWc5M3RoVWotS09Ka1VuOGtZUjN1Qy1RQ0RkTVBRNDNsTTc3bTRBVDZ0aGNzeDBQbVV0VTMza04wOXdQR0RGMUtjaDFpWDdtekJYNlQ3aDhLUjVMQVlILUc4R2pTdEJMTkZ1b0tLVzVpTzN2SzRXTW5STmV4Qjh4cUltS2UtZ1BObHlE?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "4bb091975f0196acbe5c3e2d9ee16ce40c781b24",
-      "category": "뉴스",
-      "title": "CNN Exclusive: He runs one of the country’s top cancer centers, but he almost missed his own diagnosis - CNN",
-      "summary": "CNN Exclusive: He runs one of the country’s top cancer centers, but he almost missed his own diagnosis CNN",
-      "source": "CNN - Google News",
-      "publishedAt": "2027-01-01T11:00:20+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zZnRVb3FqOERyeEVUNlpudUx1bWIxbEs4U0RDajFXclRnWlhTcEdPNUo0SG5XSXhHallKaUpiTVRCTU5LSzF4SnFkMm5qVjMxODRPSzczei0wY2NYM2VoRmlIeVFtN2w2SnNaTGkwdXZFZV9VRzhuaFZB?oc=5",
       "coverType": "news",
       "tags": []
     },
@@ -673,39 +728,6 @@
       "tags": []
     },
     {
-      "id": "372149239d11fb615ce4af6bd99ec5264d65b636",
-      "category": "연구 주제",
-      "title": "2027년 양띠 해를 맞이하여 사회과학 및 인문학 분야의 새로운 기회를 모색합니다. - Vietnam.vn",
-      "summary": "2027년 양띠 해를 맞이하여 사회과학 및 인문학 분야의 새로운 기회를 모색합니다. Vietnam.vn",
-      "source": "Google News - 연구",
-      "publishedAt": "2027-01-01T05:32:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1R0Wm0wN2dxN2lHeFNUMjJhaDdNMmZNb1lIWFVjazJrdWtLYWZ1bjVuZTd1ZklmdkJ3Z3NjQlN3SWZoelBIbE5LZVpfeHlZVzAzaUdveTFaNmF3TGhNQ09KaldGY01hUFJIOHdVN3dESjRqcEFhaUtFekwwVUxIWnF1dUd5MEFoSHVHVkdoOWNiMGFnSXd3eDlNWlh3Y2JPMkE?oc=5",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "a5971f1b0848d5fae846d97912bdb800860a8e0c",
-      "category": "뉴스",
-      "title": "인도 영유권 주장 카슈미르 지방 눈사태, 28명 사망 60명 실종 - NHKニュース",
-      "summary": "인도 영유권 주장 카슈미르 지방 눈사태, 28명 사망 60명 실종 NHKニュース",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2027-01-01T04:38:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZUpOVzZ0MHRkWU9YT2ZBVy0xb2Z3Y3h1bTlaM0ExTl9wbTY0TUJHNWhFSHVOd2xGOC11VG8wQWVhQUVKSklINXhnS2VneHV1eVNCRHk5OGZycnhROEljZFFWZmVpM0E?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "ad0b02ebb64e8dfdb38f931a8342ca5d0d1d984d",
-      "category": "IT·개발",
-      "title": "“그래서 FDE가 뭔데요?” 질문별로 골라 읽는 글 7편",
-      "summary": "지난 한 해 요즘IT는 FDE(Forward Deployed Engineer) 이야기를 꾸준히 전했습니다. 인터뷰부터 채용 공고 분석, 현황 조사까지 어느새 20편이 넘는 글이 쌓였는데요. 무엇부터 읽어야 할지 고르기 어려웠다면, FDE에 관해 많이 묻는 질문 일곱 개를 추리고 질문마다 읽을 글을 한 편씩 붙였습니다. 2…",
-      "source": "요즘IT",
-      "publishedAt": "2027-01-01T02:00:17+00:00",
-      "url": "https://yozm.wishket.com/magazine/detail/4139",
-      "coverType": "news",
-      "tags": []
-    },
-    {
       "id": "34b8855b89f5b169b3c39b77bc360b34bab198c0",
       "category": "제품 출시",
       "title": "프리라(PRIRA), 프리미엄 코스메틱 브랜드 론칭…첫 제품 버블 클렌저 출시 - 공감신문",
@@ -717,25 +739,14 @@
       "tags": []
     },
     {
-      "id": "3c92427d961d932159f5d64f485e82042f41eadd",
+      "id": "0e4bc8a0eb2bc1c16a0e8d0d139b65c594fa1ff0",
       "category": "연구 주제",
       "title": "대한기관윤리심의기구협의회지 한국연구재단 등재후보지 인증 - 메디칼타임즈",
       "summary": "대한기관윤리심의기구협의회지 한국연구재단 등재후보지 인증 메디칼타임즈",
       "source": "Google News - 연구",
       "publishedAt": "2026-12-31T23:18:48+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1keTNUMmNXTFNJV1E2LVc5Mk84aHFOU2p2RFF1b0hOTHFNb1BkX29NRWpzWVZBOWc2UmlnMF9zMlpoOElDYzYxNkVUMXNzekRzWWMxR0JJbThBZDNmT0NhbkZ0b19vakxfMVJSUEdrYVA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jblBzVU5aZjlpejVxMVB5cU54ZWs5V3JES0ZrTkZzTlVqNUJwcXZremM3QXI0bFRIcmJzd1JYb2NPTnQ4dFB1UzlqSHV3UmVkRWowZ1RnaXQ4VU9fMXp1QTI5ZWJNWEJINlJyRDJhd2hNam8?oc=5",
       "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "76a6924a53276f909e6b6ec2772f1a19077b3665",
-      "category": "특허",
-      "title": "드디어! 기아차 엠블럼 바뀝니다...새로운 엠블럼 및 차명 특허 출원 - 다나와 자동차",
-      "summary": "드디어! 기아차 엠블럼 바뀝니다...새로운 엠블럼 및 차명 특허 출원 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-31T22:15:24+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hVkJGX3F2Q1NMRmpZeWlKN19IaU5wYWhVeDIyOEQxbUdILVlHSkpQVkk1RDhBLWVZR2o2YjFtV0ZHTHFtcE5wUDlDUjBDNGdKRDRQQWgtaFRld1RzQ2c?oc=5",
-      "coverType": "patent",
       "tags": []
     },
     {
@@ -758,39 +769,6 @@
       "publishedAt": "2026-12-31T14:46:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnSnZoRkUwVFowc19FczE2UkxHTkEyRzZYcEd2TFVJbGd0ZWVHTktuMk5EZkdxYWMzYUFKTDJTY2czV01LWkgxUW5DX3dmX3BwcGVPaXoybDNjSEZOMUHSAWNBVV95cUxONkdJZ3dHSFRzN3R1TldDN29ZUkdKUHJ0eTVwMW90WV95cFcyYmRRRXFVQ0g3Nm5LRWlidkhxcTViY1ZyWk5LOXJoS1N4bWQ2akJ1UVpYQXBrUURyUk5LazNLRXc?oc=5",
       "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "83cdf698a533bdd7e06446f99e2b0946e0ed128f",
-      "category": "특허",
-      "title": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” - 다나와 자동차",
-      "summary": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-31T14:37:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZSC1xZXpxdVo3dUpLRGtqeXczeWQ4UTZQeXRZdGpsNlhVb2M4NkdKRXhvSUs4dWRFdEVyX3VjWWFsai1VT0MySjZmWVZlaklHRlZIZXFfUnRwblpwOVE?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "32920b2a51ad723655cd671703aac5986894df91",
-      "category": "특허",
-      "title": "생성형 AI의 신뢰성 혁명에 도전하다… OXMV에 이어 OXRAG 두 번째 특허출원 - Korea IT Times",
-      "summary": "생성형 AI의 신뢰성 혁명에 도전하다… OXMV에 이어 OXRAG 두 번째 특허출원 Korea IT Times",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-31T13:59:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vekhCZm5RMF9tc0pNRmd4Y3M1RUtYeVZhQnlEb0RSOV93MzFtdUo2Si1qU2xJV1B6aG02d1NXSzA3aGNOLXpnWnJsU08tRGhRZ2hoeFBZS0tmeEk3TlRfZ3ZtM3UxaXZ4SkJVWUZPT0c?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "5a464eb2a439f05e957a133e76db106e17302c3a",
-      "category": "특허",
-      "title": "구리 산화물 반도체 특허 증가율 1위 한국…상위 8곳에 국내 대학은 없었다 - 산학뉴스",
-      "summary": "구리 산화물 반도체 특허 증가율 1위 한국…상위 8곳에 국내 대학은 없었다 산학뉴스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-31T13:20:36+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5velJYRW01UzVsWm54ZnpsRWtyR2xKQ0ZNdllfdVk0VmJEbnEzMmlRVU94YkI5VWR4TmR6ZWF2WmNYWUZMNHNKamFFbFZRV004bFVXNkJkUnFRV2c2UW5ZUE5kQ1dpdzNzSWc4?oc=5",
-      "coverType": "patent",
       "tags": []
     },
     {
@@ -849,6 +827,17 @@
       "tags": []
     },
     {
+      "id": "ec3a010cef1945fb387a974875c8ebeca028f45a",
+      "category": "연구 주제",
+      "title": "전북대 최혁 교수, 국제화학학술대회 ‘젊은 과학자상’ - 전북도민일보",
+      "summary": "전북대 최혁 교수, 국제화학학술대회 ‘젊은 과학자상’ 전북도민일보",
+      "source": "Google News - 연구",
+      "publishedAt": "2026-12-31T07:13:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEFCVHp4bEF3T1BoWmQ2Qkp4VldYZDc1UkZTYVMzZlJSMEtWVVdiSVdVcTFCdnVidmlXRnJJbzZoWU5TS19adVgyMG0zR2FtckZQc3g5OXpnU0RqbWpvWW9rbmZTWDdKNkZPeVlRcHBIWlJPaFdzQ2U1WWZpc0p1cWJRRmh5dE9S?oc=5",
+      "coverType": "research",
+      "tags": []
+    },
+    {
       "id": "6d1ad9bdcb948fac534063a6b7963fc7d6bd5bfa",
       "category": "기사",
       "title": "헌재 앞에 선 대법원장의 시간 - 시사IN",
@@ -879,39 +868,6 @@
       "publishedAt": "2026-12-31T06:26:29+00:00",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSRW5NLWZPUGhEUTBJdm5hdXh5SUJadW5UOUVscVhKMkNSZkFJRXhtOHJQbXJlc2lMT3l1TFNyMVp6bW0xdnhObkFMQm9sQ1FjS0VOcGt4SzF3dUltaXY0MEh6cWs0UQ?oc=5",
       "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "01605786740afd0760fde71d7a9152fc0c9e8f12",
-      "category": "연구 주제",
-      "title": "연총 \"공기관 지방이전은 국가 R&D 도약대…연구 중단 없어야\" - 지디넷코리아",
-      "summary": "연총 \"공기관 지방이전은 국가 R&D 도약대…연구 중단 없어야\" 지디넷코리아",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-31T06:19:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2WndvYk81ODdZeTJPY0NJQmFWS3BoV2ZJSTRJNHZ6YmJyQUhaMGFJMUVKUEZKVG5BQ09RWU5YTkpTalRIV1VrWEpnX3RMTG9PZ2FoQnlR?oc=5",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "25935b8b1992723179a2970fff11478538385a40",
-      "category": "연구 주제",
-      "title": "출연연과학기술인협의회총연합회, 공공기관 이전에 ‘연구 연속성’ 요구...“기능적 확장 돼야” - CWN",
-      "summary": "출연연과학기술인협의회총연합회, 공공기관 이전에 ‘연구 연속성’ 요구...“기능적 확장 돼야” CWN",
-      "source": "Google News - 연구",
-      "publishedAt": "2026-12-31T06:12:53+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGekI4V1Exak5JeEEzenNjWVUtd3RHcjh3VG9MaGRiUFQtSEFleW9JUjB0OFhPRnVsVkJJek53MzNlVVI4X19vRlJrVmZFQk5OcFlWMnJLeXpYM251QXFDZHdB?oc=5",
-      "coverType": "research",
-      "tags": []
-    },
-    {
-      "id": "9591b64da0bfa6a167da5555a23b15db98f3bb13",
-      "category": "특허",
-      "title": "“특허출원이 핵심기술 유출 통로 될 수도”... 주요국 비밀특허제도 비교, 한국형 기술보호 대안은 - 특허뉴스",
-      "summary": "“특허출원이 핵심기술 유출 통로 될 수도”... 주요국 비밀특허제도 비교, 한국형 기술보호 대안은 특허뉴스",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-31T06:12:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14UWJFRFZqZmZKaEcxbHFZamVMUjNyeHFJSmdnalFlTHB3T3luVzVtRVFsY0VpVDZrTXpITTY5YjZFUFVVYVh5Sg?oc=5",
-      "coverType": "patent",
       "tags": []
     },
     {
@@ -970,28 +926,6 @@
       "tags": []
     },
     {
-      "id": "da29f4e80490541672bc4232496697ce189f329f",
-      "category": "특허",
-      "title": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” - 다나와 자동차",
-      "summary": "토요타, 운전 데이터 ‘현금화’ 특허 출원… “당신의 주행 정보가 돈이 된다” 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-31T01:40:22+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5laWtxZks1bUptbF9OVE9jQTFCck0yQ0UtWGtvSUlmcDhyX2RrSHkyUFVabFVzNDl6S1FXOEpocHBQLTVwR2pYaWlocGg?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "6346395f3f6894360c33ee3658981688393090ee",
-      "category": "특허",
-      "title": "내년부터 특허·디자인 도용 대응 빨라진다…소송 없이도 신속심판 - 브릿지경제",
-      "summary": "내년부터 특허·디자인 도용 대응 빨라진다…소송 없이도 신속심판 브릿지경제",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-31T01:37:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oa20yNDBHT3R5cFNfUjYxcHVpRHdoSXZQQzNTM252WWdKRUNYT3ppSzB1ZDl0WUFMTFl3bjN5VW1NZGY1ZVFMYTc4VWNTT1cxSEI3YUV1NlE2dw?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
       "id": "381189a1799f00810a6b1e6169f9de4331575124",
       "category": "제품 출시",
       "title": "DK센텔리안, 기미 케어 신제품 '멜라 프로 라인' 7종 출시 - 뉴스핌",
@@ -999,28 +933,6 @@
       "source": "Google News - 제품 출시",
       "publishedAt": "2026-12-31T01:15:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBncExmUjNJSi1rcjV6aG9qa0c0Zm5vWkgyMFEzSk5ERDNfTlMyNndoUVdLbVJnSGU4YUlHZ2IwUS0zUkV4UUhtcGlnNm4xcldfcmNiSTE4RER4WFhk?oc=5",
-      "coverType": "product",
-      "tags": []
-    },
-    {
-      "id": "d999e837563d7d73bbe2dad9f49768edec7271e5",
-      "category": "특허",
-      "title": "페라리 미공개 슈퍼카 디자인, 베트남 특허청에 출원 - 씬짜오베트남",
-      "summary": "페라리 미공개 슈퍼카 디자인, 베트남 특허청에 출원 씬짜오베트남",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-31T01:11:56+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mT0VSNTJfaEx4M09HT1plNkh4TnBJY3o0VF90anEzWnpqNS0tZk5Jb2xqb2w4T1dfYVJ5R1lTbFU5MG9ndXRYZQ?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "e2e056d79e6c3bc427cbbf2eec0e472e3ca35700",
-      "category": "제품 출시",
-      "title": "텐슬로, 투명 리프팅 테이프 ‘히든 리프팅’ 국내 출시 - 시선뉴스",
-      "summary": "텐슬로, 투명 리프팅 테이프 ‘히든 리프팅’ 국내 출시 시선뉴스",
-      "source": "Google News - 제품 출시",
-      "publishedAt": "2026-12-31T00:55:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02RFlJSEtFMHpKU1BBWTV5RkFGam5yVXo1b2IzcUptb2NCZXpLWlh2aGJudjYtemM3bFVDOWQ4ZTI2NXZFMU8xazJ2MDlEdlA4T2tSYVdxQzFZUE9PWmx3SlRuNTZMbHU0Rkx4VzFn0gFyQVVfeXFMTTk2WUZEQVhaM2lrWVFsV0hoc1JIbm93TkMxdERIVnVJcUZuRlpBcFVicjJCdW5XVU0yUklJRVRSVnI3M0w1TlJ4VzFDc1VjWVgtOVk5aVpjTmpPaFlLZ2JDZXp6MVNtWVh5cXhNUnZtdTBB?oc=5",
       "coverType": "product",
       "tags": []
     },
@@ -1069,61 +981,6 @@
       "tags": []
     },
     {
-      "id": "9792ce47dacc815e2ee68c3b040418d4d8d0d44d",
-      "category": "특허",
-      "title": "발레오, 2023년 특허 출원 건수 프랑스 1위 - 다나와 자동차",
-      "summary": "발레오, 2023년 특허 출원 건수 프랑스 1위 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-30T10:52:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fN2pnVTdBX3RBYW1tNEFKSWxRUEZVTUpkbG4tMDllVXN4anNZNGI2aDJRQUdZbzFDc21tTnVvaTJvVjhMY2hpTzVEdGVGYUUwbkpvTk03cTFxaTRlUkE?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "f4ba2913f27766f830c3f945002dac50fffbb36c",
-      "category": "특허",
-      "title": "전기 덜 쓰는 차세대 반도체…‘구리 산화물’ 기술 한국이 주도 - 에너지신문",
-      "summary": "전기 덜 쓰는 차세대 반도체…‘구리 산화물’ 기술 한국이 주도 에너지신문",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-30T10:28:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxM1BtcUZTWUhkNFJEd3JHa1c4NVdfdy1UY3hXby1aejJJVksyUEFhM1B2UUV4RFhlODhCTzlydFo3V0pGcFBUUFkwRXoxUkF1ZjBIVGs3Q1ZCWG5lbXNJV09vZS1hNm1nVXJMU2xtXzZQdw?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "ae808981abdbf62d2b281ef44e9b7a54e3ddb902",
-      "category": "특허",
-      "title": "구리 산화물 반도체 특허 한국이 주도…최근 10년 출원 증가율 세계 1위 - 뉴스N연합",
-      "summary": "구리 산화물 반도체 특허 한국이 주도…최근 10년 출원 증가율 세계 1위 뉴스N연합",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-30T10:12:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8yVHlJWkRuODh3V2hGYXVEQkpFX2VjUzd4eU9xc1JUUW5ZS1hLbE10dFMzeG8tTXpQWmRVdW0wY2FWQmZUaEZ2WTB3?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "4cfdc83cf24edefc2cb351aad9df59c64bb9b7d0",
-      "category": "특허",
-      "title": "BYD, 침수 냉각 배터리 특허 출원… 건조·액체 구획 분리 기술 공개 - 다나와 자동차",
-      "summary": "BYD, 침수 냉각 배터리 특허 출원… 건조·액체 구획 분리 기술 공개 다나와 자동차",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-30T09:51:45+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXQzlSRTUxSGF1YmtpcW1nYzdjcS1fTlM3X0d4d3ZNMnNmX1dtRjdkdGx0T2o1M09uVDVhbXVSSGVrT3ZiaFZfR3AzcXNDc3pLbGp0eUpLMTNtamI0OXc?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
-      "id": "6741c80968c036bc6af8462eb46a8ac8f138769b",
-      "category": "특허",
-      "title": "MH머트리얼즈, 후방압출 성형·탈형장지 특허출원 - 경남일보",
-      "summary": "MH머트리얼즈, 후방압출 성형·탈형장지 특허출원 경남일보",
-      "source": "Google News - 특허",
-      "publishedAt": "2026-12-30T09:49:25+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xVm1Xcl9hSVUwU2ZTVXp1MmpCVS1FYjhVZmRoN1JzMHdybC1pVjZ1M09QZ0F4bUpXemZLMzZiSGROYXQ4RGtxeEotTWROY3JQMUhTY0tabEJtNHZyblRQazdtbjFtOU9IS2lz?oc=5",
-      "coverType": "patent",
-      "tags": []
-    },
-    {
       "id": "75b64225459f8866c1c51d1d832e2df4f05aacaa",
       "category": "뉴스",
       "title": "포천시, 살기 좋은 도시 입증... 지방자치단체 생산성대상 ‘최우수’ - 포천매일뉴스",
@@ -1131,6 +988,17 @@
       "source": "Google News - 뉴스",
       "publishedAt": "2026-12-30T01:15:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5jTHdLSXdXVTZvcy1tUFNOcUlMVE4zYWVsS2hXU1lSa3V0LVo5aHBwMUdkY2J4ajFBY3AwVVdR?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "71b55a309899550231f01158a4721fee781ca22a",
+      "category": "IT·개발",
+      "title": "The next wave of software innovation will come from removing layers - Reddit",
+      "summary": "The next wave of software innovation will come from removing layers Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-12-29T15:21:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYlZ2TkRpV2xMZlFsVjFuZFNBQ1pMcVhjWEFpSE9nOVIxM0hxWTdFRmk1WFBHRTVZaFlYOWpOd3VodG4yU3NIOUhRMXFQTXBPZ2VXRk1EQ2dHTHoyYXR0SXJZRDQ3anoyS0dOWVRPaVdwQ3pjQmhUcEdsOUYzckt3SWROMXkyVjRqVU9IV2lPaHBTUExyclVoeVlzV3FGY1hzWlFn?oc=5",
       "coverType": "news",
       "tags": []
     },
@@ -1168,6 +1036,17 @@
       "tags": []
     },
     {
+      "id": "482a6cfcefa76c2c5f6eecf2badd0101ac3c32e2",
+      "category": "IT·개발",
+      "title": "End Of An Era - Reddit",
+      "summary": "End Of An Era Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-12-29T01:51:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iSFhMVFFJVlgxTmZYanE4YUVZaHVxemVfZlNwUUNSNW9NY3JUbEw0VlZWamdQcE9FT0NzbVpTQUFfZHJ6dTQzY1FkbGNaeUFURzBxYVFaN1FEeVVES0ROUE1vSm9reVNwdGFhQl9vX1IzV2J4Nktz?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
       "id": "86912199a301246fd6ec266083c55deab89c55d2",
       "category": "기사",
       "title": "[오늘의 국회 게시판](29일·화) 국회 일정 - 투데이N",
@@ -1179,25 +1058,14 @@
       "tags": []
     },
     {
-      "id": "839e34ec0188f0787b755972d3901bdfcd4dbb72",
-      "category": "뉴스",
-      "title": "미국의 쿠바 공격 관련 허위정보 확산에 주의 필요 - NHKニュース",
-      "summary": "미국의 쿠바 공격 관련 허위정보 확산에 주의 필요 NHKニュース",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-28T10:35:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04U2VZYWZWdnpDeU1yb1NwQWJJS2Ryb21MdWxBd3VjRktXa0RNSm5ERGsxU3RMNUc4dFoxUXVOaVJnRnFpY3Z2cDQ0ZDlCZzBqMzhKRmZPN0RQejcwOXZOUTU3Z0tDMDQ?oc=5",
-      "coverType": "news",
-      "tags": []
-    },
-    {
-      "id": "830b094b802f2788938b01a1c6a1f3f986b2d74d",
-      "category": "뉴스",
-      "title": "쿠바 공격 관련, 다카이치 수상 \"관심 가지고 사태 추이 주시\" - NHKニュース",
-      "summary": "쿠바 공격 관련, 다카이치 수상 \"관심 가지고 사태 추이 주시\" NHKニュース",
-      "source": "Google News - 뉴스",
-      "publishedAt": "2026-12-28T10:35:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92dTNoaWNLZ0dERldoWHBHOWZCVFhod3VYQWdfSmR4dUlNX0tWbXhFbVFkQWQ4aXlpSXJJdlQ3NFoxcGNGMWI5dG1IYVVSSFdCSzlvUGlOWWUyTXk2OGRucG1idjg?oc=5",
-      "coverType": "news",
+      "id": "633881a90290af5ec25f007261c3c256129a2c22",
+      "category": "기사",
+      "title": "거리의 야당, 맞받은 대통령 - 더리포트",
+      "summary": "거리의 야당, 맞받은 대통령 더리포트",
+      "source": "Google News - 기사",
+      "publishedAt": "2026-12-28T09:38:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nQnljMERZSm5sT0tMejVoUGtTX1ZiUjctVlVkY3Y5cTUtcGZLNmZUazhYekVOU3NXRUVtR3ZEVElMcnNLZlJUTGQ1YjAwQWk5Zy0td2xoTllzbmU5VTZ4bS1ZWmgwV2hkcXN1V0xB?oc=5",
+      "coverType": "article",
       "tags": []
     },
     {
@@ -1208,17 +1076,6 @@
       "source": "Google News - 기사",
       "publishedAt": "2026-12-27T21:59:35+00:00",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc09BbTgyekZFMThNZ2I4cVloZVJHcnlvX09iLW9wVWI3c0ptYmNZYUxPaG1ZWHV4OXJfOWlmN0xZaHRnNkVWbTVTbG9uOXN4WTBBZzA5QnNlcC1ETlBjTmNCV0R0V0djUUZCbmNrR19pZTlMb0FFZWtOczZzSnk4eHNmVV9qUkNQSWMwWG1sSTgycnVVTDlQN2hlTVQtelJvZWQtdTNPdUJ5ZS0wVGZpM3dVaUpKbDhPdE9pRWZGcDZDU2ZpaWZXRzFlV1dqNnpvamVJOWM0bF9ydlVTQVI1alFmN28wakJKS3NfamxKLVk3RW5Xdklxdm9yMkVZQ0tp?oc=5",
-      "coverType": "article",
-      "tags": []
-    },
-    {
-      "id": "d00edd7907398a6367d6be680788ab4882b380d5",
-      "category": "기사",
-      "title": "이대학보, 시사IN 대학기자상 대상 수상 - 이대학보",
-      "summary": "이대학보, 시사IN 대학기자상 대상 수상 이대학보",
-      "source": "Google News - 기사",
-      "publishedAt": "2026-12-27T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85cWswdkFfeWlwQWdCQktCa0ZJbGx6WUplNVNuNVNyeURsQXBzSDNjRkFrRnRpYXpfbUVCdll0OEY0UTZIODZneWJQT012bFB0Ri11OVRacUJDVzdzazhEc0JhdXRoWV9vdnfSAW5BVV95cUxOdEItZGFLN0twSXhtQTFrVlVTSURHVERFY1RrWmRBUWI1di05UEJYYkhycUtnUEN5QUVhaHVfQUZEMXRPd0JYWUdHaEQ5MkdYYl9FMl9TalhBc0MzbU5jN0tQVDNsUFJVVklUVHpIZw?oc=5",
       "coverType": "article",
       "tags": []
     },
@@ -1234,6 +1091,17 @@
       "tags": []
     },
     {
+      "id": "c0dc5801ed261f5134afef7cfdb426ff13c99633",
+      "category": "IT·개발",
+      "title": "Announcing Freenet 1.0 - Reddit",
+      "summary": "Announcing Freenet 1.0 Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-12-25T17:43:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdGhvcHZWR09ZMVZHLVp5b2Vpc25tT3FzazFIZ1VSNmV0TzZQQVNEZVNNZ3VLdWVkSk9mVFZXaHc0cHlVdGlFNE5OdzlxVm9QbVQ4SURFUDA1RUJ4NWw2bFVqUGhra1lTVzhzM0RjbXhKSzFPVER6MHZ5UWJoSkl0XzdR?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
       "id": "d3d74225b5c3bd1b1ff1c1391cbc343f99f8097c",
       "category": "기사",
       "title": "[시사금융용어] AI 브레인 프라이(AI Brain Fry) - 연합인포맥스",
@@ -1242,6 +1110,17 @@
       "publishedAt": "2026-12-24T22:30:16+00:00",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45MnoxWk5yMHNmWnp5UGVUa1pncUIxSTZ6OFhmV1pmR2ZEVHdCWDJZQmFoVTRTTjUzdmtDY2w5VDM5QlI4QUVmTDNUWTFXLTNTRm1fTmV5di1EYlFfSlJrWFppdkUtdGwzOWFCRFgtWXnSAXRBVV95cUxNRFI1TnFpTzQxMnFQUHcyXzZrRjI0VHlYSXFMYjdBa2F3cndTWkFMcHFDb3NJb2w4UkRFRXAwTzM5SDhZOFcwVmRQOVpRZDZPSU8yTDYwWkZFYTQ0RmFYbG1kaGtsX05CUUFOT2ZHOGhqS2hqUA?oc=5",
       "coverType": "article",
+      "tags": []
+    },
+    {
+      "id": "c9b41be2eb734df977fd8eaf526dd9f65c30ccdb",
+      "category": "뉴스",
+      "title": "[영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\" - 연합뉴스",
+      "summary": "[영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\" 연합뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-24T08:12:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1na1RpOHUyYndmR3RDWVdqS1ZDUnRmTnd1RlkyUVJ3YVB4c3ROMnJVaHNYZkZWNXo4aU1iMEdBaGE2T2lHMmY3dGI0T1JLa3hialJUMnotdXF0U0XSAWBBVV95cUxNTHlPbzJKeWw2RHBxdDBha1lhd0JjVjRCUklGdTA0azZhSUF2dDJMX01RdVppcjJacUxRRXRiN0ZLbmZMT0ZvbjhDX0hSa0lhNVRkZENYQTVWczlIU2FoVXU?oc=5",
+      "coverType": "news",
       "tags": []
     },
     {
@@ -1274,6 +1153,28 @@
       "source": "Google News - 뉴스",
       "publishedAt": "2026-12-23T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJTUZCZFZwS0FfcVhVd1F6YnVGeE9nZFl1NTJld2d5ZGloS0JUdzF4U2RPTlhqSjRhNS15MnU2a1ZSNk93TXZtQkszcGpLeUVYb2ZfdTJyYVY1TmvSAWBBVV95cUxPa3M5S0hieDk4WTlRWElRcUd5NjEtdXFQM3drMmNTM1M0Z0dQYVRLMDVqdmxIdTZCbFRaNVIzbnBEV0xzNmJKdm9tdUh4aWdfOXI2eUxzVEYxWkNOT0dibVo?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "40ff6be137386ec8c68303b8ed676f4114f4784b",
+      "category": "뉴스",
+      "title": "포천시, 2027년 1월 1일 자 간부공무원 16명 인사발령 - 포천매일뉴스",
+      "summary": "포천시, 2027년 1월 1일 자 간부공무원 16명 인사발령 포천매일뉴스",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBveGl2WmVEVzZyNlR2MTVzT3hCOURodkhWSURTUUxIcW0zam44dWlYWF9XY242X3F6cWpQbl9R?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "474f2acbdefde57f1c2aa6eb0774e7f056682d00",
+      "category": "뉴스",
+      "title": "마레스카, 뉴캐슬전 앞두고 최신 팀 뉴스 전해 - Manchester City FC",
+      "summary": "마레스카, 뉴캐슬전 앞두고 최신 팀 뉴스 전해 Manchester City FC",
+      "source": "Google News - 뉴스",
+      "publishedAt": "2026-12-23T02:02:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzFhQjUxMDAyX2Q5UDhHTlZKdnZLemQzdmExaDl2N2N5SmwzaE1uS2NpOTJPYldlTm9TS1o2VGV1d3lSRURyVXJ4RWZZeEtQWS16RzhrbzFkYWdxZVVCUVBRcFM2QnQtcU50UVhTYnZTSnRWMzRxSXRSdnF5cnFLUm9yTmlzenVzaHRYSTd3dU5KdTBCUFNfcWFVQVFwVTVNQkRxTHlCaHNwTXczQlp6MVVqS2NZRUhS?oc=5",
       "coverType": "news",
       "tags": []
     },
@@ -1311,14 +1212,113 @@
       "tags": []
     },
     {
-      "id": "6494a29bc83b28279290a075054c01c1dd9e74a6",
-      "category": "기사",
-      "title": "[시사금융용어] 에브리싱 크래시(Everything Crash) - 연합인포맥스",
-      "summary": "[시사금융용어] 에브리싱 크래시(Everything Crash) 연합인포맥스",
-      "source": "Google News - 기사",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3S2RrTEJYenNqYWNSUG1PbHJ4ZVl0THFFZU5FdndqcWJJSnpYZHRBd1VWd1RLNVljUXBsSjhMajlkTVZrZWpPZl80XzVINzRCbmhlSElkamItVWFHZzhsdE1FWGFzTGNZR2JSOTNEbV_SAXRBVV95cUxOWnJ1WUtNY0lZUXR1ekI4bzVacS03aHlxSzB4OW1Yblllc1A0Ml81eDRFbzgyTGtLbnltMG5QR0l2cGRuZVRvOVZGckxPTm52NW5KSUt4THBjVFhWd2p2bC1IQUZTcnZ5dnFVbmMyLXVoMmRFMQ?oc=5",
-      "coverType": "article",
+      "id": "9558ec9a6f885f0e974cbf862973071698245eac",
+      "category": "IT·개발",
+      "title": "Rewriting Shopify’s Storefront Renderer in Rust (2026) - Reddit",
+      "summary": "Rewriting Shopify’s Storefront Renderer in Rust (2026) Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZDVyWmlfVDFheFNXZ201ZWVuRW5Xd0hFNWlIRVF1LXZwaHkwNDJnYWlWQmlEZHVGRDJ6WTZ6QldhUm9tTXlDU0dyZS1VX1ZPZ1d6TWJaY3JtN0RRdGtINlpoYnJlbUktSWtESEctYlo5V1FiRTdzWGFuSXVyVWEzcXVkcURKVzJrN3BoRjhpRk1oNFZOM2JtSEJCTE9idG0zTlBr?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "4bf709274f0b222384a2be2f03f63be21baff715",
+      "category": "IT·개발",
+      "title": "My Thoughts on the Bun Rust Rewrite - Reddit",
+      "summary": "My Thoughts on the Bun Rust Rewrite Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-07-09T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUDdWZ1lrUHBsUklqUEtOR3R6eTU2czh6Si1EdDJhRnVYMUw2OFBiNWx1Q3VyNlNLeG1BSllJeHNtUXg2MXpwM3F0YU9PRG80ejJzQTZxa0k2Q2ZuRmlDQ3NXNVFtdUxaaExreFh3X3QwOXY3V3M4bTJmcGdsZ2VLOUtENlpjTEVmUVlNN2xQaE9oY2xT?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "aa2152d2f1ebd4c7e401bd16c6e43a81a5ce9323",
+      "category": "IT·개발",
+      "title": "Staged publishing for npm packages | npm Docs - Reddit",
+      "summary": "Staged publishing for npm packages | npm Docs Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-05-22T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkRkeWc5d0YzRzVlLUw5aGlBTnBMb1VIdXEyOGR3cFdvUG1CVGtUdG1vOGNjdGJScUxuVkdDRUFzUlhla015S2NrUjFGa0N3RnBPWGo0bmdNbE5ZV2taTjM2TDJkbk95cDBsbjlhaUJrUTVERXJLV25vNjdKbHgzbkdmVzROaUVENmFRZ2FjdURxelRGZ3MzLUZBQUk4VVE?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "85291046899ecd8ae3ac3c3e8b3f1fe9011860ca",
+      "category": "IT·개발",
+      "title": "OpenAI's WebRTC Problem - Reddit",
+      "summary": "OpenAI's WebRTC Problem Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-05-08T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOG9OQjBXMHBvU0ZheVU3bXgwT3R0Z01URzI0Zm5qZkFycUZoX3J6c2VsWFZPWFdSQkNxSUR1dHV0SGlhV3QydDRodlF4NE9UYW05dWl6VmJ4dVRxLTFudVRIMGRieEk4WERwMmV6d2xBZlhxV1VJUnItU1JwTTNiVU85cw?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "9a769c436dedb32e6d610a02d8c10d269c928c54",
+      "category": "IT·개발",
+      "title": "96% Engineers Don’t Fully Trust AI Output, Yet Only 48% Verify It - Reddit",
+      "summary": "96% Engineers Don’t Fully Trust AI Output, Yet Only 48% Verify It Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-02-09T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVBacjl4TTRQZXdOWElTaTlER1RZYmtLanRUVWU4OERlcFFmVFBmRHJITjZSdGdnM1MxSDlXLWplWU1YRzF5MFVISVVWLW1lMFRxbHRreDdWM0tvY0tPazNXVk5BQXJvSnp2cGNpTHJPaG5pekpUZ3VnYk5uNXRVckxLZGdVUHFTdjdzUzkya3JobFBaOUU4c3BQY190YWNnTi1saGVn?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "2837c367ebda794453c8ed3c6303028159842b03",
+      "category": "IT·개발",
+      "title": "Notepad++ Hijacked by State-Sponsored Hackers - Reddit",
+      "summary": "Notepad++ Hijacked by State-Sponsored Hackers Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-02-02T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMzJ0QW5NcE5TRVR0UDAzOVRtZ0gtTS1GRTZYVENoRnpuRkVHc1lGZmNXX05yTlpUY29sUlpIRnZzc3EwWkVFYnN1VHVHMHcwWmhRTmVLdEtRUWd6UjZxWTV1bGNNQ29Oa0JaSXhhcTd3ejNqVUx0Tmt4R0ZQS05STloyU1k5ZXF6TWs1TDl5RU93TVB1RzZyNXpzY0E0QQ?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "0772b227ae53142b47e9622944a194021cd46ad5",
+      "category": "IT·개발",
+      "title": "The Age of Pump and Dump Software - Reddit",
+      "summary": "The Age of Pump and Dump Software Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-01-28T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYnlXanVHUkQ0eUxIeWpTaU52d1U2WU9pSm04VUxRSFZlSVFzOXJzRi1wLUNmVUx2ZnM5NFllenFrb0lkbzNkbUNoSEYzaHN0WlBOclJvQkQ1N0VQaFphelVGaWpUd0Y0MWZFOTRyUG1DMjIxVmNiWFB0anptY3RmMXgzanVmNExuX1plZ3J4d0xvZw?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "4165cc46c384013f4208e06597bb0d13a37b076c",
+      "category": "IT·개발",
+      "title": "Why I’m ignoring the \"Death of the Programmer\" hype - Reddit",
+      "summary": "Why I’m ignoring the \"Death of the Programmer\" hype Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-01-24T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTFCM1pkT3pidXhQcUdRNE02TUVRTmd4Zm1QdWZfVHNpb2pHX3d0TzFWd2JodTBGRURnblFjVXM4ekYxRUZTY0JRUDZxb2Fva1dVTWhWSjdCRGdGQjhOXy1sSGNiN2pnSDVia2FtWjByTjZLT0NacC1RM2g0ZW1DS1labGo4NHJJYjZEN1cxZnVLZGhVXzhJOGo5WXRUX1NEQWQwdUlR?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "1844a266bbbba740b60a85291e5bb3d81cbf98d3",
+      "category": "IT·개발",
+      "title": "A hacker is making a list of vibecoded apps, 198 scanned 196 with vulnerabilities - Reddit",
+      "summary": "A hacker is making a list of vibecoded apps, 198 scanned 196 with vulnerabilities Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-01-20T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSG4zSDY3d0Y5dHlaS1FyWFBkSXFFQy1iTmtmV09NeW01a05aNHFaT2ZKYmdyNGRhckFMQ0JXYVpBblVzMFpRYzc5YlNhaFFoV0IxeVRRYVk4RWprdUFoRTJTdDdxdnFfSXF5aE1wYnYyNEI0QjNTMGY1UDF3X19nX3ZFVkFPSkhZN3hkVVhXTXlTSERrelNmMS1jY01qanlaMVp0Ug?oc=5",
+      "coverType": "news",
+      "tags": []
+    },
+    {
+      "id": "45d18a7dc14a13fecacca920dce2009e4b33d251",
+      "category": "IT·개발",
+      "title": "jQuery 4.0 released - Reddit",
+      "summary": "jQuery 4.0 released Reddit",
+      "source": "Reddit - r/programming (Google News)",
+      "publishedAt": "2026-01-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFTEJFNWduRjFNSEVmUDNfdW16NksxcEdqSmdmdTNwWVgyeElwa2xJS3ppT2huLXgwRi1aLTBtX3FQUEs3ZlEwbjFkbnBSb04zSE1oajF3MWlBZDg0eGg5clAyWExUNlJJQkUtYVBJT256bGFRSXZBMDUyS3hFdw?oc=5",
+      "coverType": "news",
       "tags": []
     }
   ]
